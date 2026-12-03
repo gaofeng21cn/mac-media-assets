@@ -1,0 +1,57 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_3303dd76090628ba67b9",
+  "title": "alpha-review",
+  "kind": "image",
+  "entry": "files/payload.webp",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/paper_foreground_desk_v1/3f508f122bb8f3fbeb7c/evidence/alpha-review.png",
+    "source_sha256": "3303dd76090628ba67b9ebaa02a94ebb6aa52fa32dab5e660d45f295c8a1380f"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "34ef4348a7b3d0aef071b6234d8e9d8ebdf9f09c8e35fd52840f221ba1a4f225",
+      "bytes": 1164038
+    }
+  ],
+  "content_bounds": [
+    0,
+    0,
+    1396,
+    1374
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "0eff60bf42e86e02ab41",
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:direct_3303dd76090628ba67b9@b4a9987f1e68774d125b",
+    "source_record_sha256": "624e8fe90ab8e46e9ffb5d3e89eb2791c4a4b84d3ce3aa00f7adca63b890dc98",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "3303dd76090628ba67b9ebaa02a94ebb6aa52fa32dab5e660d45f295c8a1380f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1396,
+        "height": 1374,
+        "alpha_min": 255
+      }
+    ]
+  }
+}
