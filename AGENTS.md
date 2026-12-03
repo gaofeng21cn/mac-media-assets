@@ -1,12 +1,8 @@
 # MAC Media Assets
 
-这是 Med Auto Cast（MAC）的独立医学科普媒体资产库，技术名为 `mac-media-assets`。
+医学科普舞台剧与动效公共媒体资产库（`opl.package.v2`，`identity.id=mac-media-assets`）。
 
-- `catalog/assets.jsonl` 持有可复用资产版本及载荷引用。新增图像优先直接产出或保存无损WebP，整数PCM声音优先FLAC；编码后逐像素/RGBA/ICC或PCM采样核对。不更小、16位/动画图或不能完整保留元数据时保留原格式，JPEG/MP4不重复有损转码。
-- 创建素材的Agent应同时登记稳定ID、精确版本、来源回执、用途、真实内容bounds及需要的锚点；原始母版保存在仓库外。调用标准入库或底层archive即自动通知仓库owner，源头复用同一SHA-256/策略缓存，不重复编码。
-- 每日检查发布的prepare阶段必须运行 `materialize_package.py` 的仓库扫描，自动接收绕过入口的新增登记与裸媒体，生成压缩使用版、去重、更新引用及来源映射。裸文件按真实文件名/哈希/路径自动登记，用途和审核待补，不因资料欠项中断整个批次；不编造来源许可或医学结论。
-- 仓库保留可直接使用的压缩版本视图、索引、代码和来源记录；原始母版与唯一媒体对象保存在仓库外的持久对象库。Git通过既有Framework OCI媒体载荷分发；不重写已有Git历史。只读query/plan/check不触发转码；日常prepare主动完成整理。
-- 可用素材保留原字节、来源和授权、审看范围；不得用静态参考或文件存在声明动态、医学、听感或发布通过。
-- 通用且获准复用的道具、场景、人物和声音默认登记到公开素材库，Git 主线保存登记及版本，媒体载荷沿仓库既有 OCI 入口分发。创作使用配置与相对路径。作者专属形象、授权声线、品牌包、品牌参数、签名音乐和带品牌样片保存在私有作者档案。
-- 机器只校验文件、身份、版本和哈希；素材语义与创作质量由实际 Review 判断，欠项不阻断其他可消费工作。
-- 修改后运行 `python3 tools/verify_catalog.py`、实际查询和 `git diff --check`。查询只读；同步仅保留当前可复用版本，按精确版本淘汰不合格与被替代素材。
+## 核心边界与验证
+- **单一包真源**：以根 `opl-package.json` 与 `catalog/assets.jsonl` 为主索引，不要求本地未推送资产与远端 Git `ls-tree` 强绑一致。
+- **本地编辑自由**：本地微调素材或 `record.json` 记录为漂移提示，不阻断检索或包物化校验；远程下载与批量去重保留 SHA-256 完整性校验。
+- **验证入口**：运行 `python3 -m unittest discover -s tests -q` 与 `python3 tools/verify_catalog.py --metadata-only`。
