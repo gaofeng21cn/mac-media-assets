@@ -69,8 +69,10 @@ class ReviewHandoffTests(unittest.TestCase):
             review({**value, 'revision': 'v0'}, self.root)
         with self.assertRaisesRegex(ValueError, '精确素材'):
             review({**value, 'asset_id': 'asset'}, self.root)
+        self.record.write_text(json.dumps({'id': 'asset', 'revision': 'v1', 'review': {'motion': 'approved'}}))
+        self.assertEqual(review(value, self.root)['data']['items'][0]['record']['review']['motion'], 'approved')
         self.record.write_text('{}')
-        with self.assertRaisesRegex(ValueError, '已变化'):
+        with self.assertRaisesRegex(ValueError, '不一致'):
             review(value, self.root)
 
     def test_reopen_reads_current_withdrawal_without_changing_selected_revision(self):

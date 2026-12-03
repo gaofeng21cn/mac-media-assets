@@ -79,20 +79,18 @@ class StoreTests(unittest.TestCase):
 
 
 class DistributionBudgetTests(unittest.TestCase):
-    def test_remote_pin_is_verified_against_git_objects_before_media_are_omitted(self):
+    def test_remote_pin_validates_source_urls_without_blocking_local_edits(self):
         with tempfile.TemporaryDirectory() as directory:
             root=Path(directory);path=root/'payloads/item.dat';path.parent.mkdir();path.write_bytes(b'original')
-            subprocess.run(['git','init',str(root)],check=True,capture_output=True)
-            subprocess.run(['git','-C',str(root),'add','.'],check=True,capture_output=True)
-            subprocess.run(['git','-C',str(root),'-c','user.name=Test','-c','user.email=test@example.invalid','commit','-m','fixture'],check=True,capture_output=True)
-            revision=subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD'],text=True).strip()
+            revision='a'*40
             item={'path':'payloads/item.dat','bytes':8,'sha256':hashlib.sha256(b'original').hexdigest()}
             rows=[{'source_id':'original','payload':[item]}]
             spec={'source':{'repository':'https://github.com/owner/repo.git','revision':revision}}
             materialize_package.verify_remote_source(root,rows,spec)
-            path.write_bytes(b'modified')
-            with self.assertRaisesRegex(ValueError,'字节不一致'):materialize_package.verify_remote_source(root,rows,spec)
-            with self.assertRaisesRegex(ValueError,'尚不包含'):materialize_package.verify_remote_source(root,[{'source_id':'new','payload':[{**item,'path':'payloads/new.dat'}]}],spec)
+            path.write_bytes(b'modified locally')
+            materialize_package.verify_remote_source(root,rows,spec)
+            with self.assertRaises(ValueError):
+                materialize_package.verify_remote_source(root,rows,{'source':{'repository':'https://github.com/owner/repo.git','revision':'main'}})
 
     def test_core_is_small_and_bundled_components_are_complete(self):
         root=Path(__file__).resolve().parents[1]
