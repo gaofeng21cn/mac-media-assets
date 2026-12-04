@@ -1,0 +1,57 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_840061a64e09868f5a6b",
+  "title": "mac-media-assets-logo-dark",
+  "kind": "image",
+  "entry": "files/payload.webp",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "assets/branding/mac-media-assets-logo-dark.png",
+    "source_sha256": "840061a64e09868f5a6bc8ecbc5704e083f9bf139a14b5645e96405732a0f23a"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "10866459d659e0c9fc7020f17733e34c5bd9d5f320cf18ecfd21d9caf5fa4dde",
+      "bytes": 302464
+    }
+  ],
+  "content_bounds": [
+    81,
+    98,
+    1173,
+    1190
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "cfbb80d8693b84163cbe",
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:direct_840061a64e09868f5a6b@e926d26cb4283185e950",
+    "source_record_sha256": "27e93ecb4b24fe059ac2ef4aac0c4c58ae6f5f1a93c97e6b052ac42299c6da8a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "840061a64e09868f5a6bc8ecbc5704e083f9bf139a14b5645e96405732a0f23a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1254,
+        "height": 1254,
+        "alpha_min": 0
+      }
+    ]
+  }
+}
