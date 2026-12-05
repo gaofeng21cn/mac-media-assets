@@ -413,8 +413,15 @@ def main():
     if args.app_review:
         try:
             result = contribution_review(json.load(sys.stdin), workspace=os.environ.get('OPL_PROFILE_WORKSPACE'))
-        except (ValueError, OSError, KeyError, TypeError) as exc:
-            result = {'state': 'unavailable', 'reason': str(exc)}
+        except (ValueError, OSError, KeyError, TypeError, json.JSONDecodeError) as exc:
+            result = {
+                'schema_version': 'opl-package-app-contribution-response.v1',
+                'package_id': 'mac-media-assets',
+                'operation': 'read',
+                'ref': 'mac.media.v1#review',
+                'ok': True,
+                'result': {'state': 'unavailable', 'reason': str(exc)},
+            }
         print(json.dumps(result, ensure_ascii=False))
         return
     rows = query(text=args.query, kind=args.kind, series=args.series, scope=args.scope,

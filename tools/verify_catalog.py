@@ -41,8 +41,13 @@ def main() -> int:
     ):
         package_errors.append("v2_contribution_not_package_bound")
     owner_manifest = root / "contracts/opl_capability_package_manifest.json"
-    if owner_manifest.is_file() and json.loads(owner_manifest.read_text(encoding="utf-8")).get("identity", {}).get("id") != "mac-media-assets":
-        package_errors.append("v2_owner_manifest_mismatch")
+    if owner_manifest.is_file():
+        owner_pkg = json.loads(owner_manifest.read_text(encoding="utf-8"))
+        if (
+            owner_pkg.get("identity", {}).get("id") != "mac-media-assets"
+            or owner_pkg.get("identity", {}).get("version") != package.get("identity", {}).get("version")
+        ):
+            package_errors.append("v2_owner_manifest_mismatch")
     if (root / "app-contribution-adapter.json").exists():
         package_errors.append("deprecated_contribution_adapter_present")
     catalog = root / "catalog/assets.jsonl"
