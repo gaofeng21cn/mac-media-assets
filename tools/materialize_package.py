@@ -177,6 +177,15 @@ def export(root, destination, profile='catalog', cache=None):
     rows = all_catalog_rows(root)
     paths = package_paths(root, profile, rows)
     parts = {part['path']: part for row in rows for part in row['payload']}
+    selected_rows = [row for row in rows if row['portable_record'] in paths]
+    from media_store import fetch as fetch_media, locate
+    missing_rows = []
+    for row in selected_rows:
+        if any(part['path'] in paths and not (root / part['path']).is_file()
+               and locate(root, part, cache) is None for part in row['payload']):
+            missing_rows.append(row)
+    if missing_rows:
+        fetch_media(root, missing_rows, cache)
     for optional in ['README.md', 'README.en.md', 'LICENSE', 'NOTICE']:
         if (root/optional).is_file():
             paths.append(optional)
@@ -185,7 +194,6 @@ def export(root, destination, profile='catalog', cache=None):
         target.parent.mkdir(parents=True, exist_ok=True)
         source = contained(root, value)
         if not source.is_file():
-            from media_store import locate
             part = parts.get(value)
             source = locate(root, part, cache) if part else None
             if source is None:

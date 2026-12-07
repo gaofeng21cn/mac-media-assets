@@ -86,10 +86,15 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
             'puppet_elder_papercut_v1', 'puppet_child_papercut_v1',
             'puppet_pregnant_woman_papercut_v1', 'puppet_clinician_generic_papercut_v1',
         ]
+        from media_store import fetch as fetch_media, locate
+        puppet_rows = [query(ROOT, asset_id=name)[0] for name in names]
+        fetch_media(ROOT, puppet_rows)
         for name in names:
             row = query(ROOT, asset_id=name)[0]
             rig_part = next(p for p in row['payload'] if p['path'].endswith('/rig.json'))
-            rig = json.loads((ROOT / rig_part['path']).read_text(encoding='utf-8'))
+            rig_path = locate(ROOT, rig_part)
+            self.assertIsNotNone(rig_path)
+            rig = json.loads(rig_path.read_text(encoding='utf-8'))
             self.assertEqual(set(rig['mouthVisemes']), {'closed', 'softOpen', 'midOpen'})
             self.assertEqual(rig['parts']['head_talk_soft']['pivotX'], rig['parts']['head_neutral']['pivotX'])
             self.assertEqual(rig['parts']['head_talk_soft']['pivotY'], rig['parts']['head_neutral']['pivotY'])
