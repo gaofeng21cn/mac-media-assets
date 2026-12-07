@@ -16,6 +16,14 @@ Med Auto Cast Assets 是面向医生、健康教育工作者和医学内容创�
 
 你可以让 MAC 按制作需要检索和取用，也可以下载原件，在自己的动画或剪辑项目中使用。
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/mac-media-assets-overview-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/mac-media-assets-overview.png" />
+    <img src="assets/branding/mac-media-assets-overview.png" alt="Med Auto Cast Assets 素材库总览" width="100%" />
+  </picture>
+</p>
+
 | 人物与动作 | 医学结构 | 日常生活 |
 | :---: | :---: | :---: |
 | [![年轻男性坐在扶手椅上阅读报告，双脚落地，旁边放有圆凳](payloads/paper-theatre/mac_young_man_seat_report_stand_v1/ac16dc26346a141b72a7/samples/keyframes/15.webp)](payloads/paper-theatre/mac_young_man_seat_report_stand_v1/ac16dc26346a141b72a7/samples/sample.mp4) | [![肾脏冠状切面的结构总览与局部说明](payloads/paper-theatre/mac_kidney_structure_reveal_v1/87e27d778734f4cecfd9/samples/complete-background-light.webp)](payloads/paper-theatre/mac_kidney_structure_reveal_v1/87e27d778734f4cecfd9/samples/sample.mp4) | [![切配、入锅和翻炒的独立纸件与动作](payloads/paper-theatre/mac_cooking_action_v1/42d682eb6e16a5bcf8e4/samples/keyframes/14.webp)](payloads/paper-theatre/mac_cooking_action_v1/42d682eb6e16a5bcf8e4/samples/sample.mp4) |

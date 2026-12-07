@@ -16,6 +16,14 @@ Med Auto Cast Assets is a public media library for clinicians, health educators,
 
 Let MAC find and import assets for your project, or download the source media for your own animation and editing tools.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/mac-media-assets-overview-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/mac-media-assets-overview.png" />
+    <img src="assets/branding/mac-media-assets-overview.png" alt="Med Auto Cast Assets workflow overview" width="100%" />
+  </picture>
+</p>
+
 | Characters and actions | Anatomy | Everyday life |
 | :---: | :---: | :---: |
 | [![A young man reading a report in an armchair, with both feet on the floor and a stool beside him](payloads/paper-theatre/mac_young_man_seat_report_stand_v1/ac16dc26346a141b72a7/samples/keyframes/15.webp)](payloads/paper-theatre/mac_young_man_seat_report_stand_v1/ac16dc26346a141b72a7/samples/sample.mp4) | [![A coronal kidney section with an overview and structure labels](payloads/paper-theatre/mac_kidney_structure_reveal_v1/87e27d778734f4cecfd9/samples/complete-background-light.webp)](payloads/paper-theatre/mac_kidney_structure_reveal_v1/87e27d778734f4cecfd9/samples/sample.mp4) | [![Separate paper elements for preparing and stirring food](payloads/paper-theatre/mac_cooking_action_v1/42d682eb6e16a5bcf8e4/samples/keyframes/14.webp)](payloads/paper-theatre/mac_cooking_action_v1/42d682eb6e16a5bcf8e4/samples/sample.mp4) |
