@@ -1,0 +1,259 @@
+{
+  "schema": "animation_element/v1",
+  "id": "puppet_elder_papercut_v1",
+  "title": "公共温和长辈全身 2.5 头身纸偶骨架（独立老年体态）",
+  "kind": "transparent_subject",
+  "entry": "files/atlas.webp",
+  "tags": [
+    "papercut_theatre",
+    "characters",
+    "puppet_rig",
+    "老年人",
+    "长辈",
+    "慢病患者",
+    "2.5头身"
+  ],
+  "discovery": {
+    "category": "characters",
+    "display_title": "温和长辈全身纸偶骨架（独立老年体态·2.5 头身剪纸版）",
+    "aliases": [
+      "老年患者纸偶",
+      "长辈剪纸骨架",
+      "爷爷奶奶患者形象",
+      "puppet_elder_papercut"
+    ],
+    "objects": [
+      "银白短发配珊瑚暖金格纹开衫的独立老年体态 2.5 头身纸偶骨架"
+    ],
+    "medical_systems": [
+      "心血管",
+      "神经",
+      "骨关节",
+      "呼吸",
+      "内分泌",
+      "肾脏"
+    ],
+    "topics": [
+      "aging_health",
+      "multimorbidity",
+      "fall_prevention",
+      "medication_safety"
+    ],
+    "story_roles": [
+      "老年慢病核心叙事主角",
+      "家庭陪诊与用药核对角色"
+    ],
+    "actions": [
+      "稳立待机",
+      "眨眼",
+      "摊手交流",
+      "指向药盒/报告",
+      "低头核对"
+    ],
+    "patient_tasks": [
+      "就医沟通",
+      "用药与治疗",
+      "居家监测"
+    ],
+    "audiences": [
+      "患者与家属",
+      "老年群体"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "puppet_rig",
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "papercut_rig_pack",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    16,
+    16,
+    1343,
+    1362
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1359,
+      1378
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      16,
+      16,
+      1343,
+      1362
+    ],
+    "transparent_ratio": 0.534,
+    "opaque_ratio": 0.4539,
+    "translucent_ratio": 0.0118,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2677,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending",
+    "assembly_qa": "checked_6_pose_3_bg_sheet"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "专为老年慢病与家庭照护设计的独立长辈体态 2.5 头身纸偶骨架（银灰发、慈祥眉眼、格纹背心开衫，非成人缩放），面向右前方。",
+  "asset": {
+    "asset_id": "puppet_elder_papercut_v1",
+    "path": "files/atlas.webp",
+    "visual_layer": "character",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "公共通用 2.5 头身立体剪纸角色，不含私有作者身份特征，不替代真实临床体征演示。",
+    "content_bounds": [
+      16,
+      16,
+      1343,
+      1362
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "puppet_elder_papercut_v1_atlas",
+      "bundle_part_id": "atlas",
+      "path": "files/atlas.webp",
+      "role": "atlas",
+      "visual_layer": "character",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        16,
+        16,
+        1343,
+        1362
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+    },
+    {
+      "asset_id": "puppet_elder_papercut_v1_rig",
+      "bundle_part_id": "rig",
+      "path": "files/rig.json",
+      "role": "rig",
+      "visual_layer": "rig_spec",
+      "medical": false
+    }
+  ],
+  "registration": {
+    "rig_file": "files/rig.json",
+    "facing": "right",
+    "sourceFacesRight": true,
+    "hasStaticLowerBody": true
+  },
+  "human_scale": {
+    "nominal_height_cm": 164.0,
+    "height_status": "stylized_chibi_2_5_head_reference",
+    "scale_family": "papercut_2_5_head_elder",
+    "pose": "papercut_fullbody",
+    "subject": "character",
+    "head_height_ratio": 0.418,
+    "source_sha256": "f02efd443b0df39338487f17ef829a70a53983277dca43ec9a09e10cf04a7b48",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "f02efd443b0df39338487f17ef829a70a53983277dca43ec9a09e10cf04a7b48",
+      "source_size": {
+        "width": 1359,
+        "height": 1378
+      },
+      "logical_size": {
+        "width": 560,
+        "height": 1072
+      },
+      "logical_bounds": [
+        55,
+        47,
+        546,
+        1058
+      ],
+      "from": {
+        "x": 0.5,
+        "y": 0.0438
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9869
+      },
+      "span_cm": 164.0,
+      "basis": "2.5头身立体剪纸全身站立骨架，头高占总站高 41.8%，双脚落于逻辑原点 FLOOR，设计身高 164.0cm。"
+    },
+    "source_id": "puppet_elder_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/atlas.webp",
+      "role": "payload",
+      "sha256": "f02efd443b0df39338487f17ef829a70a53983277dca43ec9a09e10cf04a7b48",
+      "bytes": 1207460
+    },
+    {
+      "path": "files/rig.json",
+      "role": "rig",
+      "sha256": "3c15e2f27dff33c3d8c3bc8d5a5c768ef325c71c0e0fbdada9594c15c06d0bc8",
+      "bytes": 2913
+    },
+    {
+      "path": "samples/assembly-check.jpg",
+      "role": "sample",
+      "sha256": "5c46592fb5d5ab1fa4b1bc1f642fbcfa1a2f4921092e5b8fbfb40f5f8514163f",
+      "bytes": 83703
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d3070c5dcdea5e9af4daadff0cc6eafde778fc355ba8fb6fd6111c6de630bd1b",
+      "bytes": 76496
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f7e1715be3ab1c794d602b4b6c4e251df3f5b82ca2a84bf260be6a7ba2685106",
+      "bytes": 547
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:puppet_elder_papercut_v1@5b264eeffa4357a6efe3",
+    "source_record_sha256": "91803b5a2b8f0f5099587a9b625e3b012c516fc156ed52866a67ff338b0de448",
+    "encodings": [
+      {
+        "path": "files/atlas.png",
+        "encoded_path": "files/atlas.webp",
+        "source_sha256": "7ad00229216dd26cb941103e35a6c19148aff49480a763f0cffa38b52f733165",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1359,
+        "height": 1378,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e1aef0ff3e60bf58b9a1"
+}

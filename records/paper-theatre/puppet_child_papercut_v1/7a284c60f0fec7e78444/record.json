@@ -1,0 +1,253 @@
+{
+  "schema": "animation_element/v1",
+  "id": "puppet_child_papercut_v1",
+  "title": "公共学龄儿童全身 2.5 头身纸偶骨架（真实儿童比例）",
+  "kind": "transparent_subject",
+  "entry": "files/atlas.webp",
+  "tags": [
+    "papercut_theatre",
+    "characters",
+    "puppet_rig",
+    "儿童",
+    "患儿",
+    "儿科",
+    "2.5头身"
+  ],
+  "discovery": {
+    "category": "characters",
+    "display_title": "学龄儿童全身纸偶骨架（真实儿童比例·2.5 头身剪纸版）",
+    "aliases": [
+      "儿童纸偶",
+      "小朋友剪纸骨架",
+      "儿科患者形象",
+      "puppet_child_papercut"
+    ],
+    "objects": [
+      "圆脸短四肢真实儿童比例条纹卫衣 2.5 头身立体剪纸骨架"
+    ],
+    "medical_systems": [
+      "儿科",
+      "呼吸",
+      "耳鼻喉",
+      "眼科",
+      "内分泌"
+    ],
+    "topics": [
+      "pediatrics",
+      "child_growth",
+      "pediatric_asthma",
+      "myopia_prevention"
+    ],
+    "story_roles": [
+      "儿科科普核心小主角",
+      "亲子陪诊互动角色"
+    ],
+    "actions": [
+      "站立待机",
+      "眨眼",
+      "摊手互动",
+      "指向展示",
+      "低头观察"
+    ],
+    "audiences": [
+      "家长与儿童",
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "puppet_rig",
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "papercut_rig_pack",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    16,
+    16,
+    1382,
+    1196
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1398,
+      1212
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      16,
+      16,
+      1382,
+      1196
+    ],
+    "transparent_ratio": 0.5661,
+    "opaque_ratio": 0.421,
+    "translucent_ratio": 0.0128,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 283,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending",
+    "assembly_qa": "checked_6_pose_3_bg_sheet"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "真实儿童幼态面部与短圆四肢比例的 2.5 头身纸偶骨架（非成人缩小版），适用于儿科生长发育、哮喘过敏、视力与疫苗科普。",
+  "asset": {
+    "asset_id": "puppet_child_papercut_v1",
+    "path": "files/atlas.webp",
+    "visual_layer": "character",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "公共通用 2.5 头身立体剪纸角色，不含私有作者身份特征，不替代真实临床体征演示。",
+    "content_bounds": [
+      16,
+      16,
+      1382,
+      1196
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "puppet_child_papercut_v1_atlas",
+      "bundle_part_id": "atlas",
+      "path": "files/atlas.webp",
+      "role": "atlas",
+      "visual_layer": "character",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        16,
+        16,
+        1382,
+        1196
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+    },
+    {
+      "asset_id": "puppet_child_papercut_v1_rig",
+      "bundle_part_id": "rig",
+      "path": "files/rig.json",
+      "role": "rig",
+      "visual_layer": "rig_spec",
+      "medical": false
+    }
+  ],
+  "registration": {
+    "rig_file": "files/rig.json",
+    "facing": "right",
+    "sourceFacesRight": true,
+    "hasStaticLowerBody": true
+  },
+  "human_scale": {
+    "nominal_height_cm": 118.0,
+    "height_status": "stylized_chibi_2_5_head_reference",
+    "scale_family": "papercut_2_5_head_child",
+    "pose": "papercut_fullbody",
+    "subject": "character",
+    "head_height_ratio": 0.425,
+    "source_sha256": "1010cc0147cece832f466c5b0492d902b9e25d8ae70e78f6ebed0ae20d272333",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "1010cc0147cece832f466c5b0492d902b9e25d8ae70e78f6ebed0ae20d272333",
+      "source_size": {
+        "width": 1398,
+        "height": 1212
+      },
+      "logical_size": {
+        "width": 560,
+        "height": 1085
+      },
+      "logical_bounds": [
+        -46,
+        47,
+        665,
+        1071
+      ],
+      "from": {
+        "x": 0.5,
+        "y": 0.0433
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9871
+      },
+      "span_cm": 118.0,
+      "basis": "2.5头身立体剪纸全身站立骨架，头高占总站高 42.5%，双脚落于逻辑原点 FLOOR，设计身高 118.0cm。"
+    },
+    "source_id": "puppet_child_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/atlas.webp",
+      "role": "payload",
+      "sha256": "1010cc0147cece832f466c5b0492d902b9e25d8ae70e78f6ebed0ae20d272333",
+      "bytes": 1056324
+    },
+    {
+      "path": "files/rig.json",
+      "role": "rig",
+      "sha256": "c775f43207e7129d0d49111826ca31fc9cb179c031d93c1f7f052c683bd260dd",
+      "bytes": 2913
+    },
+    {
+      "path": "samples/assembly-check.jpg",
+      "role": "sample",
+      "sha256": "8439f0cadd61f0bc60df38ed14cbdcbd70b428e37c35f6648a689dff7e2bfb18",
+      "bytes": 88073
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5109aefc73de54ddb9a7b0640a83fe60092e4964cf052d22dac7c78e1bcb5c08",
+      "bytes": 75485
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d8ff5da280280dc20f93dc618cf87596101a8c9bd98fc4eae30882343ff1feef",
+      "bytes": 546
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:puppet_child_papercut_v1@39fa04439a11621aed4a",
+    "source_record_sha256": "a12d0d8d3f408302e73191945832fb65dba06a22e12f103f6c094b1a7801d148",
+    "encodings": [
+      {
+        "path": "files/atlas.png",
+        "encoded_path": "files/atlas.webp",
+        "source_sha256": "3ec2aa316ab11aaf35e7dd7a72550ac42f2340dd370b35a5866038ef1753a467",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1398,
+        "height": 1212,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7a284c60f0fec7e78444"
+}

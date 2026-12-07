@@ -1,0 +1,31 @@
+{
+  "schema": "papercut_pack_receipt/v1",
+  "id": "puppet_clinician_generic_papercut_v1",
+  "mode": "puppet_rig",
+  "tool": "imagegen_magenta_cutout",
+  "prompt": "",
+  "alpha_measurement": {
+    "image_size": [
+      1311,
+      1319
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      16,
+      16,
+      1295,
+      1303
+    ],
+    "transparent_ratio": 0.5551,
+    "opaque_ratio": 0.4316,
+    "translucent_ratio": 0.0127,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2659,
+    "is_cutout": true
+  }
+}

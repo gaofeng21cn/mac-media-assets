@@ -1,0 +1,247 @@
+{
+  "schema": "animation_element/v1",
+  "id": "puppet_clinician_generic_papercut_v1",
+  "title": "公共通用医护全身纸偶骨架（2.5 头身立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/atlas.webp",
+  "tags": [
+    "papercut_theatre",
+    "characters",
+    "puppet_rig",
+    "通用医护",
+    "2.5头身"
+  ],
+  "discovery": {
+    "category": "characters",
+    "display_title": "通用医护全身纸偶骨架（2.5 头身立体剪纸版）",
+    "aliases": [
+      "通用医护纸偶",
+      "通用医护剪纸骨架",
+      "puppet_clinician_generic_papercut"
+    ],
+    "objects": [
+      "暖米白白大褂配松绿 V 领刷手服的无品牌中国青年医护"
+    ],
+    "medical_systems": [
+      "跨系统"
+    ],
+    "topics": [
+      "clinic_consultation",
+      "patient_education"
+    ],
+    "story_roles": [
+      "门诊沟通角色",
+      "医学知识与图卡讲解角色"
+    ],
+    "actions": [
+      "站立待机",
+      "眨眼",
+      "摊手交流",
+      "指向图卡",
+      "低头查看"
+    ],
+    "patient_tasks": [
+      "理解诊疗信息",
+      "就医沟通"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "puppet_rig",
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "papercut_rig_pack",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    16,
+    16,
+    1295,
+    1303
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1311,
+      1319
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      16,
+      16,
+      1295,
+      1303
+    ],
+    "transparent_ratio": 0.5551,
+    "opaque_ratio": 0.4316,
+    "translucent_ratio": 0.0127,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2659,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending",
+    "assembly_qa": "checked_6_pose_3_bg_sheet"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "暖米白白大褂配松绿 V 领刷手服的无品牌中国青年医护，面向右前方，包含 4 种表情和 3 种近端前臂手势。",
+  "asset": {
+    "asset_id": "puppet_clinician_generic_papercut_v1",
+    "path": "files/atlas.webp",
+    "visual_layer": "character",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "公共通用 2.5 头身立体剪纸角色，不含私有作者身份特征，不替代真实临床体征演示。",
+    "content_bounds": [
+      16,
+      16,
+      1295,
+      1303
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "puppet_clinician_generic_papercut_v1_atlas",
+      "bundle_part_id": "atlas",
+      "path": "files/atlas.webp",
+      "role": "atlas",
+      "visual_layer": "character",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        16,
+        16,
+        1295,
+        1303
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+    },
+    {
+      "asset_id": "puppet_clinician_generic_papercut_v1_rig",
+      "bundle_part_id": "rig",
+      "path": "files/rig.json",
+      "role": "rig",
+      "visual_layer": "rig_spec",
+      "medical": false
+    }
+  ],
+  "registration": {
+    "rig_file": "files/rig.json",
+    "facing": "right",
+    "sourceFacesRight": true,
+    "hasStaticLowerBody": true
+  },
+  "human_scale": {
+    "nominal_height_cm": 170.0,
+    "height_status": "stylized_chibi_2_5_head_reference",
+    "scale_family": "papercut_2_5_head_adult",
+    "pose": "papercut_fullbody",
+    "subject": "character",
+    "head_height_ratio": 0.418,
+    "source_sha256": "f2fb43bb22f69fa02ed3aa0da03c2cd3e96093b8a8cd5f340b0c053abb4e0fd8",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "f2fb43bb22f69fa02ed3aa0da03c2cd3e96093b8a8cd5f340b0c053abb4e0fd8",
+      "source_size": {
+        "width": 1311,
+        "height": 1319
+      },
+      "logical_size": {
+        "width": 560,
+        "height": 1073
+      },
+      "logical_bounds": [
+        78,
+        47,
+        519,
+        1059
+      ],
+      "from": {
+        "x": 0.5,
+        "y": 0.0438
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.987
+      },
+      "span_cm": 170.0,
+      "basis": "2.5头身立体剪纸全身站立骨架，头高占总站高 41.8%，双脚落于逻辑原点 FLOOR，设计身高 170.0cm。"
+    },
+    "source_id": "puppet_clinician_generic_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/atlas.webp",
+      "role": "payload",
+      "sha256": "f2fb43bb22f69fa02ed3aa0da03c2cd3e96093b8a8cd5f340b0c053abb4e0fd8",
+      "bytes": 972190
+    },
+    {
+      "path": "files/rig.json",
+      "role": "rig",
+      "sha256": "9508e38959e61498539672684d6afef0f7dcec9bedf6b0e1c3599430e822bea2",
+      "bytes": 2935
+    },
+    {
+      "path": "samples/assembly-check.jpg",
+      "role": "sample",
+      "sha256": "a131fbd524440eaa99d7e5aa120f35b3b3665579045de59b0213267b02d0b738",
+      "bytes": 71860
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "76971abdf7c601792bd02c5eace3ba90926478e7a65ac7c8c8f1814966eab9c3",
+      "bytes": 67739
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c2d394507d9f5a2f83ea7eaa5f284a4994b4d501d8ae2c3c923ec41cdadb1d4c",
+      "bytes": 560
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:puppet_clinician_generic_papercut_v1@dcdf25ecfc2ff7647dcb",
+    "source_record_sha256": "2fbd90f2167599197557d3a4d4d1d98dfb172da47840d0ab5ee203c0f4e24a60",
+    "encodings": [
+      {
+        "path": "files/atlas.png",
+        "encoded_path": "files/atlas.webp",
+        "source_sha256": "0e8b2f9551421f7a757baea552135e4652d923ebad89c59626abd310d556745d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1311,
+        "height": 1319,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "40bb6912cde4db02e715"
+}
