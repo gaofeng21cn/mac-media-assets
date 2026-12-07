@@ -254,7 +254,12 @@ def main() -> int:
                         bp.get("role") == "rig" or str(bp.get("path", "")).endswith("rig.json")
                         for bp in bundle_parts
                     )
-                    if has_rig or (record.get("discovery") or {}).get("category") == "characters":
+                    is_rig = (
+                        has_rig
+                        or (record.get("source") or {}).get("kind") == "papercut_rig_pack"
+                        or "puppet_rig" in seq((record.get("discovery") or {}).get("medium"))
+                    )
+                    if is_rig:
                         has_atlas = any(
                             bp.get("role") == "atlas" or str(bp.get("path", "")).lower().endswith((".webp", ".png"))
                             for bp in bundle_parts

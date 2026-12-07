@@ -1,0 +1,240 @@
+{
+  "schema": "animation_element/v1",
+  "id": "closeup_hand_fingerstick_papercut_v1",
+  "title": "指尖侧面采血点与按压棉球特写交互手部分体包",
+  "kind": "transparent_subject",
+  "entry": "files/finger_side_hand.webp",
+  "tags": [
+    "papercut_theatre",
+    "characters",
+    "closeup_hand",
+    "指尖采血",
+    "测血糖手势"
+  ],
+  "discovery": {
+    "category": "characters",
+    "display_title": "指尖侧面采血点与按压棉球特写交互手部分体包",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "obgyn_breast",
+      "pediatrics"
+    ],
+    "aliases": [
+      "指尖采血特写手",
+      "测血糖指侧采血手势",
+      "按压棉球分体包"
+    ],
+    "objects": [
+      "展示无名指侧面采血位点的手部剪纸",
+      "无菌按压干棉球剪纸"
+    ],
+    "topics": [
+      "blood_glucose_monitoring",
+      "fingerstick_technique",
+      "home_testing"
+    ],
+    "story_roles": [
+      "临床规范操作特写组件"
+    ],
+    "actions": [
+      "定位指侧采血点",
+      "棉球轻按止血"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    420,
+    346
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      432,
+      358
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      420,
+      346
+    ],
+    "transparent_ratio": 0.5777,
+    "opaque_ratio": 0.4223,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于居家测血糖规范指腹侧面采血（避开指尖正中痛觉密集区）与干棉球按压止血演示的分体手部特写组件。",
+  "asset": {
+    "asset_id": "finger_side_hand",
+    "bundle_part_id": "finger_side_hand",
+    "path": "files/finger_side_hand.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      420,
+      346
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "finger_side_hand",
+      "bundle_part_id": "finger_side_hand",
+      "path": "files/finger_side_hand.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        420,
+        346
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "cotton_press_pad",
+      "bundle_part_id": "cotton_press_pad",
+      "path": "files/cotton_press_pad.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        412,
+        411
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 16.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "c13066bdac9bf6a1a5fd7c5d661758a76f9ab6a5d293a39f1773d7a735a88c3d",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "c13066bdac9bf6a1a5fd7c5d661758a76f9ab6a5d293a39f1773d7a735a88c3d",
+      "source_size": {
+        "width": 432,
+        "height": 358
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0335
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9665
+      },
+      "span_cm": 16.0,
+      "basis": "主部件像素高度 [12, 346] 对应设计高度 16.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "closeup_hand_fingerstick_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/finger_side_hand.webp",
+      "role": "payload",
+      "sha256": "c13066bdac9bf6a1a5fd7c5d661758a76f9ab6a5d293a39f1773d7a735a88c3d",
+      "bytes": 20878
+    },
+    {
+      "path": "files/cotton_press_pad.webp",
+      "role": "payload",
+      "sha256": "157fdd9de6a563fd762ca4bf23f1e2ab51ceed837704ece64f591adf35786a0c",
+      "bytes": 37598
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c541f3cb980ca11c75fcb992f6527ba00c260e4364523ff86ef2cce947d960cd",
+      "bytes": 86179
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c25fbd95226ad9e54b385c2e15decbff55d21a4db32262a88460bb79432792e5",
+      "bytes": 546
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:closeup_hand_fingerstick_papercut_v1@09f5fc38e514c6d5d040",
+    "source_record_sha256": "afa0a9ee89255048283d52582cfa9cfa3b6392e847d9443dfe89eb03f6a14cc1",
+    "encodings": [
+      {
+        "path": "files/finger_side_hand.png",
+        "encoded_path": "files/finger_side_hand.webp",
+        "source_sha256": "d6f5ed9b5dbc4da57b2a074fa29a6b28cfa82913813659ca6fc9f0443ee17a35",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 432,
+        "height": 358,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/cotton_press_pad.png",
+        "encoded_path": "files/cotton_press_pad.webp",
+        "source_sha256": "f9f9d01f7237a35dd87d3d8556444f3699f94f438342f11251edda358d80335e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 424,
+        "height": 423,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3963059750be7e7a6160"
+}

@@ -1,0 +1,255 @@
+{
+  "schema": "animation_element/v1",
+  "id": "puppet_elder_mobility_aid_papercut_v1",
+  "title": "公共康复/助行长者全身 2.5 头身纸偶骨架（含三档说话口型）",
+  "kind": "transparent_subject",
+  "entry": "files/atlas.webp",
+  "tags": [
+    "papercut_theatre",
+    "characters",
+    "puppet_rig",
+    "康复长者",
+    "防跌倒",
+    "助行手杖",
+    "2.5头身"
+  ],
+  "discovery": {
+    "category": "characters",
+    "display_title": "康复/行动受限长者全身 2.5 头身纸偶骨架（含说话口型贴片）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "cardiovascular",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "助行长辈纸偶",
+      "防跌倒老人骨架",
+      "康复老年患者纸偶",
+      "puppet_elder_mobility_aid_papercut"
+    ],
+    "objects": [
+      "银发松绿针织开衫持稳行手杖的独立老年康复体态 2.5 头身纸偶骨架"
+    ],
+    "topics": [
+      "fall_prevention",
+      "osteoporosis",
+      "stroke_rehab",
+      "joint_care"
+    ],
+    "story_roles": [
+      "老年康复与防跌倒主角",
+      "慢病居家照护角色"
+    ],
+    "actions": [
+      "持杖稳立",
+      "眨眼",
+      "开口交流",
+      "抬手示意"
+    ],
+    "patient_tasks": [
+      "康复训练",
+      "防跌倒改造",
+      "复诊随访"
+    ],
+    "audiences": [
+      "老年患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "puppet_rig",
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "papercut_rig_pack",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    1322,
+    692
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1334,
+      704
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      1322,
+      692
+    ],
+    "transparent_ratio": 0.551,
+    "opaque_ratio": 0.4338,
+    "translucent_ratio": 0.0146,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 173,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending",
+    "assembly_qa": "checked_6_pose_3_bg_sheet"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "专为骨质疏松防跌倒、卒中后康复、关节退变与居家适老化科普设计的持手杖稳行长者 2.5 头身纸偶骨架，含三档说话口型贴片。",
+  "asset": {
+    "asset_id": "puppet_elder_mobility_aid_papercut_v1",
+    "path": "files/atlas.webp",
+    "visual_layer": "character",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "公共通用 2.5 头身立体剪纸角色，不含私有作者身份特征，不替代真实临床体征演示。",
+    "content_bounds": [
+      12,
+      12,
+      1322,
+      692
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "puppet_elder_mobility_aid_papercut_v1_atlas",
+      "bundle_part_id": "atlas",
+      "path": "files/atlas.webp",
+      "role": "atlas",
+      "visual_layer": "character",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        1322,
+        692
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+    },
+    {
+      "asset_id": "puppet_elder_mobility_aid_papercut_v1_rig",
+      "bundle_part_id": "rig",
+      "path": "files/rig.json",
+      "role": "rig",
+      "visual_layer": "rig_spec",
+      "medical": false
+    }
+  ],
+  "registration": {
+    "rig_file": "files/rig.json",
+    "facing": "right",
+    "sourceFacesRight": true,
+    "hasStaticLowerBody": true
+  },
+  "human_scale": {
+    "nominal_height_cm": 160.0,
+    "height_status": "stylized_chibi_2_5_head_reference",
+    "scale_family": "papercut_2_5_head_elder_rehab",
+    "pose": "papercut_fullbody",
+    "subject": "character",
+    "head_height_ratio": 0.4181,
+    "source_sha256": "3a9e344fbb12bb4f59db02015aabe15328228393e5597945926f219d358e3def",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "3a9e344fbb12bb4f59db02015aabe15328228393e5597945926f219d358e3def",
+      "source_size": {
+        "width": 1334,
+        "height": 704
+      },
+      "logical_size": {
+        "width": 420,
+        "height": 688
+      },
+      "logical_bounds": [
+        18,
+        16,
+        402,
+        670
+      ],
+      "from": {
+        "x": 0.5,
+        "y": 0.0233
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9738
+      },
+      "span_cm": 160.0,
+      "basis": "2.5头身立体剪纸全身站立骨架，头高占总站高 41.8%，双脚落于逻辑原点 FLOOR，设计身高 160.0cm。"
+    },
+    "source_id": "puppet_elder_mobility_aid_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/atlas.webp",
+      "role": "payload",
+      "sha256": "3a9e344fbb12bb4f59db02015aabe15328228393e5597945926f219d358e3def",
+      "bytes": 541590
+    },
+    {
+      "path": "files/rig.json",
+      "role": "rig",
+      "sha256": "2f085a2c2de54ad2c662df43892a6936d3670f0e8dd25c461dc941961d5bc875",
+      "bytes": 3059
+    },
+    {
+      "path": "samples/assembly-check.jpg",
+      "role": "sample",
+      "sha256": "48b569fb2ab224c46edeed2ca72d312023a163a0b4dd691f5d888f04ed144698",
+      "bytes": 92604
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6003677cba15eedbf70ad09bff28b941dc9b8dc2bd5eefb65b2eb1c15b0332db",
+      "bytes": 56289
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "20882f4feae92393cf4089adbec31c840dc58d379c37209d7d22d051e81670ca",
+      "bytes": 557
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:puppet_elder_mobility_aid_papercut_v1@249afba453d335133ec1",
+    "source_record_sha256": "2972d39096dee76bface616f354c9ce77664927d9715caf19a9e14cc95c127f6",
+    "encodings": [
+      {
+        "path": "files/atlas.png",
+        "encoded_path": "files/atlas.webp",
+        "source_sha256": "42a429d336ba042b36260e43f6cd945dfd9c3af31f6631c48746e8d31050943e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1334,
+        "height": 704,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c95ce6711493722bfd28"
+}

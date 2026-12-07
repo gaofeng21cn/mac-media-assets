@@ -1,0 +1,255 @@
+{
+  "schema": "animation_element/v1",
+  "id": "puppet_teen_student_papercut_v1",
+  "title": "公共青春期学生少年全身 2.5 头身独立比例纸偶骨架（含三档说话口型）",
+  "kind": "transparent_subject",
+  "entry": "files/atlas.webp",
+  "tags": [
+    "papercut_theatre",
+    "characters",
+    "puppet_rig",
+    "青少年",
+    "学生",
+    "2.5头身"
+  ],
+  "discovery": {
+    "category": "characters",
+    "display_title": "青春期学生少年全身 2.5 头身独立比例纸偶骨架（含说话口型贴片）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "ent_eye_dental",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "青少年学生纸偶",
+      "中学生剪纸骨架",
+      "少年患者形象",
+      "puppet_teen_student_papercut"
+    ],
+    "objects": [
+      "松绿米白无标校服夹克配卡其裤的独立少年比例 2.5 头身纸偶骨架"
+    ],
+    "topics": [
+      "myopia_prevention",
+      "adolescent_growth",
+      "school_health",
+      "sleep_hygiene"
+    ],
+    "story_roles": [
+      "青少年科普主角",
+      "校园健康与近视防控角色"
+    ],
+    "actions": [
+      "站立待机",
+      "眨眼",
+      "开口提问",
+      "摊手交流",
+      "低头阅读"
+    ],
+    "patient_tasks": [
+      "视力防控",
+      "作息调整",
+      "就医沟通"
+    ],
+    "audiences": [
+      "青少年与家长"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "puppet_rig",
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "papercut_rig_pack",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    1344,
+    622
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1356,
+      634
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      1344,
+      622
+    ],
+    "transparent_ratio": 0.4632,
+    "opaque_ratio": 0.5204,
+    "translucent_ratio": 0.016,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 998,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending",
+    "assembly_qa": "checked_6_pose_3_bg_sheet"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "专为青少年近视防控、生长发育、HPV/疫苗预防、睡眠情绪与口腔正畸科普设计的独立少年体态 2.5 头身纸偶骨架（无校徽通用校服），含三档说话口型贴片。",
+  "asset": {
+    "asset_id": "puppet_teen_student_papercut_v1",
+    "path": "files/atlas.webp",
+    "visual_layer": "character",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "公共通用 2.5 头身立体剪纸角色，不含私有作者身份特征，不替代真实临床体征演示。",
+    "content_bounds": [
+      12,
+      12,
+      1344,
+      622
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "puppet_teen_student_papercut_v1_atlas",
+      "bundle_part_id": "atlas",
+      "path": "files/atlas.webp",
+      "role": "atlas",
+      "visual_layer": "character",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        1344,
+        622
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+    },
+    {
+      "asset_id": "puppet_teen_student_papercut_v1_rig",
+      "bundle_part_id": "rig",
+      "path": "files/rig.json",
+      "role": "rig",
+      "visual_layer": "rig_spec",
+      "medical": false
+    }
+  ],
+  "registration": {
+    "rig_file": "files/rig.json",
+    "facing": "right",
+    "sourceFacesRight": true,
+    "hasStaticLowerBody": true
+  },
+  "human_scale": {
+    "nominal_height_cm": 158.0,
+    "height_status": "stylized_chibi_2_5_head_reference",
+    "scale_family": "papercut_2_5_head_teen",
+    "pose": "papercut_fullbody",
+    "subject": "character",
+    "head_height_ratio": 0.4051,
+    "source_sha256": "b4e1502d1d30aeabe76dada9e0cd485a4eb7f09c2896af1e0eb67b14fbe8e794",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "b4e1502d1d30aeabe76dada9e0cd485a4eb7f09c2896af1e0eb67b14fbe8e794",
+      "source_size": {
+        "width": 1356,
+        "height": 634
+      },
+      "logical_size": {
+        "width": 321,
+        "height": 773
+      },
+      "logical_bounds": [
+        18,
+        16,
+        303,
+        755
+      ],
+      "from": {
+        "x": 0.5,
+        "y": 0.0207
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9767
+      },
+      "span_cm": 158.0,
+      "basis": "2.5头身立体剪纸全身站立骨架，头高占总站高 40.5%，双脚落于逻辑原点 FLOOR，设计身高 158.0cm。"
+    },
+    "source_id": "puppet_teen_student_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/atlas.webp",
+      "role": "payload",
+      "sha256": "b4e1502d1d30aeabe76dada9e0cd485a4eb7f09c2896af1e0eb67b14fbe8e794",
+      "bytes": 565460
+    },
+    {
+      "path": "files/rig.json",
+      "role": "rig",
+      "sha256": "e255b2628b6f3da678f41511da2477faa872e330e9bc7c3a8ca0ac26bda840f3",
+      "bytes": 3085
+    },
+    {
+      "path": "samples/assembly-check.jpg",
+      "role": "sample",
+      "sha256": "c101401a382f0372362c32c8ac6a639095e627e24c4024826d99a82a293038c1",
+      "bytes": 84047
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ce3fe4e25b220a8d3d013df7304b8dc6f1f2397f38abe0e69ca65124d582b870",
+      "bytes": 60565
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ca140922bbffc52716679a4adcac5e7330f59674bdf0d32f332e947010c753bf",
+      "bytes": 551
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:puppet_teen_student_papercut_v1@04ef95c570beb158dd72",
+    "source_record_sha256": "3b670119efdb4c95cfcf35823bab3944dfa8a0faff65e696f08feffe72dfb587",
+    "encodings": [
+      {
+        "path": "files/atlas.png",
+        "encoded_path": "files/atlas.webp",
+        "source_sha256": "bad7652bafeb631e87950774d2334b69d69f166cc4ba1f9c3b3fbbb246ca8e85",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1356,
+        "height": 634,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "00ab5907fcbdb1aa9587"
+}

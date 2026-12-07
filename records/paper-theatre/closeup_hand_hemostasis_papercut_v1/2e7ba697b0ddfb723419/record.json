@@ -1,0 +1,240 @@
+{
+  "schema": "animation_element/v1",
+  "id": "closeup_hand_hemostasis_papercut_v1",
+  "title": "前臂浅表伤口与纱布直接按压止血手势分体包",
+  "kind": "transparent_subject",
+  "entry": "files/forearm_wound_base.webp",
+  "tags": [
+    "papercut_theatre",
+    "characters",
+    "closeup_hand",
+    "按压止血",
+    "伤口护理"
+  ],
+  "discovery": {
+    "category": "characters",
+    "display_title": "前臂擦伤局部与直接按压止血手势分体包",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "pediatrics",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "直接压迫止血特写",
+      "伤口纱布按压手势",
+      "抽血后按压示意"
+    ],
+    "objects": [
+      "带浅表擦伤示意的前臂剪纸",
+      "持无菌折叠纱布向下稳压的手部剪纸"
+    ],
+    "topics": [
+      "first_aid_hemostasis",
+      "wound_care",
+      "venipuncture_aftercare"
+    ],
+    "story_roles": [
+      "急救与护理规范手势特写"
+    ],
+    "actions": [
+      "覆盖无菌纱布",
+      "持续垂直按压止血"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    420,
+    141
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      432,
+      153
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      420,
+      141
+    ],
+    "transparent_ratio": 0.496,
+    "opaque_ratio": 0.504,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于外伤急救直接压迫止血、疫苗/抽血后正确按压不揉搓、日常擦伤清创包扎演示的前臂与按压手势分体组件。",
+  "asset": {
+    "asset_id": "forearm_wound_base",
+    "bundle_part_id": "forearm_wound_base",
+    "path": "files/forearm_wound_base.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      420,
+      141
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "forearm_wound_base",
+      "bundle_part_id": "forearm_wound_base",
+      "path": "files/forearm_wound_base.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        420,
+        141
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "pressing_gauze_hand",
+      "bundle_part_id": "pressing_gauze_hand",
+      "path": "files/pressing_gauze_hand.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        409,
+        420
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 18.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "d547936d57bb39adc09f79509c2f0ca4885a38c077ca4c4ac9896c47302d3f6c",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "d547936d57bb39adc09f79509c2f0ca4885a38c077ca4c4ac9896c47302d3f6c",
+      "source_size": {
+        "width": 432,
+        "height": 153
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0784
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9216
+      },
+      "span_cm": 18.0,
+      "basis": "主部件像素高度 [12, 141] 对应设计高度 18.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "closeup_hand_hemostasis_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/forearm_wound_base.webp",
+      "role": "payload",
+      "sha256": "d547936d57bb39adc09f79509c2f0ca4885a38c077ca4c4ac9896c47302d3f6c",
+      "bytes": 9190
+    },
+    {
+      "path": "files/pressing_gauze_hand.webp",
+      "role": "payload",
+      "sha256": "0d4b4b293fcea30431cf4696f057152f3513b886c632a5ee597ae980f0c51a7a",
+      "bytes": 27130
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c2915db128d2ea5acf205d466788d553aa4a84a47cb542d369807c7369271d39",
+      "bytes": 70313
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d2f93b9582cfd91118f1b8e090770050fd3c6fa02552cb63cd1d768f056c2cc7",
+      "bytes": 543
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:closeup_hand_hemostasis_papercut_v1@c3a8b406b0573b06dbcd",
+    "source_record_sha256": "99adb1e7db05ec072508dea2e90ee247dd2406fc96671a3d256fc3f9b73810f1",
+    "encodings": [
+      {
+        "path": "files/forearm_wound_base.png",
+        "encoded_path": "files/forearm_wound_base.webp",
+        "source_sha256": "e50e223e9b7a21477be36de31bc7fb1f402b9b1df777bf3a471edc6dae9f8262",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 432,
+        "height": 153,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/pressing_gauze_hand.png",
+        "encoded_path": "files/pressing_gauze_hand.webp",
+        "source_sha256": "88fa27aba7e8f647a2152b82de103d5f68a6aa2769767581bcde05f9efc66b73",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 421,
+        "height": 432,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2e7ba697b0ddfb723419"
+}
