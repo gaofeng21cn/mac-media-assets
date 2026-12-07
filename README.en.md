@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/mac-media-assets-logo-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/branding/mac-media-assets-logo.png" />
-    <img src="assets/branding/mac-media-assets-logo.png" alt="Med Auto Cast Assets logo" width="132" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/mac-media-assets-logo-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/mac-media-assets-logo.webp" />
+    <img src="assets/branding/mac-media-assets-logo.webp" alt="Med Auto Cast Assets logo" width="132" decoding="async" />
   </picture>
 </p>
 
@@ -18,9 +18,9 @@ Let MAC find and import assets for your project, or download the source media fo
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/mac-media-assets-overview-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/branding/mac-media-assets-overview.png" />
-    <img src="assets/branding/mac-media-assets-overview.png" alt="Med Auto Cast Assets workflow overview" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/mac-media-assets-overview-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/mac-media-assets-overview.webp" />
+    <img src="assets/branding/mac-media-assets-overview.webp" alt="Med Auto Cast Assets workflow overview" width="100%" decoding="async" loading="lazy" />
   </picture>
 </p>
 
