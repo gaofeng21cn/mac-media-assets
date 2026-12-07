@@ -1,0 +1,38 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_e3ef5f5db174d29cc58c",
+  "title": "three-backgrounds",
+  "kind": "image",
+  "entry": "files/payload.jpg",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/puppet_adult_woman_papercut_v1/9f6ce90a30577fbaf2b3/samples/three-backgrounds.jpg",
+    "source_sha256": "e3ef5f5db174d29cc58c761fe0e68f2e8b6174a9b46f9a55c9d831f5d6d7e10c"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.jpg",
+      "role": "payload",
+      "sha256": "e3ef5f5db174d29cc58c761fe0e68f2e8b6174a9b46f9a55c9d831f5d6d7e10c",
+      "bytes": 74381
+    }
+  ],
+  "content_bounds": [
+    0,
+    0,
+    1020,
+    384
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "309f7c74473e006cb9e5"
+}

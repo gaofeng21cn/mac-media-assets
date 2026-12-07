@@ -1,0 +1,38 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_a3f272d9945bf90ed696",
+  "title": "assembly-check",
+  "kind": "image",
+  "entry": "files/payload.jpg",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/puppet_pregnant_woman_papercut_v1/72a5140650ac3aa68b1a/samples/assembly-check.jpg",
+    "source_sha256": "a3f272d9945bf90ed69650b87d5214f6cf106a3c3fb50053165096835babe825"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.jpg",
+      "role": "payload",
+      "sha256": "a3f272d9945bf90ed69650b87d5214f6cf106a3c3fb50053165096835babe825",
+      "bytes": 80404
+    }
+  ],
+  "content_bounds": [
+    0,
+    0,
+    1020,
+    840
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "cda89b5840fa78cbf36a"
+}

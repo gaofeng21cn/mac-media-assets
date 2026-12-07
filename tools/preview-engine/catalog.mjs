@@ -5,6 +5,27 @@ export const STYLE_OPTIONS = [
   { value: 'paper_collage', label: '手绘水彩拼贴 (paper_collage)' },
 ];
 
+export const PACK_OPTIONS = [
+  { value: 'all', label: '全部分包' },
+  { value: 'papercut-core', label: '剪纸核心包' },
+  { value: 'papercut', label: '剪纸百科包' },
+  { value: 'legacy-collage', label: '老版拼贴归档' },
+];
+
+export function matchesPack(row, pack, discoveryAssets = {}) {
+  if (!pack || pack === 'all') return true;
+  const fields = discoveryAssets?.[row.source_id] ?? row.discovery ?? {};
+  const styles = assetStyles(row, discoveryAssets);
+  if (pack === 'papercut') return styles.includes('papercut_theatre');
+  return fields.pack_tier === pack;
+}
+
+export function matchesSystem(row, system, discoveryAssets = {}) {
+  if (!system || system === 'all') return true;
+  const fields = discoveryAssets?.[row.source_id] ?? row.discovery ?? {};
+  return (fields.medical_systems ?? []).includes(system);
+}
+
 export function assetStyles(row, discoveryAssets = {}) {
   const curated = discoveryAssets?.[row.source_id]?.style ?? row.discovery?.style;
   const list = Array.isArray(curated) ? curated : curated ? [curated] : [];

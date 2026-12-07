@@ -1,0 +1,38 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_3fae4d6b86e47b970248",
+  "title": "atlas",
+  "kind": "image",
+  "entry": "files/payload.webp",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/puppet_adult_man_papercut_v1/390b3499e46d7e795896/files/atlas.webp",
+    "source_sha256": "3fae4d6b86e47b97024872305f8f8ea65103eb74c44aeabdbf1602315c0a6e1f"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3fae4d6b86e47b97024872305f8f8ea65103eb74c44aeabdbf1602315c0a6e1f",
+      "bytes": 971944
+    }
+  ],
+  "content_bounds": [
+    16,
+    16,
+    1368,
+    1215
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "cac6eb0c760447577677"
+}

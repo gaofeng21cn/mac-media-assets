@@ -1,0 +1,38 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_a131fbd524440eaa99d7",
+  "title": "assembly-check",
+  "kind": "image",
+  "entry": "files/payload.jpg",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/puppet_clinician_generic_papercut_v1/40bb6912cde4db02e715/samples/assembly-check.jpg",
+    "source_sha256": "a131fbd524440eaa99d7e5aa120f35b3b3665579045de59b0213267b02d0b738"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.jpg",
+      "role": "payload",
+      "sha256": "a131fbd524440eaa99d7e5aa120f35b3b3665579045de59b0213267b02d0b738",
+      "bytes": 71860
+    }
+  ],
+  "content_bounds": [
+    0,
+    0,
+    1020,
+    840
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "9d546fc6eafedf924c78"
+}

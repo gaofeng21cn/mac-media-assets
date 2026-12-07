@@ -1,0 +1,38 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_788f6cea964654d6a247",
+  "title": "assembly-check",
+  "kind": "image",
+  "entry": "files/payload.jpg",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/puppet_adult_woman_papercut_v1/9f6ce90a30577fbaf2b3/samples/assembly-check.jpg",
+    "source_sha256": "788f6cea964654d6a2474db8f780e38e48840a5e6a8ebaef57d1765a4ce7950c"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.jpg",
+      "role": "payload",
+      "sha256": "788f6cea964654d6a2474db8f780e38e48840a5e6a8ebaef57d1765a4ce7950c",
+      "bytes": 77937
+    }
+  ],
+  "content_bounds": [
+    0,
+    0,
+    1020,
+    840
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "c30464749ce0caaf3203"
+}

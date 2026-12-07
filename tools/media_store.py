@@ -366,6 +366,10 @@ def main():
     parser.add_argument('--cache', type=Path)
     parser.add_argument('--id', action='append')
     parser.add_argument('--category')
+    parser.add_argument('--style')
+    parser.add_argument('--pack')
+    parser.add_argument('--system')
+    parser.add_argument('--pair-group')
     parser.add_argument('--query')
     parser.add_argument('--source-root', type=Path)
     parser.add_argument('--offline', action='store_true')
@@ -382,9 +386,11 @@ def main():
         elif args.command == 'cache-prune':
             result = prune(args.cache, args.target_bytes, apply=args.apply)
         else:
-            if args.command == 'fetch' and not (args.id or args.category or args.query):
+            if args.command == 'fetch' and not (args.id or args.category or args.query or args.style or args.pack or args.system or args.pair_group):
                 parser.error('fetch 需要精确素材、分类或查询条件；不会默认下载全库')
-            rows = select(args.root, args.id, category=args.category, text=args.query)
+            rows = select(args.root, args.id, category=args.category, text=args.query,
+                          style=args.style, pack=args.pack, system=args.system,
+                          pair_group=args.pair_group)
             result = plan(args.root, rows, args.cache) if args.command == 'plan' else fetch(
                 args.root, rows, args.cache, offline=args.offline, source_root=args.source_root,
                 pin=args.pin, max_bytes=args.max_bytes)

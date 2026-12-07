@@ -1,5 +1,5 @@
 import {PaperStage, phase, arc, lerp} from './paper-runtime.mjs';
-import {loadCatalog, available, assetStyles, filterRowsByStyle} from './catalog.mjs';
+import {loadCatalog, available, assetStyles, filterRowsByStyle, PACK_OPTIONS, matchesPack, matchesSystem} from './catalog.mjs';
 
 const root = new URL('../../', location.href);
 const [allRows, assemblies, kits, discovery, coverage, taxonomy] = await Promise.all([
@@ -63,6 +63,8 @@ const select = document.querySelector('#shot');
 const categoryFilter = document.querySelector('#category-filter');
 const styleSummary = document.querySelector('#style-summary');
 const galleryGrid = document.querySelector('#gallery-grid');
+const systemFilter = document.querySelector('#system-filter');
+const packFilter = document.querySelector('#pack-filter');
 
 for (const cat of taxonomy.categories || []) {
   if (['bgm', 'sfx'].includes(cat.id)) continue;
@@ -70,6 +72,12 @@ for (const cat of taxonomy.categories || []) {
   opt.value = cat.id;
   opt.textContent = `${cat.label} (${cat.id})`;
   categoryFilter.append(opt);
+}
+for (const system of taxonomy.medical_systems || []) {
+  const opt = document.createElement('option'); opt.value = system.id; opt.textContent = system.label; systemFilter.append(opt);
+}
+for (const pack of PACK_OPTIONS) {
+  const opt = document.createElement('option'); opt.value = pack.value; opt.textContent = pack.label; packFilter.append(opt);
 }
 
 const recipes = {};
@@ -90,6 +98,13 @@ for (const item of assemblyConfig.filter(c => c.preview_asset_id)) {
 }
 
 const assets = {};
+const previewCanvas = document.querySelector('#stage');
+let previewVisible = false;
+const viewportObserver = new IntersectionObserver(entries => {
+  const inView = entries[0].isIntersecting;
+  if (inView && !previewVisible) requestAnimationFrame(loop);
+  previewVisible = inView;
+});
 const assetVersions = {};
 const recordCache = new Map();
 
@@ -122,6 +137,11 @@ async function ensureVersionLoaded(row) {
             : null
           : null) || p.content_bounds,
     };
+  }
+  const rigPart = rec.asset_bundle?.find(p => p.role === 'rig' || p.path?.endsWith('/rig.json'));
+  if (rigPart) {
+    const file = row.payload.find(f => f.path.endsWith('/' + rigPart.path));
+    if (file) versionAssets.__rig = await (await fetch(new URL(file.path, root))).json();
   }
   assetVersions[row.id] = versionAssets;
   return versionAssets;
@@ -337,7 +357,7 @@ let selected = location.hash.slice(1) || 'report_handoff';
 const slider = document.querySelector('#time');
 const clock = document.querySelector('#clock');
 const notes = document.querySelector('#notes');
-let start = 0, playing = false, enableSound = false, audio = null;
+let start = 0, animationEpoch = performance.now(), playing = false, enableSound = false, audio = null;
 
 function visibleItems() {
   if (activeStyle === 'all') return allItems;
@@ -364,6 +384,8 @@ function renderGallery() {
   const wantedCat = categoryFilter.value;
   const shown = filteredByStyle
     .filter(r => !wantedCat || (discoveryAssets[r.source_id]?.category || r.discovery?.category) === wantedCat)
+    .filter(r => matchesSystem(r, systemFilter.value, discoveryAssets))
+    .filter(r => matchesPack(r, packFilter.value, discoveryAssets))
     .sort((a, b) => (discoveryAssets[a.source_id]?.display_title || a.title).localeCompare(discoveryAssets[b.source_id]?.display_title || b.title, 'zh-CN'));
 
   const ptCount = filterRowsByStyle(currentVisualRows, 'papercut_theatre', discoveryAssets).length;
@@ -409,13 +431,27 @@ function renderGallery() {
     card.append(meta, titleEl, idEl);
     card.onclick = async () => {
       await ensureVersionLoaded(row);
+      if (row.discovery?.pair_group_id) {
+        for (const peer of currentVisualRows.filter(r => r.discovery?.pair_group_id === row.discovery.pair_group_id)) {
+          await ensureVersionLoaded(peer);
+        }
+      }
       const showcaseId = `papercut:${row.source_id}`;
-      if (papercutShowcases.some(s => s.id === showcaseId) && visibleItems().some(s => s.id === showcaseId)) {
+      if (row.discovery?.pair_group_id) {
+        customRowPreview = row;
+        animationEpoch = performance.now();
+        for (const key of Object.keys(assets)) delete assets[key];
+        Object.assign(assets, assetVersions[row.id] || {});
+        selected = `asset:${row.source_id}`;
+        notes.textContent = `${titleEl.textContent} · ${row.discovery.pair_group_id} · 1:1 对照与叠影比较。`;
+        render(0);
+      } else if (papercutShowcases.some(s => s.id === showcaseId) && visibleItems().some(s => s.id === showcaseId)) {
         customRowPreview = null;
         select.value = showcaseId;
         await choose();
       } else {
         customRowPreview = row;
+        animationEpoch = performance.now();
         for (const key of Object.keys(assets)) delete assets[key];
         Object.assign(assets, assetVersions[row.id] || {});
         selected = `asset:${row.source_id}`;
@@ -428,11 +464,91 @@ function renderGallery() {
   }
 }
 
+let pairOverlay = false;
+
+function drawPairComparison(row, t) {
+  const members = currentVisualRows.filter(r => r.discovery?.pair_group_id === row.discovery.pair_group_id)
+    .sort((a, b) => ({normal: 0, relieved: 1, pathology: 2}[a.discovery?.state_role] ?? 9)
+      - ({normal: 0, relieved: 1, pathology: 2}[b.discovery?.state_role] ?? 9));
+  const ctx = previewCanvas.getContext('2d');
+  ctx.fillStyle = '#fcf7ea'; ctx.fillRect(0, 0, previewCanvas.width, previewCanvas.height);
+  ctx.fillStyle = '#183b32'; ctx.font = '24px system-ui'; ctx.textAlign = 'center';
+  const draw = (member, x, alpha = 1) => {
+    const item = assetVersions[member.id]?.[member.source_id];
+    if (!item?.image) return;
+    const bounds = item.bounds || [0, 0, item.image.width, item.image.height];
+    const [sx, sy, ex, ey] = bounds, sw = ex - sx, sh = ey - sy;
+    const scale = Math.min(500 / sw, 550 / sh);
+    ctx.globalAlpha = alpha;
+    ctx.drawImage(item.image, sx, sy, sw, sh, x - sw * scale / 2, 380 - sh * scale / 2, sw * scale, sh * scale);
+    ctx.globalAlpha = 1;
+  };
+  if (pairOverlay) {
+    draw(members[0], 640); draw(members.at(-1), 640, .5 + .25 * Math.sin(t * Math.PI * 2));
+    ctx.fillText('叠影对比 · 正常 / 病理', 640, 52);
+  } else {
+    draw(members[0], 330); draw(members.at(-1), 950);
+    ctx.fillText(members[0]?.discovery?.state_role || '对照', 330, 52);
+    ctx.fillText(members.at(-1)?.discovery?.state_role || '对照', 950, 52);
+  }
+}
+
+function drawPuppetRig(row, t) {
+  const version = assetVersions[row.id] || {}, rig = version.__rig;
+  const atlas = version[row.source_id + ':' + row.source_id + '_atlas'];
+  if (!rig || !atlas?.image) return false;
+  const ctx = previewCanvas.getContext('2d');
+  ctx.fillStyle = '#fcf7ea'; ctx.fillRect(0, 0, previewCanvas.width, previewCanvas.height);
+  const scale = Math.min(previewCanvas.width * .42 / rig.logicalWidth, previewCanvas.height * .70 / rig.logicalHeight);
+  const [ox, oy] = rig.origin, joints = rig.joints, cx = previewCanvas.width / 2, cy = previewCanvas.height * .86;
+  const mouth = Math.sin(t * Math.PI * 2) > .25 ? rig.mouthVisemes.midOpen :
+    Math.sin(t * Math.PI * 2) > -.2 ? rig.mouthVisemes.softOpen : rig.mouthVisemes.closed;
+  const blink = t % 3.7 < .14;
+  const drawPart = (name, wx, wy, rotation = 0, factor = 1) => {
+    const part = rig.parts[name]; if (!part) return;
+    const w = part.w * scale * factor, h = part.h * scale * factor;
+    ctx.save(); ctx.translate(wx, wy); ctx.rotate(-rotation - (part.baseRot || 0));
+    ctx.drawImage(atlas.image, part.x, part.y, part.w, part.h, -part.pivotX * w, -part.pivotY * h, w, h); ctx.restore();
+  };
+  const at = (joint, parent, base, parentRotation = 0) => {
+    const dx = (joint.x - parent.x) * scale;
+    const dy = (joint.y - parent.y) * scale;
+    const cosine = Math.cos(parentRotation);
+    const sine = Math.sin(parentRotation);
+    return [base[0] + dx * cosine - dy * sine, base[1] + dx * sine + dy * cosine];
+  };
+  const origin = {x: ox, y: oy};
+  const lower = at(joints.lowerBody, origin, [cx, cy]);
+  drawPart('lower_body', ...lower, joints.lowerBody.restRot || 0, joints.lowerBody.scale || 1);
+  const torsoBase = [cx, cy - Math.sin(t * Math.PI * 2) * 3];
+  const torso = at(joints.torso, origin, torsoBase);
+  const torsoRotation = joints.torso.restRot || 0;
+  const far = at(joints.armFarUpper, joints.torso, torso, torsoRotation);
+  drawPart(rig.forearmFarVariants?.rest || 'arm_far_arm', ...far, torsoRotation + (joints.armFarUpper.restRot || 0), joints.armFarUpper.scale || 1);
+  drawPart('torso', ...torso, torsoRotation, joints.torso.scale || 1);
+  const head = at(joints.head, joints.torso, torso, torsoRotation);
+  drawPart(blink ? rig.expressions.blink : mouth || rig.expressions.neutral, ...head, joints.head.restRot || 0, joints.head.scale || 1);
+  const wave = -.38 * Math.max(0, Math.sin(t * Math.PI * 2));
+  const upper = at(joints.armNearUpper, joints.torso, torso, torsoRotation);
+  const upperRotation = torsoRotation + (joints.armNearUpper.restRot || 0) + wave;
+  drawPart('arm_near_upper', ...upper, upperRotation, joints.armNearUpper.scale || 1);
+  const forearm = at(joints.armNearForearm, joints.armNearUpper, upper, upperRotation);
+  const forearmRotation = upperRotation + (joints.armNearForearm.restRot || 0) + wave * .45;
+  drawPart(rig.forearmNearVariants.rest, ...forearm, forearmRotation, joints.armNearForearm.scale || 1);
+  return true;
+}
+
 function duration() {
   return recipes[selected]?.recipe.duration || 6;
 }
 
 function render(t) {
+  if (customRowPreview?.discovery?.pair_group_id) {
+    drawPairComparison(customRowPreview, t); slider.value = t; clock.value = t.toFixed(2); return;
+  }
+  if (customRowPreview && drawPuppetRig(customRowPreview, t)) {
+    slider.value = t; clock.value = t.toFixed(2); return;
+  }
   scene(selected, t);
   slider.value = t;
   clock.value = t.toFixed(2);
@@ -466,7 +582,9 @@ async function choose() {
     const row = byId.get(part.asset_id);
     if (row) await ensureVersionLoaded(row);
     Object.assign(assets, assetVersions[part.asset_id] || {});
+    if (row && assetVersions[row.id]?.__rig) customRowPreview = row;
   }
+  animationEpoch = performance.now();
   slider.max = duration();
   playing = false;
   audio?.pause();
@@ -484,8 +602,21 @@ styleSelect.onchange = async () => {
   if (select.value) await choose();
 };
 categoryFilter.onchange = renderGallery;
+systemFilter.onchange = renderGallery;
+packFilter.onchange = renderGallery;
+document.querySelector('#pair-mode').onclick = () => {
+  pairOverlay = !pairOverlay;
+  const button = document.querySelector('#pair-mode');
+  button.textContent = pairOverlay ? '左右并排对照' : '叠影闪烁对比';
+  button.setAttribute('aria-pressed', String(pairOverlay));
+  if (customRowPreview?.discovery?.pair_group_id) render(+slider.value);
+};
 select.onchange = () => { choose(); };
-slider.oninput = () => { playing = false; audio?.pause(); render(+slider.value); };
+slider.oninput = () => {
+  playing = false; audio?.pause();
+  animationEpoch = performance.now() - Number(slider.value) * 1000;
+  render(+slider.value);
+};
 document.querySelector('#play').onclick = () => {
   playing = !playing;
   start = performance.now() - Number(slider.value) * 1000;
@@ -506,12 +637,16 @@ function loop(now) {
       audio?.pause();
     }
     render(t);
+  } else if (customRowPreview) {
+    render((now - animationEpoch) / 1000);
   }
-  requestAnimationFrame(loop);
+  if (previewVisible && (playing || customRowPreview)) {
+    requestAnimationFrame(loop);
+  }
 }
 
 await choose();
-requestAnimationFrame(loop);
+viewportObserver.observe(previewCanvas);
 
 window.__seek = t => { playing = false; audio?.pause(); render(Math.max(0, Math.min(duration(), t))); };
 window.__select = async id => {

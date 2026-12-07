@@ -1,0 +1,38 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_4af912d8e79baef9c9af",
+  "title": "three-backgrounds",
+  "kind": "image",
+  "entry": "files/payload.jpg",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/puppet_adult_man_papercut_v1/390b3499e46d7e795896/samples/three-backgrounds.jpg",
+    "source_sha256": "4af912d8e79baef9c9afc5a92ce2209c2aa20ca7eae6518514db4a5f1187f04c"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.jpg",
+      "role": "payload",
+      "sha256": "4af912d8e79baef9c9afc5a92ce2209c2aa20ca7eae6518514db4a5f1187f04c",
+      "bytes": 68584
+    }
+  ],
+  "content_bounds": [
+    0,
+    0,
+    1020,
+    384
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "838d9aa22555671984d5"
+}

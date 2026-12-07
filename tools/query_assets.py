@@ -192,7 +192,8 @@ def query(root=ROOT, *, text=None, kind=None, series=None, scope=None,
           collection=None, maturity_stage=None, layering=None,
           include_provenance=False, limit=None, character_role=None,
           pose=None, asset_id=None, all_versions=False, include_withdrawn=False,
-          topic=None, system=None, patient_task=None, style=None):
+          topic=None, system=None, patient_task=None, style=None, pack=None,
+          pair_group=None, state_role=None):
     root = Path(root)
     pose = {'伸手': 'reach', '接取': 'reach', '递接': 'reach', '伸手接取': 'reach',
             '行走': 'walk', '站立': 'stand', '站姿': 'stand', '坐姿': 'seated', '坐下': 'seated', '躺卧': 'lying', '躺姿': 'lying',
@@ -201,11 +202,39 @@ def query(root=ROOT, *, text=None, kind=None, series=None, scope=None,
     discovery = load(root / 'collections/discovery.json', {}).get('assets', {})
     coverage = load(root / 'collections/character-coverage.json', {})
     layer_contracts = load(root / 'collections/layer-contracts.json', {}).get('contracts', {})
-    taxonomy = load(root / 'collections/taxonomy.json', {}).get('categories', [])
+    taxonomy_data = load(root / 'collections/taxonomy.json', {})
+    taxonomy = taxonomy_data.get('categories', [])
+    medical_systems = taxonomy_data.get('medical_systems', [])
     character_scale = load(root / 'collections/character-scale.json', {}).get('assets', {})
     category_ids = {item['label']: item['id'] for item in taxonomy}
     categories = {item['id']: item['label'] for item in taxonomy}
     category = category_ids.get(category, category)
+    system_aliases = {}
+    for item in medical_systems:
+        for name in [item.get('id'), item.get('label'), *item.get('aliases', [])]:
+            if name:
+                system_aliases[str(name).casefold()] = item['id']
+    requested_system = system_aliases.get(str(system).casefold(), system) if system else None
+    system_terms = {str(system).casefold(), str(requested_system).casefold()} if system else set()
+    if system:
+        selected_system = next((item for item in medical_systems if item.get('id') == requested_system), None)
+        if selected_system:
+            system_terms.update(str(value).casefold() for value in [selected_system.get('label'), *selected_system.get('aliases', [])] if value)
+    packs_config = load(root / 'collections/packs.json', {})
+    pack_items = packs_config.get('packs', [])
+    pack_aliases = {alias: item['id'] for item in pack_items if isinstance(item, dict)
+                    for alias in seq(item.get('aliases'))}
+    pack = pack_aliases.get(pack, pack)
+    pack_def = next((item for item in pack_items if isinstance(item, dict) and item.get('id') == pack), None)
+    if pack and not pack.startswith('specialty:') and pack_def is None:
+        return []
+    specialty_id = None
+    if pack and pack.startswith('specialty:'):
+        specialty_name = pack.split(':', 1)[1]
+        specialty_id = system_aliases.get(specialty_name.casefold(), specialty_name)
+        if specialty_id not in {item.get('id') for item in medical_systems}:
+            return []
+        pack = 'specialty'
     collections = load(root / 'collections/assemblies.json', {}).get('assemblies', []) + load(root / 'collections/event-kits.json', {}).get('kits', [])
     members = None
     if collection:
@@ -292,9 +321,10 @@ def query(root=ROOT, *, text=None, kind=None, series=None, scope=None,
         if category and fields.get('category') != category:
             continue
         for desired, key in [(action, 'actions'), (story_role, 'story_roles'),
-                             (topic, 'topics'), (system, 'medical_systems'), (patient_task, 'patient_tasks')]:
+                             (topic, 'topics'), (requested_system, 'medical_systems'), (patient_task, 'patient_tasks')]:
             candidates = seq(fields.get(key)) + (seq(fields.get('aliases')) if key == 'actions' else [])
-            if desired and not any(desired.casefold() in str(value).casefold() for value in candidates):
+            terms = system_terms if key == 'medical_systems' and desired else {str(desired).casefold()} if desired else set()
+            if desired and not any(term in str(value).casefold() for term in terms for value in candidates):
                 break
         else:
             if medium and medium not in seq(fields.get('medium')):
@@ -304,6 +334,25 @@ def query(root=ROOT, *, text=None, kind=None, series=None, scope=None,
                 row_styles = seq(fields.get('style')) or default_style
                 if style not in row_styles:
                     continue
+            if pack:
+                row_styles = seq(fields.get('style'))
+                tier = fields.get('pack_tier')
+                if pack == 'catalog':
+                    pass
+                elif pack == 'specialty':
+                    if 'papercut_theatre' not in row_styles or (specialty_id not in seq(fields.get('medical_systems')) and tier != 'papercut-core'):
+                        continue
+                elif pack in {'papercut', 'papercut-core', 'papercut-studio', 'legacy-collage', 'shared-audio'}:
+                    accepted_styles = set((pack_def or {}).get('styles', []))
+                    if not (set(row_styles) & accepted_styles):
+                        continue
+                    allowed_tiers = seq((pack_def or {}).get('pack_tiers'))
+                    if tier and allowed_tiers and tier not in allowed_tiers:
+                        continue
+            if pair_group and pair_group.casefold() not in str(fields.get('pair_group_id', '')).casefold():
+                continue
+            if state_role and fields.get('state_role') != state_role:
+                continue
             record = load(root / row.get('portable_record', '__missing__'), {})
             names = [row.get('title', ''), row.get('source_id', ''), fields.get('display_title', '')] + seq(fields.get('aliases'))
             facets = (seq(row.get('tags')) + seq(fields.get('objects')) + seq(fields.get('topics')) +
@@ -355,7 +404,11 @@ def query(root=ROOT, *, text=None, kind=None, series=None, scope=None,
                     continue
                 row['search_match'] = {'score': score, 'source': 'curated_names_and_use' if not include_provenance else 'curated_with_provenance'}
                 out.append(row)
-    if text:
+    if pair_group:
+        order = {'normal': 0, 'relieved': 1, 'pathology': 2}
+        out.sort(key=lambda row: (str(row.get('discovery', {}).get('pair_group_id', '')).casefold(),
+                                  order.get(row.get('discovery', {}).get('state_role'), 9), row['source_id']))
+    elif text:
         out.sort(key=lambda row: (-row['search_match']['score'], row['display_title']))
     else:
         out.sort(key=lambda row: row.get('display_title', row.get('title', '')))
@@ -405,7 +458,7 @@ def select_versions(root, rows, *, all_versions=False):
 
 def main():
     parser = argparse.ArgumentParser()
-    for name in ('query', 'kind', 'series', 'scope', 'usable-for', 'author-id', 'category', 'action', 'story-role', 'medium', 'style', 'collection', 'maturity', 'layering', 'character-role', 'pose', 'id', 'topic', 'system', 'patient-task'):
+    for name in ('query', 'kind', 'series', 'scope', 'usable-for', 'author-id', 'category', 'action', 'story-role', 'medium', 'style', 'collection', 'maturity', 'layering', 'character-role', 'pose', 'id', 'topic', 'system', 'patient-task', 'pack', 'pair-group', 'state-role'):
         parser.add_argument('--' + name)
     parser.add_argument('--limit', type=int)
     parser.add_argument('--include-provenance', action='store_true')
@@ -438,7 +491,8 @@ def main():
                  character_role=getattr(args, 'character_role'), pose=args.pose,
                  asset_id=getattr(args, 'id'), all_versions=args.all_versions,
                  include_withdrawn=args.include_withdrawn, topic=args.topic, system=args.system,
-                 patient_task=args.patient_task, style=args.style)
+                 patient_task=args.patient_task, style=args.style, pack=args.pack,
+                 pair_group=args.pair_group, state_role=args.state_role)
     if args.json:
         print(json.dumps(rows, ensure_ascii=False, indent=2))
     else:

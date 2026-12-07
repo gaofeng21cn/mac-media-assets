@@ -10,6 +10,8 @@
 | 默认目录包 | 全量索引、来源和审核记录、工具、轻量代码组件 | 日常按主题选择素材 |
 | 按主题预取 | 目录包加选中分类、查询或精确版本的媒体缓存 | 外出、离线制作、固定系列 |
 | 离线完整版 | 全部登记媒体、全量索引、来源与审核记录、工具 | 无网制作与完整离线使用 |
+| 剪纸百科包 | 完整目录与工具、纸剧场记录及全部剪纸素材载荷，不含老版拼贴 | `materialize_package.py --profile papercut --export <新目录>` |
+| 剪纸工作室包 | 剪纸百科包与公共配乐、事件拟音载荷 | `materialize_package.py --profile papercut-studio --export <新目录>` |
 
 所有 MAC 标准安装入口默认依赖轻量目录包；OPL App Full 也集成这份小核心。软件中心在同一素材库详情中提供“安装离线完整版”，先准备轻量核心，再由本库 owner 安装完整媒体。它沿用同一个 Package identity，不另建产品条目。此入口由 Framework、Studio 与本库版本合同协同交付。
 
@@ -51,7 +53,7 @@ asset_library:
 
 ## 字节、版本与清理
 
-历史媒体沿 `catalog/media-storage.json` 的固定Git提交读取；新增处理对象沿固定OCI manifest及SHA-256读取。逐文件核对长度和SHA-256，不使用漂移的main或latest标签确定媒体字节。
+历史媒体沿 `catalog/media-storage.json` 的固定Git提交读取；新增处理对象沿固定OCI manifest及SHA-256读取。逐文件核对长度和SHA-256，不使用漂移的main或latest标签确定媒体字节。`media_store.py plan|fetch --pack papercut` 可一次列出或预热剪纸百科素材，`--system` 与 `--pair-group` 可进一步按临床学科和器官对照组筛选。老版拼贴属于独立 `legacy-collage` 分包，不会随剪纸包下载。
 相同哈希在共享 `blobs/` 中只存一份，原始记录与版本不改写。HTML 预览通过可丢弃的 `snapshots/` 关系视图访问这些文件。
 项目导入仍复制独立文件，项目清单和审看范围沿用原合同。修改项目文件不会污染共享缓存，删除缓存也不影响已导入的项目。
 

@@ -1,0 +1,38 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_d3070c5dcdea5e9af4da",
+  "title": "three-backgrounds",
+  "kind": "image",
+  "entry": "files/payload.jpg",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/puppet_elder_papercut_v1/e1aef0ff3e60bf58b9a1/samples/three-backgrounds.jpg",
+    "source_sha256": "d3070c5dcdea5e9af4daadff0cc6eafde778fc355ba8fb6fd6111c6de630bd1b"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.jpg",
+      "role": "payload",
+      "sha256": "d3070c5dcdea5e9af4daadff0cc6eafde778fc355ba8fb6fd6111c6de630bd1b",
+      "bytes": 76496
+    }
+  ],
+  "content_bounds": [
+    0,
+    0,
+    1020,
+    384
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "122f22bd14344c93b19a"
+}

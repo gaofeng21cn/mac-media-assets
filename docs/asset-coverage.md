@@ -2,6 +2,10 @@
 
 当前素材按人物任务、结构解释和实际动作管理。当前数量、类别与精确可用版本读取 `catalog/assets.jsonl`、`collections/taxonomy.json` 和实时默认查询 `tools/query_assets.py`；历史问题版本保留来源，不进入默认推荐。
 
+临床学科标准枚举与别名见 `collections/taxonomy.json` 的 `medical_systems`。`collections/packs.json` 定义目录、剪纸核心、剪纸百科、工作室、公共音频与老版拼贴分包。`collections/papercut-coverage.json` 当前登记 108 个覆盖槽位，其中 30 个已有素材覆盖、78 个仍待制作，覆盖状态由 `tools/pack_papercut_asset.py refresh-coverage` 从可用目录行刷新。
+
+检索可组合使用 `query_assets.py --pack papercut --system 心脑血管`，`--system` 同时接受标准 ID、学科名称和别名。`--pair-group artery_plaque_pair` 返回完整正常/病理对照组，状态顺序固定为正常、缓解、病理。
+
 基础类别外覆盖生理过程、病理变化、诊疗操作以及风险与决策沟通等可编辑代码组件；其源码、参数、医学参考和交互样例独立保管。它们属于待审候选，不能由新增或数量推断医学通过。
 
 分类继续沿用素材职责，同时增加医学系统、患者任务、机制与人群映射。全量当前候选均有主题标签；通用人物、纸件和声音不被虚构成某种疾病专用素材。用 `--system`、`--topic`、`--patient-task` 组合发现，具体语义由策展判断。

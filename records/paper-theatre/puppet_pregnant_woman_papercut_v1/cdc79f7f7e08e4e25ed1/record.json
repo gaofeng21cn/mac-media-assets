@@ -1,0 +1,246 @@
+{
+  "schema": "animation_element/v1",
+  "id": "puppet_pregnant_woman_papercut_v1",
+  "title": "公共孕期女性全身纸偶骨架（2.5 头身立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/atlas.webp",
+  "tags": [
+    "papercut_theatre",
+    "characters"
+  ],
+  "discovery": {
+    "actions": [
+      "站立待机",
+      "眨眼",
+      "摊手交流",
+      "指向图卡",
+      "低头查看"
+    ],
+    "aliases": [
+      "孕期女性纸偶",
+      "孕期女性剪纸骨架",
+      "puppet_pregnant_woman_papercut"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "category": "characters",
+    "display_title": "孕期女性全身纸偶骨架（2.5 头身立体剪纸版）",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "medium": [
+      "puppet_rig",
+      "cutout"
+    ],
+    "objects": [
+      "珊瑚砖红高腰孕妇装、自然隆腹与平底软鞋的中国孕中晚期女性"
+    ],
+    "pack_tier": "papercut-core",
+    "patient_tasks": [
+      "就医沟通",
+      "居家自护"
+    ],
+    "story_roles": [
+      "产前咨询主角",
+      "孕期日常自护角色"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "topics": [
+      "prenatal_care",
+      "pregnancy_self_care"
+    ]
+  },
+  "source": {
+    "kind": "papercut_rig_pack",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    16,
+    16,
+    1357,
+    1809
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1373,
+      1825
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      16,
+      16,
+      1357,
+      1809
+    ],
+    "transparent_ratio": 0.5368,
+    "opaque_ratio": 0.4506,
+    "translucent_ratio": 0.0125,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 345,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending",
+    "assembly_qa": "checked_6_pose_3_bg_sheet"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "珊瑚砖红高腰孕妇装、自然隆腹与平底软鞋的中国孕中晚期女性，面向右前方，包含 4 种表情和 3 种近端前臂手势。",
+  "asset": {
+    "asset_id": "puppet_pregnant_woman_papercut_v1",
+    "path": "files/atlas.webp",
+    "visual_layer": "character",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "公共通用 2.5 头身立体剪纸角色，不含私有作者身份特征，不替代真实临床体征演示。",
+    "content_bounds": [
+      16,
+      16,
+      1357,
+      1809
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "puppet_pregnant_woman_papercut_v1_atlas",
+      "bundle_part_id": "atlas",
+      "path": "files/atlas.webp",
+      "role": "atlas",
+      "visual_layer": "character",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        16,
+        16,
+        1357,
+        1809
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+    },
+    {
+      "asset_id": "puppet_pregnant_woman_papercut_v1_rig",
+      "bundle_part_id": "rig",
+      "path": "files/rig.json",
+      "role": "rig",
+      "visual_layer": "rig_spec",
+      "medical": false
+    }
+  ],
+  "registration": {
+    "rig_file": "files/rig.json",
+    "facing": "right",
+    "sourceFacesRight": true,
+    "hasStaticLowerBody": true
+  },
+  "human_scale": {
+    "nominal_height_cm": 163.0,
+    "height_status": "stylized_chibi_2_5_head_reference",
+    "scale_family": "papercut_2_5_head_adult",
+    "pose": "papercut_fullbody",
+    "subject": "character",
+    "head_height_ratio": 0.418,
+    "source_sha256": "9e3c13009e2d70ebd81f58eec34628c2b257137d18ad31f9dc7895cd4f59a00f",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "9e3c13009e2d70ebd81f58eec34628c2b257137d18ad31f9dc7895cd4f59a00f",
+      "source_size": {
+        "width": 1373,
+        "height": 1825
+      },
+      "logical_size": {
+        "width": 560,
+        "height": 1073
+      },
+      "logical_bounds": [
+        42,
+        47,
+        561,
+        1059
+      ],
+      "from": {
+        "x": 0.5,
+        "y": 0.0438
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.987
+      },
+      "span_cm": 163.0,
+      "basis": "2.5头身立体剪纸全身站立骨架，头高占总站高 41.8%，双脚落于逻辑原点 FLOOR，设计身高 163.0cm。"
+    },
+    "source_id": "puppet_pregnant_woman_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/atlas.webp",
+      "role": "payload",
+      "sha256": "9e3c13009e2d70ebd81f58eec34628c2b257137d18ad31f9dc7895cd4f59a00f",
+      "bytes": 1419928
+    },
+    {
+      "path": "files/rig.json",
+      "role": "rig",
+      "sha256": "2a8055b2c3f72e74146091df56558d1799f3235aaa7ddd7c92c5e3626218f2f2",
+      "bytes": 3280
+    },
+    {
+      "path": "samples/assembly-check.jpg",
+      "role": "sample",
+      "sha256": "ee0e7c513324ef415d97bcc41fe463a3a55fd1db0b5b19a1a720f48c4edf762b",
+      "bytes": 79035
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9f81eda860f8b7f61b884692b3cf6a1218bcf931127e92f6f4aa6f8c0b5ca62e",
+      "bytes": 68453
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e7b95f9b691ecbe428886550298cf9fc7a7a137b0163b218aefb687c5ef8e782",
+      "bytes": 556
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:puppet_pregnant_woman_papercut_v1@0a1679e07ec120845f18",
+    "source_record_sha256": "89e49965596aa5c037ff8b63158e869a3981911e49606c509ea83b26eec01f23",
+    "encodings": [
+      {
+        "path": "files/atlas.png",
+        "encoded_path": "files/atlas.webp",
+        "source_sha256": "4afd6f98a8e69ae2a7253d9aa911fc3a00ad7bba0b2751d642a47cf1357de67f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1373,
+        "height": 1825,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "cdc79f7f7e08e4e25ed1"
+}

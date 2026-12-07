@@ -1,0 +1,75 @@
+{
+  "schema": "mac_media_packs/v1",
+  "packs": [
+    {
+      "id": "catalog",
+      "label": "极速目录与程序组件包",
+      "default_install": true,
+      "description": "默认安装完整 JSONL 索引、发现视图、检索工具与 12 个微型流程组件（约 1.5 MB），拍片用到具体素材时再按 SHA-256 秒级拉取。"
+    },
+    {
+      "id": "papercut-core",
+      "label": "立体剪纸核心基础包",
+      "styles": [
+        "papercut_theatre"
+      ],
+      "pack_tiers": [
+        "papercut-core"
+      ],
+      "description": "P0 高频通用纸偶骨架、核心给药与家庭监测器械及首批器官对照图，适合快速开拍通用科普。"
+    },
+    {
+      "id": "papercut",
+      "label": "立体剪纸百科全书包",
+      "styles": [
+        "papercut_theatre"
+      ],
+      "aliases": [
+        "papercut-theatre",
+        "papercut-encyclopedia"
+      ],
+      "description": "覆盖全部 14 个临床学科、71 个科普系列的完整 2.5 头身立体剪纸公共资产库（纸偶骨架、器械道具、24 组 1:1 器官病理对照、微观机制微件与生活小件），0 字节下载老版拼贴包。"
+    },
+    {
+      "id": "papercut-studio",
+      "label": "立体剪纸视听创作全套包",
+      "styles": [
+        "papercut_theatre",
+        "shared_audio"
+      ],
+      "description": "立体剪纸百科全书包 + 12 首公共情绪配乐与 14 条事件拟音，离线开箱即拍完整有声科普短片。"
+    },
+    {
+      "id": "shared-audio",
+      "label": "公共配乐与事件拟音包",
+      "styles": [
+        "shared_audio"
+      ],
+      "description": "跨风格复用的 12 首无版权隐患情绪配乐与 14 条纸件/器械/动作事件拟音。"
+    },
+    {
+      "id": "legacy-collage",
+      "label": "老版手绘水彩拼贴归档包",
+      "styles": [
+        "paper_collage"
+      ],
+      "optional_archive": true,
+      "description": "早期 380 件手绘水彩拼贴历史归档资产（560.5 MB），默认免下载，仅供历史旧工程复刻按需选装。"
+    }
+  ],
+  "dynamic_rules": {
+    "specialty:<medical_system_id>": {
+      "match": {
+        "medical_systems": "<medical_system_id>",
+        "style": "papercut_theatre"
+      },
+      "include": {
+        "pack_tier": "papercut-core",
+        "styles": [
+          "papercut_theatre"
+        ]
+      },
+      "description": "选定专科时包含该学科纸剧场素材与通用核心角色、基础道具"
+    }
+  }
+}

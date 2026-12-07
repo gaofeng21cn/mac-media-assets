@@ -1,0 +1,38 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_a57429cca2409bb0f435",
+  "title": "atlas",
+  "kind": "image",
+  "entry": "files/payload.webp",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/puppet_adult_woman_papercut_v1/9f6ce90a30577fbaf2b3/files/atlas.webp",
+    "source_sha256": "a57429cca2409bb0f4356ab56e54c9ac434e214cf80e0a7414b6c0ee3b1cd7bd"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a57429cca2409bb0f4356ab56e54c9ac434e214cf80e0a7414b6c0ee3b1cd7bd",
+      "bytes": 1121570
+    }
+  ],
+  "content_bounds": [
+    16,
+    16,
+    1357,
+    1301
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "e75f90ac36c079b21926"
+}

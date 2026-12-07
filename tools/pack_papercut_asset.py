@@ -932,7 +932,7 @@ def render_puppet_assembly_check_jpg(
     tiles_cfg = [
         {"label": "1. Rest 待机 (浅米底·双臂分离)", "head": expr["neutral"], "forearmNear": near["rest"], "armNearUpperRot": 0.04, "armNearForearmRot": -0.06, "bg": (252, 247, 234), "txt": (24, 48, 42)},
         {"label": "2. Blink 眨眼闭环 (深松绿底查紫边)", "head": expr["blink"], "forearmNear": near["rest"], "armNearUpperRot": 0.04, "armNearForearmRot": -0.06, "bg": (30, 45, 41), "txt": (248, 242, 228)},
-        {"label": "3. Open Palm 摊手交流 (柔灰绿底)", "head": expr.get("warm") or expr["neutral"], "forearmNear": near.get("open_palm") or near["rest"], "torsoRot": -0.03, "headRot": -0.03, "armNearUpperRot": 0.52, "armNearForearmRot": -0.22, "bg": (214, 226, 218), "txt": (24, 48, 42)},
+        {"label": "3. Talk Open 开口说话 (柔灰绿底)", "head": (rig.get("mouthVisemes") or {}).get("midOpen", expr.get("warm") or expr["neutral"]), "forearmNear": near.get("open_palm") or near["rest"], "torsoRot": -0.03, "headRot": -0.03, "armNearUpperRot": 0.52, "armNearForearmRot": -0.22, "bg": (214, 226, 218), "txt": (24, 48, 42)},
         {"label": "4. Point Card 指卡探出", "head": expr.get("focus") or expr["neutral"], "forearmNear": near.get("point_card") or near.get("remind") or near["rest"], "torsoRot": -0.035, "headRot": -0.04, "armNearUpperRot": 0.42, "armNearForearmRot": -0.34, "bg": (252, 247, 234), "txt": (24, 48, 42)},
         {"label": "5. Remind 提醒 + 关节锚点", "head": expr.get("focus") or expr["neutral"], "forearmNear": near.get("remind") or near.get("open_palm") or near["rest"], "torsoRot": -0.03, "headRot": -0.02, "armNearUpperRot": 0.38, "armNearForearmRot": -0.18, "pivots": True, "bg": (242, 233, 214), "txt": (24, 48, 42)},
         {"label": "6. Read Down 低头看单", "head": expr.get("focus") or expr["neutral"], "forearmNear": near["rest"], "torsoRot": -0.02, "headRot": -0.12, "armNearUpperRot": -0.04, "armNearForearmRot": -0.05, "bg": (30, 45, 41), "txt": (248, 242, 228)},
@@ -1032,6 +1032,13 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> d
     is_medical = bool(item.get("medical", kind == "medical_cutout"))
     discovery = dict(item["discovery"])
     discovery["style"] = ["papercut_theatre"]
+    for field in ("pack_tier", "medical_systems", "pair_group_id", "state_role"):
+        if field in item:
+            discovery[field] = item[field]
+    if not discovery.get("pack_tier"):
+        discovery["pack_tier"] = item.get("pack_tier", "papercut-core")
+    if not discovery.get("medical_systems"):
+        discovery["medical_systems"] = item.get("medical_systems", [])
     if "medium" not in discovery:
         discovery["medium"] = ["puppet_rig", "cutout"] if mode == "puppet_rig" else ["cutout"]
 
@@ -1195,6 +1202,11 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> d
                 rig_src = (base_dir / rig_src).resolve()
             atlas_im = clamp_stray_alpha(Image.open(atlas_src).convert("RGBA"))
             rig_data = json.loads(rig_src.read_text(encoding="utf-8"))
+
+            if "mouthVisemes" in rig_data:
+                for part_name in rig_data["mouthVisemes"].values():
+                    if part_name not in rig_data.get("parts", {}):
+                        raise ValueError(f"{identifier}: mouthVisemes 指向不存在的 parts 项 {part_name}")
 
             atlas_desc, alpha_meta = add_png_as_webp("files/atlas.png", atlas_im, "payload")
             entry_rel = atlas_desc["path"]
