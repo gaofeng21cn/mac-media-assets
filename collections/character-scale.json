@@ -1786,6 +1786,234 @@
       },
       "source_asset_id": "paper:ward_patient_side_scale_v3@1e6d7c6b45811ad1dfb5",
       "source_sha256": "01f7b64542ddc662bb5137f8bde83d3788de09986519286f70895c3fcd68758f"
+    },
+    "paper:puppet_adult_woman_papercut_v1@9f6ce90a30577fbaf2b3": {
+      "nominal_height_cm": 163.0,
+      "height_status": "stylized_chibi_2_5_head_reference",
+      "scale_family": "papercut_2_5_head_adult",
+      "pose": "papercut_fullbody",
+      "subject": "character",
+      "head_height_ratio": 0.418,
+      "source_sha256": "a57429cca2409bb0f4356ab56e54c9ac434e214cf80e0a7414b6c0ee3b1cd7bd",
+      "calibration": {
+        "status": "calibrated",
+        "source_sha256": "a57429cca2409bb0f4356ab56e54c9ac434e214cf80e0a7414b6c0ee3b1cd7bd",
+        "source_size": {
+          "width": 1373,
+          "height": 1317
+        },
+        "logical_size": {
+          "width": 560,
+          "height": 1073
+        },
+        "logical_bounds": [
+          80,
+          47,
+          517,
+          1059
+        ],
+        "from": {
+          "x": 0.5,
+          "y": 0.0438
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.987
+        },
+        "span_cm": 163.0,
+        "basis": "2.5头身立体剪纸全身站立骨架，头高占总站高 41.8%，双脚落于逻辑原点 FLOOR，设计身高 163.0cm。"
+      },
+      "source_asset_id": "paper:puppet_adult_woman_papercut_v1@9f6ce90a30577fbaf2b3"
+    },
+    "paper:puppet_adult_man_papercut_v1@390b3499e46d7e795896": {
+      "nominal_height_cm": 174.0,
+      "height_status": "stylized_chibi_2_5_head_reference",
+      "scale_family": "papercut_2_5_head_adult",
+      "pose": "papercut_fullbody",
+      "subject": "character",
+      "head_height_ratio": 0.418,
+      "source_sha256": "3fae4d6b86e47b97024872305f8f8ea65103eb74c44aeabdbf1602315c0a6e1f",
+      "calibration": {
+        "status": "calibrated",
+        "source_sha256": "3fae4d6b86e47b97024872305f8f8ea65103eb74c44aeabdbf1602315c0a6e1f",
+        "source_size": {
+          "width": 1384,
+          "height": 1231
+        },
+        "logical_size": {
+          "width": 560,
+          "height": 1073
+        },
+        "logical_bounds": [
+          51,
+          47,
+          551,
+          1059
+        ],
+        "from": {
+          "x": 0.5,
+          "y": 0.0438
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.987
+        },
+        "span_cm": 174.0,
+        "basis": "2.5头身立体剪纸全身站立骨架，头高占总站高 41.8%，双脚落于逻辑原点 FLOOR，设计身高 174.0cm。"
+      },
+      "source_asset_id": "paper:puppet_adult_man_papercut_v1@390b3499e46d7e795896"
+    },
+    "paper:puppet_elder_papercut_v1@e1aef0ff3e60bf58b9a1": {
+      "nominal_height_cm": 164.0,
+      "height_status": "stylized_chibi_2_5_head_reference",
+      "scale_family": "papercut_2_5_head_elder",
+      "pose": "papercut_fullbody",
+      "subject": "character",
+      "head_height_ratio": 0.418,
+      "source_sha256": "f02efd443b0df39338487f17ef829a70a53983277dca43ec9a09e10cf04a7b48",
+      "calibration": {
+        "status": "calibrated",
+        "source_sha256": "f02efd443b0df39338487f17ef829a70a53983277dca43ec9a09e10cf04a7b48",
+        "source_size": {
+          "width": 1359,
+          "height": 1378
+        },
+        "logical_size": {
+          "width": 560,
+          "height": 1072
+        },
+        "logical_bounds": [
+          55,
+          47,
+          546,
+          1058
+        ],
+        "from": {
+          "x": 0.5,
+          "y": 0.0438
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.9869
+        },
+        "span_cm": 164.0,
+        "basis": "2.5头身立体剪纸全身站立骨架，头高占总站高 41.8%，双脚落于逻辑原点 FLOOR，设计身高 164.0cm。"
+      },
+      "source_asset_id": "paper:puppet_elder_papercut_v1@e1aef0ff3e60bf58b9a1"
+    },
+    "paper:puppet_child_papercut_v1@7a284c60f0fec7e78444": {
+      "nominal_height_cm": 118.0,
+      "height_status": "stylized_chibi_2_5_head_reference",
+      "scale_family": "papercut_2_5_head_child",
+      "pose": "papercut_fullbody",
+      "subject": "character",
+      "head_height_ratio": 0.425,
+      "source_sha256": "1010cc0147cece832f466c5b0492d902b9e25d8ae70e78f6ebed0ae20d272333",
+      "calibration": {
+        "status": "calibrated",
+        "source_sha256": "1010cc0147cece832f466c5b0492d902b9e25d8ae70e78f6ebed0ae20d272333",
+        "source_size": {
+          "width": 1398,
+          "height": 1212
+        },
+        "logical_size": {
+          "width": 560,
+          "height": 1085
+        },
+        "logical_bounds": [
+          -46,
+          47,
+          665,
+          1071
+        ],
+        "from": {
+          "x": 0.5,
+          "y": 0.0433
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.9871
+        },
+        "span_cm": 118.0,
+        "basis": "2.5头身立体剪纸全身站立骨架，头高占总站高 42.5%，双脚落于逻辑原点 FLOOR，设计身高 118.0cm。"
+      },
+      "source_asset_id": "paper:puppet_child_papercut_v1@7a284c60f0fec7e78444"
+    },
+    "paper:puppet_pregnant_woman_papercut_v1@72a5140650ac3aa68b1a": {
+      "nominal_height_cm": 163.0,
+      "height_status": "stylized_chibi_2_5_head_reference",
+      "scale_family": "papercut_2_5_head_adult",
+      "pose": "papercut_fullbody",
+      "subject": "character",
+      "head_height_ratio": 0.418,
+      "source_sha256": "76d9aa5e2da4ba1419db6341b52bf98bbac2a15da51b460db5010c34543467fd",
+      "calibration": {
+        "status": "calibrated",
+        "source_sha256": "76d9aa5e2da4ba1419db6341b52bf98bbac2a15da51b460db5010c34543467fd",
+        "source_size": {
+          "width": 1317,
+          "height": 1436
+        },
+        "logical_size": {
+          "width": 560,
+          "height": 1073
+        },
+        "logical_bounds": [
+          42,
+          47,
+          561,
+          1059
+        ],
+        "from": {
+          "x": 0.5,
+          "y": 0.0438
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.987
+        },
+        "span_cm": 163.0,
+        "basis": "2.5头身立体剪纸全身站立骨架，头高占总站高 41.8%，双脚落于逻辑原点 FLOOR，设计身高 163.0cm。"
+      },
+      "source_asset_id": "paper:puppet_pregnant_woman_papercut_v1@72a5140650ac3aa68b1a"
+    },
+    "paper:puppet_clinician_generic_papercut_v1@40bb6912cde4db02e715": {
+      "nominal_height_cm": 170.0,
+      "height_status": "stylized_chibi_2_5_head_reference",
+      "scale_family": "papercut_2_5_head_adult",
+      "pose": "papercut_fullbody",
+      "subject": "character",
+      "head_height_ratio": 0.418,
+      "source_sha256": "f2fb43bb22f69fa02ed3aa0da03c2cd3e96093b8a8cd5f340b0c053abb4e0fd8",
+      "calibration": {
+        "status": "calibrated",
+        "source_sha256": "f2fb43bb22f69fa02ed3aa0da03c2cd3e96093b8a8cd5f340b0c053abb4e0fd8",
+        "source_size": {
+          "width": 1311,
+          "height": 1319
+        },
+        "logical_size": {
+          "width": 560,
+          "height": 1073
+        },
+        "logical_bounds": [
+          78,
+          47,
+          519,
+          1059
+        ],
+        "from": {
+          "x": 0.5,
+          "y": 0.0438
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.987
+        },
+        "span_cm": 170.0,
+        "basis": "2.5头身立体剪纸全身站立骨架，头高占总站高 41.8%，双脚落于逻辑原点 FLOOR，设计身高 170.0cm。"
+      },
+      "source_asset_id": "paper:puppet_clinician_generic_papercut_v1@40bb6912cde4db02e715"
     }
   }
 }

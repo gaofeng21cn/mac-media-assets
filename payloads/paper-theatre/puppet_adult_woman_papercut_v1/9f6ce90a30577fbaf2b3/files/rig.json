@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "actorId": "puppet_adult_woman_papercut_v1",
+  "imageId": "puppet_adult_woman_papercut_v1",
+  "logicalWidth": 560,
+  "logicalHeight": 1073,
+  "origin": [
+    280.0,
+    1059.0
+  ],
+  "sourceFacesRight": true,
+  "contentBounds": [
+    80,
+    47,
+    517,
+    1059
+  ],
+  "parts": {
+    "lower_body": {
+      "x": 12,
+      "y": 12,
+      "w": 243,
+      "h": 610,
+      "pivotX": 0.5,
+      "pivotY": 0.98
+    },
+    "arm_far_arm": {
+      "x": 267,
+      "y": 12,
+      "w": 216,
+      "h": 479,
+      "pivotX": 0.2313,
+      "pivotY": 0.1792,
+      "baseRot": -0.134
+    },
+    "head_blink": {
+      "x": 495,
+      "y": 12,
+      "w": 427,
+      "h": 456,
+      "pivotX": 0.48,
+      "pivotY": 0.88
+    },
+    "head_focus": {
+      "x": 934,
+      "y": 12,
+      "w": 427,
+      "h": 456,
+      "pivotX": 0.48,
+      "pivotY": 0.88
+    },
+    "head_neutral": {
+      "x": 12,
+      "y": 634,
+      "w": 427,
+      "h": 456,
+      "pivotX": 0.48,
+      "pivotY": 0.88
+    },
+    "head_warm": {
+      "x": 451,
+      "y": 634,
+      "w": 427,
+      "h": 456,
+      "pivotX": 0.48,
+      "pivotY": 0.88
+    },
+    "torso": {
+      "x": 890,
+      "y": 634,
+      "w": 258,
+      "h": 404,
+      "pivotX": 0.5,
+      "pivotY": 0.95
+    },
+    "arm_near_forearm_rest": {
+      "x": 1160,
+      "y": 634,
+      "w": 177,
+      "h": 278,
+      "pivotX": 0.2013,
+      "pivotY": 0.2019,
+      "baseRot": -0.137
+    },
+    "arm_near_forearm_open": {
+      "x": 12,
+      "y": 1102,
+      "w": 231,
+      "h": 203,
+      "pivotX": 0.1489,
+      "pivotY": 0.27,
+      "baseRot": -0.905
+    },
+    "arm_near_upper": {
+      "x": 255,
+      "y": 1102,
+      "w": 104,
+      "h": 201,
+      "pivotX": 0.5042,
+      "pivotY": 0.1762,
+      "baseRot": 0.036
+    },
+    "arm_near_forearm_present": {
+      "x": 371,
+      "y": 1102,
+      "w": 259,
+      "h": 169,
+      "pivotX": 0.1388,
+      "pivotY": 0.3498,
+      "baseRot": -0.531
+    }
+  },
+  "joints": {
+    "lowerBody": {
+      "x": 280.0,
+      "y": 1059.0,
+      "scale": 0.508
+    },
+    "torso": {
+      "x": 280.0,
+      "y": 803.1,
+      "scale": 0.941
+    },
+    "head": {
+      "x": 286.0,
+      "y": 477.9,
+      "scale": 1.074
+    },
+    "armNearUpper": {
+      "x": 221.7,
+      "y": 521.8,
+      "scale": 1.059,
+      "restRot": 0.0
+    },
+    "armNearForearm": {
+      "x": 215.0,
+      "y": 658.1,
+      "scale": 0.793,
+      "restRot": 0.0
+    },
+    "armFarUpper": {
+      "x": 343.1,
+      "y": 533.2,
+      "scale": 0.651,
+      "restRot": 0.0
+    }
+  },
+  "expressions": {
+    "neutral": "head_neutral",
+    "blink": "head_blink",
+    "focus": "head_focus",
+    "warm": "head_warm"
+  },
+  "forearmNearVariants": {
+    "rest": "arm_near_forearm_rest",
+    "open_palm": "arm_near_forearm_open",
+    "point_card": "arm_near_forearm_present",
+    "remind": "arm_near_forearm_present"
+  },
+  "forearmFarVariants": {
+    "rest": "arm_far_arm"
+  }
+}

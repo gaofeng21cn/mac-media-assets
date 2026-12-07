@@ -1,0 +1,256 @@
+{
+  "schema": "animation_element/v1",
+  "id": "puppet_adult_woman_papercut_v1",
+  "title": "公共成年女性患者/家属全身 2.5 头身纸偶骨架",
+  "kind": "transparent_subject",
+  "entry": "files/atlas.webp",
+  "tags": [
+    "papercut_theatre",
+    "characters",
+    "puppet_rig",
+    "成年女性",
+    "患者",
+    "家属",
+    "2.5头身"
+  ],
+  "discovery": {
+    "category": "characters",
+    "display_title": "成年女性全身纸偶骨架（2.5 头身立体剪纸版）",
+    "aliases": [
+      "成年女性纸偶",
+      "女性患者剪纸骨架",
+      "女性家属剪纸",
+      "puppet_adult_woman_papercut"
+    ],
+    "objects": [
+      "松绿针织开衫日常中国成年女性 2.5 头身立体剪纸骨架"
+    ],
+    "medical_systems": [
+      "跨系统",
+      "妇科",
+      "孕产",
+      "内分泌",
+      "风湿免疫"
+    ],
+    "topics": [
+      "patient_persona",
+      "clinic_consultation",
+      "home_self_care"
+    ],
+    "story_roles": [
+      "患者提问与症状陈述主角",
+      "居家自护动作承接角色"
+    ],
+    "actions": [
+      "站立待机",
+      "眨眼",
+      "摊手交流",
+      "指向图卡",
+      "低头查看"
+    ],
+    "patient_tasks": [
+      "就医沟通",
+      "日常行动",
+      "居家监测"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "puppet_rig",
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "papercut_rig_pack",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    16,
+    16,
+    1357,
+    1301
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1373,
+      1317
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      16,
+      16,
+      1357,
+      1301
+    ],
+    "transparent_ratio": 0.5324,
+    "opaque_ratio": 0.4549,
+    "translucent_ratio": 0.0124,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 46,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending",
+    "assembly_qa": "checked_6_pose_3_bg_sheet"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "公共无品牌 2.5 头身中国日常成年女性全身站立纸偶骨架（含 4 表情头与 3 近端前臂手势），面向右前方（sourceFacesRight=true）。",
+  "asset": {
+    "asset_id": "puppet_adult_woman_papercut_v1",
+    "path": "files/atlas.webp",
+    "visual_layer": "character",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "公共通用 2.5 头身立体剪纸角色，不含私有作者身份特征，不替代真实临床体征演示。",
+    "content_bounds": [
+      16,
+      16,
+      1357,
+      1301
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "puppet_adult_woman_papercut_v1_atlas",
+      "bundle_part_id": "atlas",
+      "path": "files/atlas.webp",
+      "role": "atlas",
+      "visual_layer": "character",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        16,
+        16,
+        1357,
+        1301
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+    },
+    {
+      "asset_id": "puppet_adult_woman_papercut_v1_rig",
+      "bundle_part_id": "rig",
+      "path": "files/rig.json",
+      "role": "rig",
+      "visual_layer": "rig_spec",
+      "medical": false
+    }
+  ],
+  "registration": {
+    "rig_file": "files/rig.json",
+    "facing": "right",
+    "sourceFacesRight": true,
+    "hasStaticLowerBody": true
+  },
+  "human_scale": {
+    "nominal_height_cm": 163.0,
+    "height_status": "stylized_chibi_2_5_head_reference",
+    "scale_family": "papercut_2_5_head_adult",
+    "pose": "papercut_fullbody",
+    "subject": "character",
+    "head_height_ratio": 0.418,
+    "source_sha256": "a57429cca2409bb0f4356ab56e54c9ac434e214cf80e0a7414b6c0ee3b1cd7bd",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "a57429cca2409bb0f4356ab56e54c9ac434e214cf80e0a7414b6c0ee3b1cd7bd",
+      "source_size": {
+        "width": 1373,
+        "height": 1317
+      },
+      "logical_size": {
+        "width": 560,
+        "height": 1073
+      },
+      "logical_bounds": [
+        80,
+        47,
+        517,
+        1059
+      ],
+      "from": {
+        "x": 0.5,
+        "y": 0.0438
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.987
+      },
+      "span_cm": 163.0,
+      "basis": "2.5头身立体剪纸全身站立骨架，头高占总站高 41.8%，双脚落于逻辑原点 FLOOR，设计身高 163.0cm。"
+    },
+    "source_id": "puppet_adult_woman_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/atlas.webp",
+      "role": "payload",
+      "sha256": "a57429cca2409bb0f4356ab56e54c9ac434e214cf80e0a7414b6c0ee3b1cd7bd",
+      "bytes": 1121570
+    },
+    {
+      "path": "files/rig.json",
+      "role": "rig",
+      "sha256": "928c9c8ba332b1ff2662885d68bedd91683196146f767162ff35a70454124162",
+      "bytes": 2927
+    },
+    {
+      "path": "samples/assembly-check.jpg",
+      "role": "sample",
+      "sha256": "788f6cea964654d6a2474db8f780e38e48840a5e6a8ebaef57d1765a4ce7950c",
+      "bytes": 77937
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e3ef5f5db174d29cc58c761fe0e68f2e8b6174a9b46f9a55c9d831f5d6d7e10c",
+      "bytes": 74381
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "642149b1943df90696343d3fcbf4af9d3553f0bc0174457745d207a05a696653",
+      "bytes": 552
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:puppet_adult_woman_papercut_v1@f6ef5dd3e15425169670",
+    "source_record_sha256": "98ace8a1e1a25ff355d82daf3fe4288e2a1d9c24516f621cacbbcb4e39e4abd0",
+    "encodings": [
+      {
+        "path": "files/atlas.png",
+        "encoded_path": "files/atlas.webp",
+        "source_sha256": "05d807d4400320c27c8026ed9544b556a6f9bbcfbc9d10b9c0ff45b7aa9d23c3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1373,
+        "height": 1317,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9f6ce90a30577fbaf2b3"
+}
