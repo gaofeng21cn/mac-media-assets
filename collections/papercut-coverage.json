@@ -1551,9 +1551,15 @@
             "heart_coronary_normal_papercut_v1",
             "heart_coronary_ischemia_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "heart_coronary_normal_papercut_v1",
+            "heart_coronary_ischemia_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:heart_coronary_normal_papercut_v1@70f3f71e00386013f596",
+            "paper:heart_coronary_ischemia_papercut_v1@79a9605210a8ecf380ae"
+          ],
           "wave": "E2A",
           "pack_tier": "papercut-core",
           "medical_systems": [
@@ -1568,9 +1574,15 @@
             "brain_vessel_normal_papercut_v1",
             "brain_vessel_stroke_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "brain_vessel_normal_papercut_v1",
+            "brain_vessel_stroke_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:brain_vessel_normal_papercut_v1@8108159f5b59668c3c1c",
+            "paper:brain_vessel_stroke_papercut_v1@c00180d5ec5a531c3bcb"
+          ],
           "wave": "E2A",
           "pack_tier": "papercut-core",
           "medical_systems": [
@@ -1586,9 +1598,15 @@
             "vein_valve_normal_papercut_v1",
             "vein_valve_thrombosis_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "vein_valve_normal_papercut_v1",
+            "vein_valve_thrombosis_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:vein_valve_normal_papercut_v1@e6f823de00abbdd02d5c",
+            "paper:vein_valve_thrombosis_papercut_v1@a1b9bc562a3a546440fa"
+          ],
           "wave": "E2A",
           "pack_tier": "papercut-specialty",
           "medical_systems": [
@@ -1603,9 +1621,15 @@
             "lung_alveoli_normal_papercut_v1",
             "lung_copd_nodule_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "lung_alveoli_normal_papercut_v1",
+            "lung_copd_nodule_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:lung_alveoli_normal_papercut_v1@bcc760b7c2a267695d31",
+            "paper:lung_copd_nodule_papercut_v1@afbd89b7b7220bb88bb9"
+          ],
           "wave": "E2A",
           "pack_tier": "papercut-core",
           "medical_systems": [
@@ -1621,9 +1645,15 @@
             "colon_mucosa_normal_papercut_v1",
             "colon_polyp_adenoma_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "colon_mucosa_normal_papercut_v1",
+            "colon_polyp_adenoma_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:colon_mucosa_normal_papercut_v1@35ffbacaea33b140c83d",
+            "paper:colon_polyp_adenoma_papercut_v1@85e2c605df166e846558"
+          ],
           "wave": "E2A",
           "pack_tier": "papercut-core",
           "medical_systems": [
@@ -1639,9 +1669,15 @@
             "gallbladder_pancreas_normal_papercut_v1",
             "gallbladder_stone_pancreatitis_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "gallbladder_pancreas_normal_papercut_v1",
+            "gallbladder_stone_pancreatitis_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:gallbladder_pancreas_normal_papercut_v1@9bda57c0569288e7a744",
+            "paper:gallbladder_stone_pancreatitis_papercut_v1@5153a6fc84950bb92ef8"
+          ],
           "wave": "E2A",
           "pack_tier": "papercut-specialty",
           "medical_systems": [
@@ -1656,9 +1692,15 @@
             "gut_lumen_normal_papercut_v1",
             "gut_ibs_constipation_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "gut_lumen_normal_papercut_v1",
+            "gut_ibs_constipation_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:gut_lumen_normal_papercut_v1@5f4f3a196cee7f36f532",
+            "paper:gut_ibs_constipation_papercut_v1@9c04290576351ace4cea"
+          ],
           "wave": "E2A",
           "pack_tier": "papercut-specialty",
           "medical_systems": [
@@ -1673,9 +1715,15 @@
             "prostate_normal_papercut_v1",
             "prostate_bph_obstruction_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "prostate_normal_papercut_v1",
+            "prostate_bph_obstruction_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:prostate_normal_papercut_v1@5962304d6b11c312dd2e",
+            "paper:prostate_bph_obstruction_papercut_v1@1dc1ee36b7794ed20bfc"
+          ],
           "wave": "E2A",
           "pack_tier": "papercut-specialty",
           "medical_systems": [
@@ -2073,9 +2121,9 @@
   },
   "summary": {
     "total_slots": 108,
-    "covered_slots": 52,
-    "pending_slots": 56,
-    "active_papercut_assets": 61,
+    "covered_slots": 60,
+    "pending_slots": 48,
+    "active_papercut_assets": 77,
     "by_group": {
       "care_props": {
         "total_slots": 16,
@@ -2099,8 +2147,8 @@
       },
       "paired_organ_pathology": {
         "total_slots": 24,
-        "covered_slots": 9,
-        "pending_slots": 15
+        "covered_slots": 17,
+        "pending_slots": 7
       },
       "mechanism_micro_symbols": {
         "total_slots": 14,

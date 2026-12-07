@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lung_alveoli_normal_papercut_v1",
+  "title": "健康双肺与饱满肺泡簇立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "lung_parenchyma_pair",
+    "normal"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "健康双肺与饱满肺泡簇立体剪纸示意",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "respiratory_allergy",
+      "oncology_screening"
+    ],
+    "pair_group_id": "lung_parenchyma_pair",
+    "state_role": "normal",
+    "aliases": [
+      "健康双肺与饱满肺泡簇立体剪纸示意",
+      "双肺与肺泡放大窗：正常弹性肺叶 vs 肺气肿扩张与孤立小结节（1:1 对齐）",
+      "lung_alveoli_normal_papercut_v1"
+    ],
+    "objects": [
+      "健康双肺与饱满肺泡簇立体剪纸示意"
+    ],
+    "topics": [
+      "双肺与肺泡放大窗：正常弹性肺叶 vs 肺气肿扩张与孤立小结节（1:1 对齐）"
+    ],
+    "story_roles": [
+      "器官正常解剖基线示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    60,
+    736,
+    708
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      60,
+      736,
+      708
+    ],
+    "transparent_ratio": 0.5061,
+    "opaque_ratio": 0.4855,
+    "translucent_ratio": 0.0077,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 99,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 lung_copd_nodule_papercut_v1 严格 1:1 外径对齐，用于慢阻肺、肺功能与肺结节随访科普中展示健康双肺及饱满肺泡结构。",
+  "asset": {
+    "asset_id": "lung_alveoli_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      60,
+      736,
+      708
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a47f85fb1a691c125d6da930d7cfc4e7ce7ab1f8e4638312f6df6dc6efc465e8",
+      "bytes": 418388
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "973cad068410da1aec1cb17f43fbea305371496304bcb6f3ec590253201730bf",
+      "bytes": 80164
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e71446ffea4c4aa53a7317063263b17b537aa43f6f377d7827a3fc1e573f55cb",
+      "bytes": 2234
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "941e2bbb088acc06d417207049f2a888f47a103e53c5acaf9a0544e3653c645b",
+      "bytes": 737
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lung_alveoli_normal_papercut_v1@7ef2823a89e7c16ad7e5",
+    "source_record_sha256": "f22a164726139a24affcfc23374d837a0797c0c71bffc8de3e2becf5de322a1d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "12adac01233fe0a029a7f97e85806ec15811ea378a85df59934859b38091b2fe",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "bcc760b7c2a267695d31"
+}

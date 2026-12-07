@@ -1,0 +1,169 @@
+{
+  "schema": "animation_element/v1",
+  "id": "vein_valve_thrombosis_papercut_v1",
+  "title": "静脉瓣膜关闭不全扩张与深静脉血栓立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "leg_vein_valve_pair",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "静脉瓣膜关闭不全扩张与深静脉血栓立体剪纸示意",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "leg_vein_valve_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "静脉瓣膜关闭不全扩张与深静脉血栓立体剪纸示意",
+      "下肢静脉纵切：正常单向瓣膜闭合 vs 瓣膜反流曲张血栓（1:1 对齐）",
+      "vein_valve_thrombosis_papercut_v1"
+    ],
+    "objects": [
+      "静脉瓣膜关闭不全扩张与深静脉血栓立体剪纸示意"
+    ],
+    "topics": [
+      "下肢静脉纵切：正常单向瓣膜闭合 vs 瓣膜反流曲张血栓（1:1 对齐）"
+    ],
+    "story_roles": [
+      "病理改变1:1对照示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    268,
+    32,
+    499,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      268,
+      32,
+      499,
+      736
+    ],
+    "transparent_ratio": 0.7356,
+    "opaque_ratio": 0.2601,
+    "translucent_ratio": 0.0042,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 910,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 vein_valve_normal_papercut_v1 严格 1:1 外框对齐，展示静脉瓣膜关闭不全反流及瓣袋内血栓形成示意。",
+  "asset": {
+    "asset_id": "vein_valve_thrombosis_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      268,
+      32,
+      499,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "45b05838519d1c93317f857538dac5f96c2a1b6aba2b4b9e7fca532eca0fb1bf",
+      "bytes": 195958
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e3fe0e003b9d1abdac80fea1e63e8d2d98645f3f2bdf047ece0da6b0d8007435",
+      "bytes": 47412
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8e3946cda1a0ae6eabc1db539eb03148650c7ea9c31937646311f9eaedf40316",
+      "bytes": 2334
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2d12c79f0839eb9f80a7fdf00326632aed36d5e5863495270223b84e85c91ed2",
+      "bytes": 732
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:vein_valve_thrombosis_papercut_v1@3aceb0519b493e4b2416",
+    "source_record_sha256": "9bdfb07d6802af96200e47d6c2e97bddc9e4e29f182d8a0fa3ff0fef80b63c21",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0766a9298d5cafe2008713e3348ae74fe175ab5d9b2705d4507158e7e57f7009",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a1b9bc562a3a546440fa"
+}

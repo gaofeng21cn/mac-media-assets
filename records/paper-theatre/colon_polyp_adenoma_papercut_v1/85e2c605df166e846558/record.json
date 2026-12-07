@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "colon_polyp_adenoma_papercut_v1",
+  "title": "结直肠蒂状与广基腺瘤息肉立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "colon_polyp_pair",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "结直肠蒂状与广基腺瘤息肉立体剪纸示意",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "oncology_screening"
+    ],
+    "pair_group_id": "colon_polyp_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "结直肠蒂状与广基腺瘤息肉立体剪纸示意",
+      "结直肠管腔切面：光滑健康肠黏膜 vs 隆起腺瘤性息肉（1:1 对齐）",
+      "colon_polyp_adenoma_papercut_v1"
+    ],
+    "objects": [
+      "结直肠蒂状与广基腺瘤息肉立体剪纸示意"
+    ],
+    "topics": [
+      "结直肠管腔切面：光滑健康肠黏膜 vs 隆起腺瘤性息肉（1:1 对齐）"
+    ],
+    "story_roles": [
+      "病理改变1:1对照示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    32,
+    728,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      32,
+      728,
+      736
+    ],
+    "transparent_ratio": 0.2541,
+    "opaque_ratio": 0.7394,
+    "translucent_ratio": 0.0059,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2318,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 colon_mucosa_normal_papercut_v1 严格 1:1 外径对齐，展示肠黏膜表面突向管腔的蒂状与广基腺瘤性息肉科普示意。",
+  "asset": {
+    "asset_id": "colon_polyp_adenoma_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      32,
+      728,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3354fb6ae853d727b28b767ffab9d531fe21d40c3f780f422817c78bfb043191",
+      "bytes": 567752
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f8110492c22ada4841465f09c1c3e07a2632d92b69388a339eeba0667e992353",
+      "bytes": 82102
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "dc86885c3ed0cefce026d4cc5c94d632af4b6e24d32dab930b5a665b573f00d6",
+      "bytes": 2325
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "20e287eab46958717c694590098be3c29a522cf06de34e0202a52846f1c434aa",
+      "bytes": 733
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:colon_polyp_adenoma_papercut_v1@d8d3b6be6029b26bfb4c",
+    "source_record_sha256": "df3806cf17e8c8d2755bc684ed7b4c7ec9b23c6b88b06a32c7aaaee3c3301a51",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "80bd237afa5f47c9f10212f87905ea48a48ef8ec105d557dd7062a6d908a1afb",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "85e2c605df166e846558"
+}

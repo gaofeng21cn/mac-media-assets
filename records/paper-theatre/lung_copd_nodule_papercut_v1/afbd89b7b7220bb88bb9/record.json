@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lung_copd_nodule_papercut_v1",
+  "title": "肺泡融合慢阻肺改变与肺外周小结节立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "lung_parenchyma_pair",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "肺泡融合慢阻肺改变与肺外周小结节立体剪纸示意",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "respiratory_allergy",
+      "oncology_screening"
+    ],
+    "pair_group_id": "lung_parenchyma_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "肺泡融合慢阻肺改变与肺外周小结节立体剪纸示意",
+      "双肺与肺泡放大窗：正常弹性肺叶 vs 肺气肿扩张与孤立小结节（1:1 对齐）",
+      "lung_copd_nodule_papercut_v1"
+    ],
+    "objects": [
+      "肺泡融合慢阻肺改变与肺外周小结节立体剪纸示意"
+    ],
+    "topics": [
+      "双肺与肺泡放大窗：正常弹性肺叶 vs 肺气肿扩张与孤立小结节（1:1 对齐）"
+    ],
+    "story_roles": [
+      "病理改变1:1对照示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    60,
+    736,
+    708
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      60,
+      736,
+      708
+    ],
+    "transparent_ratio": 0.506,
+    "opaque_ratio": 0.4853,
+    "translucent_ratio": 0.0079,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 122,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 lung_alveoli_normal_papercut_v1 严格 1:1 外径对齐，展示肺泡壁破坏融合（慢阻肺肺气肿示意）与外周孤立肺小结节随访示意。",
+  "asset": {
+    "asset_id": "lung_copd_nodule_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      60,
+      736,
+      708
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "347407ffce5c230a6f1834eceeade90970b034117352f0878d86945f2c82180a",
+      "bytes": 413212
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9475587d5581f90b5e3a2184038ef32cf941e8e935c33880d7fd6a286c77bed8",
+      "bytes": 84050
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9ae1889dfd071b24d72e7ceb4d4fdb235980014d6842c837a8a2b6ba5b58f162",
+      "bytes": 2356
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3d2e584d47433926d88dc6b42e9016a765792149fdea2cd67bbb16a00783a18e",
+      "bytes": 767
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lung_copd_nodule_papercut_v1@6390d040f621da4e0848",
+    "source_record_sha256": "83de3e19c579e3e9ea903831197baf362428381cb00841c62c0ebda3db51ba6b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "017ffcb08656a866fc7415e43f6632cfa496968d5f65aea7a6f1b7105edef5e2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "afbd89b7b7220bb88bb9"
+}
