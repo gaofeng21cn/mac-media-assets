@@ -1,0 +1,161 @@
+{
+  "schema": "animation_element/v1",
+  "id": "symptom_calendar_papercut_v1",
+  "title": "随访与症状打卡台历（立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "documents",
+    "台历",
+    "症状日历",
+    "复查周期"
+  ],
+  "discovery": {
+    "category": "documents",
+    "display_title": "随访与症状打卡台历（立体剪纸版）",
+    "aliases": [
+      "症状打卡日历",
+      "复查台历",
+      "疗程观察日历",
+      "symptom_calendar_papercut"
+    ],
+    "objects": [
+      "带松绿与珊瑚红打卡圆点的立式三角卡纸台历"
+    ],
+    "medical_systems": [
+      "跨系统"
+    ],
+    "topics": [
+      "symptom_tracking",
+      "follow_up_schedule"
+    ],
+    "story_roles": [
+      "病程时间跨度可视化",
+      "规律随访与症状记录提醒"
+    ],
+    "actions": [
+      "桌面立放",
+      "时间节点指向"
+    ],
+    "patient_tasks": [
+      "居家监测",
+      "复查准备"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    513,
+    548
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      525,
+      560
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      513,
+      548
+    ],
+    "transparent_ratio": 0.2523,
+    "opaque_ratio": 0.7385,
+    "translucent_ratio": 0.0083,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 358,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "纯几何网格与松绿/珊瑚红打卡圆点贴纸组成的桌面三角台历剪纸，无任何数字或文字。",
+  "asset": {
+    "asset_id": "symptom_calendar_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      513,
+      548
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5314f22dab2836c8661a466d94d85181fd88387929e3737dc371ebeb2ca70a93",
+      "bytes": 240834
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "82f5349ece681d4ca77eb5206f225b8c3d818d2e3ce1c601bc67d8a9efbff697",
+      "bytes": 56268
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c4928869a9b351d332ef6e25782b81a5cf9b2d74bf7b979b44cb60f6ce0efc21",
+      "bytes": 543
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:symptom_calendar_papercut_v1@70bb2ff3c15b7e89dd03",
+    "source_record_sha256": "7d2b30a7c8ba1219417f278b5c4ac4e5c8412fc7fe81ff538b319ee88b7ee576",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b8761f5ccf7b84871cf535e829ca78297ec5924499d0ccd08fe62f3fd3fdcb48",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 525,
+        "height": 560,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0a05d9141ebaf7fb7073"
+}

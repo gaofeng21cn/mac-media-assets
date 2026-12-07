@@ -1,0 +1,245 @@
+{
+  "schema": "animation_element/v1",
+  "id": "medicine_bottle_papercut_v1",
+  "title": "口服药瓶与防滑瓶盖分体包（立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/medicine_bottle_body_papercut_v1.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "药瓶",
+    "瓶盖",
+    "分体道具"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "口服药瓶与防滑瓶盖分体包（立体剪纸版）",
+    "aliases": [
+      "口服药瓶",
+      "药瓶分体包",
+      "旋盖药瓶",
+      "medicine_bottle_papercut"
+    ],
+    "objects": [
+      "琥珀赭石口服药瓶瓶身",
+      "松绿防滑棱纹旋盖"
+    ],
+    "medical_systems": [
+      "跨系统"
+    ],
+    "topics": [
+      "oral_medication",
+      "medication_storage"
+    ],
+    "story_roles": [
+      "开盖服药动作承接",
+      "药品避光密封讲解"
+    ],
+    "actions": [
+      "旋开瓶盖",
+      "盖紧保存",
+      "桌面陈列"
+    ],
+    "patient_tasks": [
+      "用药与治疗"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    253,
+    508
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      265,
+      520
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      253,
+      508
+    ],
+    "transparent_ratio": 0.1977,
+    "opaque_ratio": 0.7912,
+    "translucent_ratio": 0.0105,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "支持旋盖开合、取药演示与密封保存提醒的双部件立体剪纸资产包。",
+  "asset": {
+    "asset_id": "medicine_bottle_body_papercut_v1",
+    "bundle_part_id": "medicine_bottle_body_papercut_v1",
+    "path": "files/medicine_bottle_body_papercut_v1.webp",
+    "role": "body",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      253,
+      508
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "medicine_bottle_body_papercut_v1",
+      "bundle_part_id": "medicine_bottle_body_papercut_v1",
+      "path": "files/medicine_bottle_body_papercut_v1.webp",
+      "role": "body",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        253,
+        508
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "medicine_bottle_cap_papercut_v1",
+      "bundle_part_id": "medicine_bottle_cap_papercut_v1",
+      "path": "files/medicine_bottle_cap_papercut_v1.webp",
+      "role": "cap",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        308,
+        251
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 11.5,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "c2996a1e09c6157f291c19aec460ea38fbf0fb30bd4e5e4d1697fb3dfa441bdb",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "c2996a1e09c6157f291c19aec460ea38fbf0fb30bd4e5e4d1697fb3dfa441bdb",
+      "source_size": {
+        "width": 265,
+        "height": 520
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0231
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9769
+      },
+      "span_cm": 11.5,
+      "basis": "主部件像素高度 [12, 508] 对应设计高度 11.5cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "medicine_bottle_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/medicine_bottle_body_papercut_v1.webp",
+      "role": "payload",
+      "sha256": "c2996a1e09c6157f291c19aec460ea38fbf0fb30bd4e5e4d1697fb3dfa441bdb",
+      "bytes": 127054
+    },
+    {
+      "path": "files/medicine_bottle_cap_papercut_v1.webp",
+      "role": "payload",
+      "sha256": "9e8c827e8c3a4dd84cef34f47ab5c2fe4c2de940022056752f133c0a09c9407c",
+      "bytes": 80326
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ea71257fde55b5da740552c26f66b3934028a4a3e4e1806b425b13ae66dec665",
+      "bytes": 81344
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d997d94850f6339c2f5158ae18b560ae2cbc31aa003f843a03df6c941985351b",
+      "bytes": 540
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:medicine_bottle_papercut_v1@4388d69ea99aa8e226c0",
+    "source_record_sha256": "7b9aaa6b27dde5d65f959dc3ef16074e348bcd392444b34857b8b5154964b151",
+    "encodings": [
+      {
+        "path": "files/medicine_bottle_body_papercut_v1.png",
+        "encoded_path": "files/medicine_bottle_body_papercut_v1.webp",
+        "source_sha256": "b065262b166c7d5adcb461b13b423bfa590af16619fb647f6350a0cca5f6c67d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 265,
+        "height": 520,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/medicine_bottle_cap_papercut_v1.png",
+        "encoded_path": "files/medicine_bottle_cap_papercut_v1.webp",
+        "source_sha256": "6014dacebecb43a6a0401fcf6b96f0c34a886f84436d64d89187c157e0bad4b2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 320,
+        "height": 263,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "271145b39f2dd2b30742"
+}

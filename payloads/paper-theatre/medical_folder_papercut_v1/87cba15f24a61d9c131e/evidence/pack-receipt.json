@@ -1,0 +1,31 @@
+{
+  "schema": "papercut_pack_receipt/v1",
+  "id": "medical_folder_papercut_v1",
+  "mode": "single",
+  "tool": "imagegen_magenta_cutout",
+  "prompt": "",
+  "alpha_measurement": {
+    "image_size": [
+      580,
+      578
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      568,
+      566
+    ],
+    "transparent_ratio": 0.119,
+    "opaque_ratio": 0.873,
+    "translucent_ratio": 0.0071,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 486,
+    "is_cutout": true
+  }
+}

@@ -89,7 +89,7 @@
             "medicine_box_teal_papercut_v1"
           ],
           "current_asset_ids": [
-            "paper:medicine_box_teal_papercut_v1@188a5b96dedc08665344"
+            "paper:medicine_box_teal_papercut_v1@8241372b4dfe00be4194"
           ]
         },
         {
@@ -104,7 +104,7 @@
             "medicine_box_coral_papercut_v1"
           ],
           "current_asset_ids": [
-            "paper:medicine_box_coral_papercut_v1@08391b270e473d94e622"
+            "paper:medicine_box_coral_papercut_v1@5b79e1be007644642812"
           ]
         },
         {
@@ -119,7 +119,7 @@
             "medicine_bottle_papercut_v1"
           ],
           "current_asset_ids": [
-            "paper:medicine_bottle_papercut_v1@954664cde9db1aff5a0e"
+            "paper:medicine_bottle_papercut_v1@271145b39f2dd2b30742"
           ]
         },
         {
@@ -166,9 +166,13 @@
           "target_source_ids": [
             "bp_monitor_cuff_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "bp_monitor_cuff_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:bp_monitor_cuff_papercut_v1@ca33c92b20e1a77cb1ce"
+          ]
         },
         {
           "id": "glucometer_strip_bundle",
@@ -177,9 +181,13 @@
           "target_source_ids": [
             "glucometer_strip_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "glucometer_strip_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:glucometer_strip_papercut_v1@c76a1d62c0062c7bb3f2"
+          ]
         },
         {
           "id": "thermometer",
@@ -188,9 +196,13 @@
           "target_source_ids": [
             "thermometer_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "thermometer_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:thermometer_papercut_v1@a14619c95c48a1747763"
+          ]
         },
         {
           "id": "lab_tube_rack",
@@ -199,9 +211,13 @@
           "target_source_ids": [
             "lab_tube_rack_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "lab_tube_rack_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:lab_tube_rack_papercut_v1@d865b87422262c0a683c"
+          ]
         }
       ]
     },
@@ -217,9 +233,13 @@
           "target_source_ids": [
             "medical_folder_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "medical_folder_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:medical_folder_papercut_v1@87cba15f24a61d9c131e"
+          ]
         },
         {
           "id": "symptom_calendar",
@@ -228,9 +248,13 @@
           "target_source_ids": [
             "symptom_calendar_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "symptom_calendar_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:symptom_calendar_papercut_v1@0a05d9141ebaf7fb7073"
+          ]
         },
         {
           "id": "smartphone_ui",
@@ -239,9 +263,13 @@
           "target_source_ids": [
             "smartphone_ui_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "smartphone_ui_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:smartphone_ui_papercut_v1@673dd1fd5c583661f50a"
+          ]
         },
         {
           "id": "healthy_plate",
@@ -250,9 +278,13 @@
           "target_source_ids": [
             "healthy_plate_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "healthy_plate_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:healthy_plate_papercut_v1@bda00fc4097142029235"
+          ]
         },
         {
           "id": "magnifying_glass",
@@ -261,9 +293,13 @@
           "target_source_ids": [
             "magnifying_glass_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "magnifying_glass_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:magnifying_glass_papercut_v1@5ba7b4977c3ab2714b81"
+          ]
         }
       ]
     },
@@ -464,9 +500,9 @@
   },
   "summary": {
     "total_slots": 30,
-    "covered_slots": 7,
-    "pending_slots": 23,
-    "active_papercut_assets": 8,
+    "covered_slots": 16,
+    "pending_slots": 14,
+    "active_papercut_assets": 17,
     "by_group": {
       "care_props": {
         "total_slots": 6,
@@ -475,13 +511,13 @@
       },
       "monitoring_devices": {
         "total_slots": 4,
-        "covered_slots": 0,
-        "pending_slots": 4
+        "covered_slots": 4,
+        "pending_slots": 0
       },
       "lifestyle_and_documents": {
         "total_slots": 5,
-        "covered_slots": 0,
-        "pending_slots": 5
+        "covered_slots": 5,
+        "pending_slots": 0
       },
       "public_puppet_rigs": {
         "total_slots": 6,

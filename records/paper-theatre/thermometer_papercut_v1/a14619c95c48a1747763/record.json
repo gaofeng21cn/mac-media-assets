@@ -1,0 +1,162 @@
+{
+  "schema": "animation_element/v1",
+  "id": "thermometer_papercut_v1",
+  "title": "电子体温计（立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "体温计",
+    "发热监测"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "电子体温计（立体剪纸版）",
+    "aliases": [
+      "体温计",
+      "测体温",
+      "发热监测计",
+      "thermometer_papercut"
+    ],
+    "objects": [
+      "奶白松绿电子体温计立体剪纸"
+    ],
+    "medical_systems": [
+      "跨系统",
+      "感染",
+      "儿科"
+    ],
+    "topics": [
+      "fever_monitoring",
+      "home_triage"
+    ],
+    "story_roles": [
+      "发热体征自测道具",
+      "就医前居家记录锚点"
+    ],
+    "actions": [
+      "斜置展示",
+      "圆盘聚焦"
+    ],
+    "patient_tasks": [
+      "居家监测",
+      "识别危险信号"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    542,
+    548
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      554,
+      560
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      542,
+      548
+    ],
+    "transparent_ratio": 0.7587,
+    "opaque_ratio": 0.2356,
+    "translucent_ratio": 0.0052,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "带彩色状态条小窗的无数字电子体温计立体剪纸，适用于感染发热、儿科与术后居家监测。",
+  "asset": {
+    "asset_id": "thermometer_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      542,
+      548
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ec3e4925e690ab380cb7da34c4c05037c89d3b6f074fbe6852e82c33980ec208",
+      "bytes": 96296
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "75537b33019fad83f3b315a109848bbe65141907656e8d618d2518c0220ab435",
+      "bytes": 43138
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b3b3f1a4dd2a30ec4a65f45554d34264dc31dd66419f2ae84495562e139ba810",
+      "bytes": 536
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:thermometer_papercut_v1@567a0c846e6088ae9312",
+    "source_record_sha256": "178d462e77ed714c2f9d8a8e7db3b2a13f6bb9ee22a092d739d18c3eeb171d21",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "642a2c7542de9140e3c638b2e89824fd3c6ae3b49a594dc5df67e53c4232de68",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 554,
+        "height": 560,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a14619c95c48a1747763"
+}

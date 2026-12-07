@@ -1,0 +1,165 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lab_tube_rack_papercut_v1",
+  "title": "采血试管与试管架（立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "采血管",
+    "试管架",
+    "抽血化验"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "采血试管与试管架（立体剪纸版）",
+    "aliases": [
+      "抽血试管",
+      "化验试管架",
+      "血液检查",
+      "lab_tube_rack_papercut"
+    ],
+    "objects": [
+      "木棕赭石试管架与三支彩塞采血试管立体剪纸"
+    ],
+    "medical_systems": [
+      "跨系统",
+      "内分泌",
+      "肝脏",
+      "肾脏",
+      "风湿免疫"
+    ],
+    "topics": [
+      "lab_testing",
+      "follow_up_labs"
+    ],
+    "story_roles": [
+      "实验室检验结果解释锚点",
+      "复查抽血项目示意"
+    ],
+    "actions": [
+      "桌面摆放",
+      "圆盘展示"
+    ],
+    "patient_tasks": [
+      "检查与解读",
+      "复查准备"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    588,
+    550
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      600,
+      562
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      588,
+      550
+    ],
+    "transparent_ratio": 0.3448,
+    "opaque_ratio": 0.6389,
+    "translucent_ratio": 0.0146,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1876,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "三色胶塞采血试管插在木纹赭石试管架中的成套立体剪纸，代表血液检验与复查指标。",
+  "asset": {
+    "asset_id": "lab_tube_rack_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      588,
+      550
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "98da6b769c2effc4db8b7b2816bbdf3ef586f612d4d0e71c71f6da50ba831fb2",
+      "bytes": 249682
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "09504886c0ac88942f598d84dd11235471ca7da38eff75fe9c1255f82e3ea2e7",
+      "bytes": 61844
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9e3e9ce7256c111fb24d49d59e756de27b9f8f7f9d77aaa947be78d3e2f9671e",
+      "bytes": 541
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lab_tube_rack_papercut_v1@1439bd2471bedf9509d1",
+    "source_record_sha256": "56db613f668b11d33140040cc4f9a28b7ab549761efe2dad7e64fddef39dd839",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1f8baef0922f6ef7f32956639969bf4be7cb16bc79149e56cc39bef096a19007",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 600,
+        "height": 562,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d865b87422262c0a683c"
+}

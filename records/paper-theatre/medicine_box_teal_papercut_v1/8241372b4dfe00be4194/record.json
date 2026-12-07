@@ -1,0 +1,165 @@
+{
+  "schema": "animation_element/v1",
+  "id": "medicine_box_teal_papercut_v1",
+  "title": "常规控制药盒（松绿立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "药盒",
+    "慢病用药",
+    "控制药"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "常规控制药盒（松绿立体剪纸版）",
+    "aliases": [
+      "松绿药盒",
+      "控制药盒",
+      "日常慢病药盒",
+      "medicine_box_teal_papercut"
+    ],
+    "objects": [
+      "松绿与暖米白多层硬卡纸立体剪纸药盒"
+    ],
+    "medical_systems": [
+      "跨系统",
+      "呼吸",
+      "心血管",
+      "内分泌"
+    ],
+    "topics": [
+      "medication_adherence",
+      "chronic_care"
+    ],
+    "story_roles": [
+      "长期控制用药锚点",
+      "与应急药盒双色对照"
+    ],
+    "actions": [
+      "桌面放置",
+      "圆盘展示",
+      "递交提醒"
+    ],
+    "patient_tasks": [
+      "用药与治疗",
+      "日常行动"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    378,
+    548
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      390,
+      560
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      378,
+      548
+    ],
+    "transparent_ratio": 0.1517,
+    "opaque_ratio": 0.8397,
+    "translucent_ratio": 0.0083,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于慢病维持用药、规律服药与日常治疗锚点，通用无字无品牌包装。",
+  "asset": {
+    "asset_id": "medicine_box_teal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      378,
+      548
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f03383552ca2cbe69b280f2d617ca2efd53314860989421c3144f898a71f5b26",
+      "bytes": 194092
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5ac1cc9bfa8b93671fdc4fdaf87845e6b80b441a939b023aaad10c3344131d33",
+      "bytes": 42658
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1e022fd74120bd2c2beeea7259a106fdcaf76c1a6c4568606c70f3531cd0366a",
+      "bytes": 542
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:medicine_box_teal_papercut_v1@11690fdd47ef66b7af63",
+    "source_record_sha256": "cae37134290d136b6f1042794619e927d86419fb36f7cb470553d13dbdd9dde6",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "61d3b56bec1285a51e60b869cdfce1bb86e0e9cd44eaf74189dee92bc300de3b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 390,
+        "height": 560,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8241372b4dfe00be4194"
+}
