@@ -1,0 +1,166 @@
+{
+  "schema": "animation_element/v1",
+  "id": "bone_dense_papercut_v1",
+  "title": "致密健康松质骨骨小梁圆形微视窗（立体剪纸版）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "骨小梁",
+    "骨密度",
+    "正常骨骼"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "致密健康骨小梁微视窗（1:1 对齐剪纸版）",
+    "aliases": [
+      "正常骨小梁",
+      "健康骨密度示意",
+      "bone_dense_papercut"
+    ],
+    "objects": [
+      "圆形松绿观察框内粗壮紧密交织的暖米白骨小梁镂空剪纸"
+    ],
+    "medical_systems": [
+      "骨关节",
+      "内分泌"
+    ],
+    "topics": [
+      "osteoporosis",
+      "bone_density",
+      "calcium_vitamin_d"
+    ],
+    "story_roles": [
+      "健康骨骼内部承重网架基准",
+      "骨质疏松对照基准"
+    ],
+    "actions": [
+      "微视窗双态对比",
+      "网架承重讲解"
+    ],
+    "view": "micro_window_medical_diagram",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    34,
+    32,
+    733,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      34,
+      32,
+      733,
+      736
+    ],
+    "transparent_ratio": 0.3465,
+    "opaque_ratio": 0.6487,
+    "translucent_ratio": 0.0044,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 bone_osteoporosis_papercut_v1 1:1 外圆框对齐，展示粗壮连续交织成网的暖米白骨小梁结构与深赤陶骨髓底腔。",
+  "asset": {
+    "asset_id": "bone_dense_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      34,
+      32,
+      733,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "73760ad075a7e1c99f6952a1a92e5d5282ce20fb2bf600633294c511bc2f664d",
+      "bytes": 527844
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4357a01a620456bfd2c769899acf73a273b9f5597e7477615fe0d3fac60ceaaa",
+      "bytes": 96415
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d3b1dd9796b12bbdc40cdf8919141e23abc28187482a9550dc6457d6d149e62e",
+      "bytes": 701
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "58e557d550aaea34681db332b437fbe95804fd91f47da17e1972e5b01e07b62f",
+      "bytes": 565
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:bone_dense_papercut_v1@0de06cb2bbe962589fcf",
+    "source_record_sha256": "e708c8e0c5a71e0f9f69f11cf7847acc0424e85b9d12a01273543503873fde1f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "44fab61a548bf4a6ddcd92ab40339e9c2eddb360fcafbd7f82ec9ea8177d51ea",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5937dacea5cf51269a62"
+}

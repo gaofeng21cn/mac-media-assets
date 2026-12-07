@@ -1,0 +1,163 @@
+{
+  "schema": "animation_element/v1",
+  "id": "thyroid_nodule_papercut_v1",
+  "title": "甲状腺单侧结节正面示意（立体剪纸版）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "甲状腺结节",
+    "超声随访"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "甲状腺结节正面示意（1:1 对齐剪纸版）",
+    "aliases": [
+      "甲状腺结节图",
+      "腺叶结节示意",
+      "thyroid_nodule_papercut"
+    ],
+    "objects": [
+      "含边界清晰结节纸层的外径对齐甲状腺立体剪纸"
+    ],
+    "medical_systems": [
+      "内分泌"
+    ],
+    "topics": [
+      "thyroid_nodules",
+      "ultrasound_follow_up"
+    ],
+    "story_roles": [
+      "体检发现甲状腺结节位置示意",
+      "与正常甲状腺 1:1 对照"
+    ],
+    "actions": [
+      "正面对照",
+      "结节指向"
+    ],
+    "view": "anterior_schematic_diagram",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    54,
+    736,
+    713
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      54,
+      736,
+      713
+    ],
+    "transparent_ratio": 0.4038,
+    "opaque_ratio": 0.588,
+    "translucent_ratio": 0.0074,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 527,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 thyroid_normal_papercut_v1 1:1 对齐，一侧腺叶嵌清晰边界圆润暖金赭石结节纸层，用于TI-RADS随访与良恶性沟通（不代表个体超声诊断）。",
+  "asset": {
+    "asset_id": "thyroid_nodule_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      54,
+      736,
+      713
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0abdc32c39a54f563f6bb19ea367c1a60ffe0d385ef787ccf8aa453f85a417a3",
+      "bytes": 465506
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c94061a85a5eaf6f67dd885a6e23314f216d0598b99d2a98534885ea04f71729",
+      "bytes": 67255
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b14951e1887c542242d7cfc9688a308670ec977e061bd06e6a5e9a68523affbe",
+      "bytes": 710
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d90134559df12e4379e8cc4ed9e6f96e4da0ec84eb555dd8220a65470088c0d5",
+      "bytes": 599
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:thyroid_nodule_papercut_v1@02112cc723a01aa79f9e",
+    "source_record_sha256": "2c8b4d0e2b5eba5cc90df1766261634edb13439e03422ef51f2d8ea1ff10b657",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d70ce63ffebafba8a7907466dddc2f9f7b4c95e541fee7eec0483be7906a3ee4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "dc678e386c3e0abf02d3"
+}

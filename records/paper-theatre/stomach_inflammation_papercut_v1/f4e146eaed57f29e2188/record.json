@@ -1,0 +1,165 @@
+{
+  "schema": "animation_element/v1",
+  "id": "stomach_inflammation_papercut_v1",
+  "title": "胃黏膜炎症与食管反流纵切面示意（立体剪纸版）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "胃食管反流",
+    "胃炎",
+    "黏膜充血"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "胃黏膜炎症与反流纵切面（1:1 对齐剪纸版）",
+    "aliases": [
+      "胃食管反流示意图",
+      "胃黏膜发炎切面",
+      "stomach_inflammation_papercut"
+    ],
+    "objects": [
+      "含珊瑚红充血黏膜层与上涌胃液波纹的胃食管纵切面剪纸"
+    ],
+    "medical_systems": [
+      "消化"
+    ],
+    "topics": [
+      "gerd",
+      "gastritis",
+      "acid_reflux"
+    ],
+    "story_roles": [
+      "解释反酸烧心与黏膜刺激机制",
+      "与正常胃切面 1:1 对照"
+    ],
+    "actions": [
+      "同位切面对照",
+      "炎症区指向"
+    ],
+    "view": "longitudinal_section_medical_diagram",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    58,
+    32,
+    709,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      58,
+      32,
+      709,
+      736
+    ],
+    "transparent_ratio": 0.5723,
+    "opaque_ratio": 0.4216,
+    "translucent_ratio": 0.0055,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 11,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 stomach_normal_papercut_v1 1:1 对齐，展示贲门轻度松弛、暖金酸液波浪上涌及食管下段/胃窦珊瑚砖红充血黏膜层。",
+  "asset": {
+    "asset_id": "stomach_inflammation_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      58,
+      32,
+      709,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3b634674c07deeb3a71695fea9294ddd98103202d0eb5702846e61bfe58325ee",
+      "bytes": 384972
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "26764d6ecfb517453f6e7074db6b4813472ef6929ab2925f992ec321978f5a53",
+      "bytes": 69701
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4d1684be2389574d462c8e917e36728dcf3a54a14ed12139d2625203fe664774",
+      "bytes": 716
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2cc8a486875c438d49935e4cfb45e67a018455f43d3d7912382c244d8be8b6f8",
+      "bytes": 575
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:stomach_inflammation_papercut_v1@ec5d134f2c05db20c2ca",
+    "source_record_sha256": "427fde46c92f95faa9c4bc2546672934e310a71857c8300603293324bd6aab6d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7a9ca9d6d0193e2f655d7ea57ebc2eb7774f010bb9304bf97759d3c2d82fdf3c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f4e146eaed57f29e2188"
+}

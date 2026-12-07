@@ -1,0 +1,166 @@
+{
+  "schema": "animation_element/v1",
+  "id": "artery_normal_papercut_v1",
+  "title": "正常通畅动脉横截面（立体剪纸版）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "动脉",
+    "血管截面",
+    "正常对照"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "正常通畅动脉横截面（1:1 对齐剪纸版）",
+    "aliases": [
+      "正常血管截面",
+      "健康动脉横断面",
+      "artery_normal_papercut"
+    ],
+    "objects": [
+      "外径 704px 对齐的多层硬卡纸正常通畅动脉横截面"
+    ],
+    "medical_systems": [
+      "心血管",
+      "神经"
+    ],
+    "topics": [
+      "hyperlipidemia",
+      "atherosclerosis",
+      "vascular_health"
+    ],
+    "story_roles": [
+      "健康通畅血管基准对照",
+      "与斑块狭窄截面 1:1 同屏演变"
+    ],
+    "actions": [
+      "双截面对比",
+      "层叠揭示"
+    ],
+    "view": "cross_section_medical_diagram",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    41,
+    32,
+    727,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      41,
+      32,
+      727,
+      736
+    ],
+    "transparent_ratio": 0.3575,
+    "opaque_ratio": 0.6376,
+    "translucent_ratio": 0.0045,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2179,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 artery_plaque_papercut_v1 严格 1:1 外径对齐，用于血脂管理、冠心病与卒中科普中展示通畅动脉三层壁与宽敞圆管腔。",
+  "asset": {
+    "asset_id": "artery_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      41,
+      32,
+      727,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "dab5d1e831ce1bbc49b0ad479244d5eecec16824fd1769a88d5facd426a3782b",
+      "bytes": 538496
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0fb8bb9d92a06e92a63cc27f60fde6752f331ddba68c41f98738d912906008d3",
+      "bytes": 66874
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "fa744e536c1d6450083a861233b0a867b3cf7e1893d19d22944f78c42e333496",
+      "bytes": 705
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7888bf1ed1a8a70d751cfe24c90cc5eb2b0dbae595168769075cf965d8c8bbf4",
+      "bytes": 574
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:artery_normal_papercut_v1@53c41c9bb1b923dd5253",
+    "source_record_sha256": "61b41d68f70a54d77c1194c73eb939940153389ada355971c65a1e34d9839128",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "97e57deb427c7cd1c2aa57f57af9cbdc141ba78e15b8535712745a063dc374b4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f7ef803d91cd278f834f"
+}

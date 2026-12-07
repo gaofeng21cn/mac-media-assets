@@ -1,0 +1,40 @@
+{
+  "schema": "papercut_pack_receipt/v1",
+  "id": "kidney_coronal_normal_papercut_v1",
+  "mode": "single",
+  "tool": "imagegen_magenta_cutout",
+  "prompt": "",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      166,
+      32,
+      602,
+      736
+    ],
+    "transparent_ratio": 0.594,
+    "opaque_ratio": 0.4003,
+    "translucent_ratio": 0.0052,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 122,
+    "is_cutout": true
+  },
+  "pair_alignment": {
+    "pair_id": "kidney_stone_pair",
+    "role": "normal_baseline",
+    "canvas": [
+      768,
+      768
+    ],
+    "outer_span_px": 704
+  }
+}

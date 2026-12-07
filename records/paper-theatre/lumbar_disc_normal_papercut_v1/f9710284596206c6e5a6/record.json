@@ -1,0 +1,166 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lumbar_disc_normal_papercut_v1",
+  "title": "正常腰椎间盘与神经根横/矢状示意（立体剪纸版）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "腰椎间盘",
+    "髓核",
+    "神经根"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "正常腰椎间盘与无受压神经根（1:1 对齐剪纸版）",
+    "aliases": [
+      "正常椎间盘截面",
+      "健康腰椎间盘",
+      "lumbar_disc_normal_papercut"
+    ],
+    "objects": [
+      "纤维环完整且神经根通道宽敞的腰椎间盘横切面剪纸"
+    ],
+    "medical_systems": [
+      "骨关节",
+      "神经",
+      "康复"
+    ],
+    "topics": [
+      "lumbar_disc_herniation",
+      "low_back_pain"
+    ],
+    "story_roles": [
+      "正常椎间盘力学结构基准",
+      "腰突压迫神经对照基准"
+    ],
+    "actions": [
+      "双截面对比",
+      "纤维环与神经根指认"
+    ],
+    "view": "axial_section_medical_diagram",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    57,
+    736,
+    710
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      57,
+      736,
+      710
+    ],
+    "transparent_ratio": 0.5558,
+    "opaque_ratio": 0.4385,
+    "translucent_ratio": 0.0052,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 779,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 lumbar_disc_herniation_papercut_v1 1:1 对齐，完整松绿同心纤维环包绕圆润髓核，后方暖金神经根通道宽敞无受压。",
+  "asset": {
+    "asset_id": "lumbar_disc_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      57,
+      736,
+      710
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9d42c9298bbee9f6e4bfca2ed55d4a21904afced8d68c35785684fc4322a4c68",
+      "bytes": 304808
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b4287d271719ffef25e9c8bf5194a705c4b40ea1ee59b5d35885ad0cfe66b888",
+      "bytes": 58915
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1ed1685dd28fb01aeeebb14bddfd7c23d171c192c3e5e6c286faa7b998a82724",
+      "bytes": 707
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "52f15daa1ebbf28d08c0e25aa1cfcb5d99e0a2de9183e957cd948cea2e16dc9f",
+      "bytes": 579
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lumbar_disc_normal_papercut_v1@ec3470b21784ea391407",
+    "source_record_sha256": "787dd11f07b24b2391164c75c313fbfdbb5efa4615b1ce7f52201c0a4b9036c0",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "3dd0c5b8f9d2706b5c1a9282ccf379533ab133e94e78fe376cbccce1313d284f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f9710284596206c6e5a6"
+}

@@ -1,0 +1,167 @@
+{
+  "schema": "animation_element/v1",
+  "id": "kidney_coronal_normal_papercut_v1",
+  "title": "正常肾脏冠状切面示意（立体剪纸版）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "肾脏",
+    "冠状切面",
+    "肾盂输尿管"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "正常肾脏冠状切面示意（1:1 对齐剪纸版）",
+    "aliases": [
+      "正常肾脏切面",
+      "肾盂肾盏结构",
+      "kidney_coronal_normal_papercut"
+    ],
+    "objects": [
+      "皮质髓质与通畅肾盂分层的正常肾脏冠状切面剪纸"
+    ],
+    "medical_systems": [
+      "肾脏",
+      "泌尿",
+      "代谢"
+    ],
+    "topics": [
+      "ckd",
+      "kidney_stones",
+      "gout_nephropathy"
+    ],
+    "story_roles": [
+      "肾脏滤过与排泄通道定位基准",
+      "结石梗阻对照基准"
+    ],
+    "actions": [
+      "切面对照",
+      "结构指认"
+    ],
+    "view": "coronal_section_medical_diagram",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    166,
+    32,
+    602,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      166,
+      32,
+      602,
+      736
+    ],
+    "transparent_ratio": 0.594,
+    "opaque_ratio": 0.4003,
+    "translucent_ratio": 0.0052,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 122,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 kidney_coronal_stone_papercut_v1 1:1 对齐，清晰分层展示皮质、扇形髓质锥体、通畅暖米白肾盏肾盂及输尿管上段。",
+  "asset": {
+    "asset_id": "kidney_coronal_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      166,
+      32,
+      602,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "873e2bc7f867a5592715543a4ce2c34e245581e2422301d740014f8a48f3d74d",
+      "bytes": 366340
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "45fdca7451998b6e3198991d9e3645fb39eed839424e2bbf2a8ca8236addebef",
+      "bytes": 58091
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "275f1426c85f7b229d4d5cc339af48fab06f0c03f48dd7eaf01471fb2c5a0021",
+      "bytes": 711
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "88e88f3d60aec96d1cbf9a9de5698c054b0bc53c7b4c6557e27fecd83bdf1d93",
+      "bytes": 571
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:kidney_coronal_normal_papercut_v1@029b9750f382164f23ca",
+    "source_record_sha256": "410d38d45fd6adf719633a0faa345dfd5204579e5df7a1904a149f59358e7450",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "34d08bdf9e09446c12b5fd71f66122b24477d822a21f3bbb14e03536feb0577b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2ad428e0ced73841aac9"
+}

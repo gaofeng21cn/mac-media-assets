@@ -1,0 +1,167 @@
+{
+  "schema": "animation_element/v1",
+  "id": "liver_healthy_papercut_v1",
+  "title": "健康红润肝脏正面形态（立体剪纸版）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "肝脏",
+    "健康肝",
+    "正常对照"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "健康红润肝脏正面形态（1:1 对齐剪纸版）",
+    "aliases": [
+      "正常肝脏",
+      "健康肝形态",
+      "liver_healthy_papercut"
+    ],
+    "objects": [
+      "红润赤陶色双叶健康肝脏立体剪纸"
+    ],
+    "medical_systems": [
+      "肝脏",
+      "消化",
+      "代谢"
+    ],
+    "topics": [
+      "fatty_liver",
+      "liver_health",
+      "metabolic_syndrome"
+    ],
+    "story_roles": [
+      "健康肝脏形态基准",
+      "减重逆转脂肪肝目标对照"
+    ],
+    "actions": [
+      "同位演变对比",
+      "结构定位"
+    ],
+    "view": "anterior_schematic_diagram",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    137,
+    736,
+    630
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      137,
+      736,
+      630
+    ],
+    "transparent_ratio": 0.634,
+    "opaque_ratio": 0.3615,
+    "translucent_ratio": 0.0042,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 7,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 liver_fatty_papercut_v1 1:1 对齐，赤陶红润光滑双叶肝脏配镰状韧带与松绿胆囊底边。",
+  "asset": {
+    "asset_id": "liver_healthy_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      137,
+      736,
+      630
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "12bc84f029eb65d10a4071e8db2b6c0b2c30c22553c8e15ece4cd412fbd75f72",
+      "bytes": 265100
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "80473d0064b207d69d8c6d0f99d0255e35eb8f8b24a0a7aae1575502aef9b198",
+      "bytes": 43221
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b3ce6161f3e1b1bc8bffffdf06c299b5c1292799c0f8520817eae5971877f442",
+      "bytes": 704
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "84ea87f37ad3bf530f99244fddd1934dddd36ed583eedd0550e576639fc3d179",
+      "bytes": 535
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:liver_healthy_papercut_v1@77ed7eff1be60fed1428",
+    "source_record_sha256": "7b802e289b9c495ddea90738e3f0f42b3b1af4f90b1ed75fbab8063c46303455",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c1468fb99eb60b5542a819668e065add16e080d072369ccdc24a0c30b4e6413d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d0b827b08bee7901517c"
+}
