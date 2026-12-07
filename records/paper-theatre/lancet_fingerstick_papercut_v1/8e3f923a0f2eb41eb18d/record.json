@@ -1,0 +1,239 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lancet_fingerstick_papercut_v1",
+  "title": "指尖采血笔与血滴微件分体剪纸包",
+  "kind": "transparent_subject",
+  "entry": "files/lancet_pen.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "指尖采血笔与血滴微件分体包",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "obgyn_breast",
+      "pediatrics"
+    ],
+    "objects": [
+      "采血笔",
+      "采血针",
+      "指尖血滴"
+    ],
+    "topics": [
+      "自我血糖监测",
+      "妊娠期糖尿病",
+      "高尿酸检测"
+    ],
+    "aliases": [
+      "指尖采血笔与血滴微件分体包",
+      "采血笔",
+      "采血针",
+      "指尖血滴"
+    ],
+    "story_roles": [
+      "检查与监测道具"
+    ],
+    "actions": [
+      "展示采血笔",
+      "展示血滴"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    711,
+    748
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      723,
+      760
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      711,
+      748
+    ],
+    "transparent_ratio": 0.6934,
+    "opaque_ratio": 0.3013,
+    "translucent_ratio": 0.0048,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 335,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于自我血糖监测、妊娠期糖尿病、高尿酸检测相关医学科普场景，展示指尖采血笔与血滴微件分体包的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "lancet_pen",
+    "bundle_part_id": "lancet_pen",
+    "path": "files/lancet_pen.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      711,
+      748
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "lancet_pen",
+      "bundle_part_id": "lancet_pen",
+      "path": "files/lancet_pen.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        711,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "blood_droplet",
+      "bundle_part_id": "blood_droplet",
+      "path": "files/blood_droplet.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        509,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 12.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "aa4a0c913b50ae3c8a455648e5d22f53c1dbdb8928859290fe864e863847fce2",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "aa4a0c913b50ae3c8a455648e5d22f53c1dbdb8928859290fe864e863847fce2",
+      "source_size": {
+        "width": 723,
+        "height": 760
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0158
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9842
+      },
+      "span_cm": 12.0,
+      "basis": "主部件像素高度 [12, 748] 对应设计高度 12.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "lancet_fingerstick_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/lancet_pen.webp",
+      "role": "payload",
+      "sha256": "aa4a0c913b50ae3c8a455648e5d22f53c1dbdb8928859290fe864e863847fce2",
+      "bytes": 216826
+    },
+    {
+      "path": "files/blood_droplet.webp",
+      "role": "payload",
+      "sha256": "b57fc3149ad3519284f29382a411cc24d70aea16b03040bd88802b13d3a2c39e",
+      "bytes": 333726
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d1114fa70ff4846a2ee56eff3ba124ec10a60a20bb348c1cf045f2a330471f19",
+      "bytes": 65576
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8099b72624f3eece4e44647ddd6896feaab9568f0666f27f9dd1b2fccda7f4cf",
+      "bytes": 3152
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lancet_fingerstick_papercut_v1@1a6694351690517ccc41",
+    "source_record_sha256": "940083a2029201bece530de6f0ecf3424462a09be338d9e80cd8aa11bc581884",
+    "encodings": [
+      {
+        "path": "files/lancet_pen.png",
+        "encoded_path": "files/lancet_pen.webp",
+        "source_sha256": "bad698ccf4d4bbf57f64c23a51e41b38730fa25256778e0db529a76aacdd4475",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 723,
+        "height": 760,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/blood_droplet.png",
+        "encoded_path": "files/blood_droplet.webp",
+        "source_sha256": "b07760e20750f8d522d3dee40c7f48e49c3c93859dddadc296995186c2099ff2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 521,
+        "height": 760,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8e3f923a0f2eb41eb18d"
+}

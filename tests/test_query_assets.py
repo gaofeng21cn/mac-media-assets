@@ -117,7 +117,8 @@ class SemanticDiscoveryTests(unittest.TestCase):
         self.assertEqual([r['source_id'] for r in query(system='呼吸',patient_task='理解身体功能')],['mac_process_gas_v1'])
         self.assertTrue(query(topic='糖尿病'))
         self.assertEqual(query(system='尚未策展的系统'),[])
-        self.assertEqual(query(category='诊疗操作')[0]['source_id'],'mac_process_endoscope_v1')
+        self.assertIn('mac_process_endoscope_v1',
+                      {r['source_id'] for r in query(category='诊疗操作')})
 
     def test_chinese_names_emotions_and_provenance_noise(self):
         expected={'甲状腺':'six_paper_thyroid_neck','磁共振':'reserve_mri_v1',

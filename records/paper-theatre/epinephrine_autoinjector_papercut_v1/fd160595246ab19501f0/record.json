@@ -1,0 +1,238 @@
+{
+  "schema": "animation_element/v1",
+  "id": "epinephrine_autoinjector_papercut_v1",
+  "title": "肾上腺素急救自注射笔与安全帽分体剪纸包",
+  "kind": "transparent_subject",
+  "entry": "files/autoinjector_body.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "肾上腺素急救自注射笔与安全帽分体包",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "pediatrics"
+    ],
+    "objects": [
+      "肾上腺素笔",
+      "自注射器",
+      "过敏急救笔"
+    ],
+    "topics": [
+      "严重过敏反应",
+      "过敏性休克急救",
+      "大腿外侧肌注示意"
+    ],
+    "aliases": [
+      "肾上腺素急救自注射笔与安全帽分体包",
+      "肾上腺素笔",
+      "自注射器",
+      "过敏急救笔"
+    ],
+    "story_roles": [
+      "给药与急救道具"
+    ],
+    "actions": [
+      "展示急救自注射笔",
+      "分离安全帽"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    748,
+    164
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      760,
+      176
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      748,
+      164
+    ],
+    "transparent_ratio": 0.2605,
+    "opaque_ratio": 0.722,
+    "translucent_ratio": 0.0154,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于严重过敏反应、过敏性休克急救、大腿外侧肌注示意相关医学科普场景，展示肾上腺素急救自注射笔与安全帽分体包的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "autoinjector_body",
+    "bundle_part_id": "autoinjector_body",
+    "path": "files/autoinjector_body.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      748,
+      164
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "autoinjector_body",
+      "bundle_part_id": "autoinjector_body",
+      "path": "files/autoinjector_body.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        164
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "safety_cap",
+      "bundle_part_id": "safety_cap",
+      "path": "files/safety_cap.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        742,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 15.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "29912d2dc8372a41061ad5a6b3353c38513400d5c5de9ecec10a1a38e3f0b626",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "29912d2dc8372a41061ad5a6b3353c38513400d5c5de9ecec10a1a38e3f0b626",
+      "source_size": {
+        "width": 760,
+        "height": 176
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0682
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9318
+      },
+      "span_cm": 15.0,
+      "basis": "主部件像素高度 [12, 164] 对应设计高度 15.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "epinephrine_autoinjector_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/autoinjector_body.webp",
+      "role": "payload",
+      "sha256": "29912d2dc8372a41061ad5a6b3353c38513400d5c5de9ecec10a1a38e3f0b626",
+      "bytes": 130278
+    },
+    {
+      "path": "files/safety_cap.webp",
+      "role": "payload",
+      "sha256": "305a28d2109cd15ddc510de37e65b1cab4b77eedb3f68e6f4e4c1a0ee78982f0",
+      "bytes": 588308
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1361d891a1d1842bc7c431fc27b944671c2b0c0da614c43d8170e29d46124854",
+      "bytes": 78707
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f67b5a907df08743aa985ec4073e8f9c6935ca53023de8fd729a2307182e57ab",
+      "bytes": 3220
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:epinephrine_autoinjector_papercut_v1@1f9cd04d32d5640c550e",
+    "source_record_sha256": "4f41ddf0c23b4df0c7add9830bff1a53fee457996867af2c9577dc2b3dff9735",
+    "encodings": [
+      {
+        "path": "files/autoinjector_body.png",
+        "encoded_path": "files/autoinjector_body.webp",
+        "source_sha256": "0439bbc2e9e23969c0ed325d5ef83fc1fb522d705227fae5e11392f27b40f27f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 176,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/safety_cap.png",
+        "encoded_path": "files/safety_cap.webp",
+        "source_sha256": "93f46460f9282c522bd67ff8d87c097d88ce5977788cc52a8c5f8892a72fbdb8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 754,
+        "height": 760,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fd160595246ab19501f0"
+}

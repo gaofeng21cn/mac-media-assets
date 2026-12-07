@@ -1,0 +1,160 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ct_mri_gantry_papercut_v1",
+  "title": "环形CT核磁影像扫描机立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "CT/核磁环形影像检查机架与滑床",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "oncology_screening",
+      "respiratory_allergy",
+      "neuro_sleep_mental",
+      "ortho_rheum",
+      "cardiovascular"
+    ],
+    "objects": [
+      "CT机",
+      "核磁共振",
+      "MRI",
+      "影像检查舱"
+    ],
+    "topics": [
+      "低剂量螺旋CT筛查肺结节",
+      "脑卒中头颅CT",
+      "腰椎核磁",
+      "垂体核磁"
+    ],
+    "aliases": [
+      "CT/核磁环形影像检查机架与滑床",
+      "CT机",
+      "核磁共振",
+      "MRI",
+      "影像检查舱"
+    ],
+    "story_roles": [
+      "检查与监测道具"
+    ],
+    "actions": [
+      "展示滑床与扫描孔"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    792
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      804
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      792
+    ],
+    "transparent_ratio": 0.4028,
+    "opaque_ratio": 0.5904,
+    "translucent_ratio": 0.0062,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 674,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于低剂量螺旋CT筛查肺结节、脑卒中头颅CT、腰椎核磁、垂体核磁相关医学科普场景，展示CT/核磁环形影像检查机架与滑床的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "ct_mri_gantry_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      792
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f695634a47d7ab0f4e78c92b44b3e84a1b839da7fb534117cdb4de54ee8c21eb",
+      "bytes": 563292
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9e9db9a1c69107995d51f22144453e50c3710a9ee5672af157cfb92f19247219",
+      "bytes": 66846
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "2fdf233cf4c04c677af799fbc0d2177c2f380691cf67c99d50ee2bc0c83a9169",
+      "bytes": 1883
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ct_mri_gantry_papercut_v1@a55ea4e0666ff1465ca0",
+    "source_record_sha256": "2bf10bd6f45ac312e7c3416e2906059c7c8af19a6a416edbc11de28b7de6ecb2",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "829e5c7be5d9f2959a1f2ef33b69db1262d51806e8dcc39251b3e29eb8aa26f9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 804,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "da6bca34096391de960b"
+}

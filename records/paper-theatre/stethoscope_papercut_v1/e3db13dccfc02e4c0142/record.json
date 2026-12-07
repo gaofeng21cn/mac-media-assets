@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "stethoscope_papercut_v1",
+  "title": "临床双头听诊器立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "临床双头听诊器",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "primary_nutrition",
+      "cardiovascular",
+      "respiratory_allergy",
+      "pediatrics"
+    ],
+    "objects": [
+      "听诊器",
+      "门诊查体"
+    ],
+    "topics": [
+      "心肺听诊",
+      "门诊评估",
+      "体检筛查"
+    ],
+    "aliases": [
+      "临床双头听诊器",
+      "听诊器",
+      "门诊查体"
+    ],
+    "story_roles": [
+      "检查与监测道具"
+    ],
+    "actions": [
+      "展示听诊器双头"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    640,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      652,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      640,
+      848
+    ],
+    "transparent_ratio": 0.7102,
+    "opaque_ratio": 0.2764,
+    "translucent_ratio": 0.0121,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 949,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于心肺听诊、门诊评估、体检筛查相关医学科普场景，展示临床双头听诊器的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "stethoscope_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      640,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2c888d1c74304de04b0d59dc740366eca3c11ae9985026557233fe7336b271bf",
+      "bytes": 260532
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f4d25e97a2f65900c2e497b5969246f8834819e32b9048d1a1d76fc65113d935",
+      "bytes": 47529
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9eafbf9136703d8b0123f2d94c9d1c3e3dd4ec5abbe68f6591e362612ca6d432",
+      "bytes": 1918
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:stethoscope_papercut_v1@b3eacffaf2e6928d72dd",
+    "source_record_sha256": "af4dc28fe5179c1815d526b27f27ca1d22e6ca0468115c350bf5b29ac0804389",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1b4afc69981c8fb53fd8fb8ae53e5b86c624ecc0e29e574e0737f76eb5586f78",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 652,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e3db13dccfc02e4c0142"
+}

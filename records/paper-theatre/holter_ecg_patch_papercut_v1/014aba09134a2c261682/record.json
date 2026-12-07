@@ -1,0 +1,153 @@
+{
+  "schema": "animation_element/v1",
+  "id": "holter_ecg_patch_papercut_v1",
+  "title": "动态心电贴片与导联盒立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "动态心电监测贴片与记录盒",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "objects": [
+      "动态心电",
+      "Holter",
+      "心电电极贴"
+    ],
+    "topics": [
+      "心房颤动筛查",
+      "阵发性心悸捕捉",
+      "冠心病随访"
+    ],
+    "aliases": [
+      "动态心电监测贴片与记录盒",
+      "动态心电",
+      "Holter",
+      "心电电极贴"
+    ],
+    "story_roles": [
+      "检查与监测道具"
+    ],
+    "actions": [
+      "展示心电导联"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    694,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      706,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      694,
+      848
+    ],
+    "transparent_ratio": 0.5818,
+    "opaque_ratio": 0.4043,
+    "translucent_ratio": 0.0125,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1444,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于心房颤动筛查、阵发性心悸捕捉、冠心病随访相关医学科普场景，展示动态心电监测贴片与记录盒的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "holter_ecg_patch_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      694,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b8028de18b7b2e824859cf658377db046080b138b123332e8fb02ab7f3ca081b",
+      "bytes": 370076
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "add89cd90f1b1d95cd17aab840ab887e7434404aad9ac73878e7a09846ad352e",
+      "bytes": 54938
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1526fe510a5b417feac55897e56519cf3d61a2daa15f2a31963771452f4f492b",
+      "bytes": 1897
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:holter_ecg_patch_papercut_v1@52e612c52bb60c76b09b",
+    "source_record_sha256": "54f38e6c26c9282770055d692345600af1b3757adc67c2f02123a0e066e9b310",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d664d4ad2a54e578ec32125275eddb4496a400592d0d829a3282532eeeccd0d4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 706,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "014aba09134a2c261682"
+}

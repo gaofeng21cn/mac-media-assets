@@ -1,0 +1,157 @@
+{
+  "schema": "animation_element/v1",
+  "id": "weekly_pill_organizer_papercut_v1",
+  "title": "七格慢病分装药盒立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "七格慢病防漏服分装药盒",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "primary_nutrition",
+      "cardiovascular",
+      "endocrine_metabolic",
+      "neuro_sleep_mental"
+    ],
+    "objects": [
+      "分格药盒",
+      "周药盒",
+      "慢病服药盒"
+    ],
+    "topics": [
+      "长期用药依从性",
+      "老年照护",
+      "高血压",
+      "糖尿病"
+    ],
+    "aliases": [
+      "七格慢病防漏服分装药盒",
+      "分格药盒",
+      "周药盒",
+      "慢病服药盒"
+    ],
+    "story_roles": [
+      "给药与急救道具"
+    ],
+    "actions": [
+      "打开药盒"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    298
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      310
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      298
+    ],
+    "transparent_ratio": 0.3751,
+    "opaque_ratio": 0.6147,
+    "translucent_ratio": 0.0094,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 572,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于长期用药依从性、老年照护、高血压、糖尿病相关医学科普场景，展示七格慢病防漏服分装药盒的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "weekly_pill_organizer_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      298
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "12ca3a9e2eb7383aaa7ca17f9adfef7af4f3b1c677920f287474de3cc48d5466",
+      "bytes": 193834
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "48a0e417a4ec62f04414f19e6e1c39452cf7ffa751ca625f4fe637a0d3ffe50d",
+      "bytes": 32382
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "caf6d334ef86c95d106643a5d4403789d6c17d752b3c4177a0d9dd5f97c22db2",
+      "bytes": 1884
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:weekly_pill_organizer_papercut_v1@fa0c0abba4d377b398fa",
+    "source_record_sha256": "c783005ffd8a8eebeaf27badd91fcae0fba30d06be4661a0635940388c30a70b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ec740ff0b4f7759472a708e790e420cfb1cba2e1d206a012f0b79f533832e890",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 310,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "bd3ecad2c4620cadc01a"
+}

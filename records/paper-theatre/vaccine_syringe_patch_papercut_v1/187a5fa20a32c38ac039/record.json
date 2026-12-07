@@ -1,0 +1,241 @@
+{
+  "schema": "animation_element/v1",
+  "id": "vaccine_syringe_patch_papercut_v1",
+  "title": "预充式疫苗注射器与接种棉球贴片分体剪纸包",
+  "kind": "transparent_subject",
+  "entry": "files/vaccine_syringe.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "预充式疫苗/生物制剂注射器与接种棉贴分体包",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "primary_nutrition",
+      "pediatrics",
+      "obgyn_breast",
+      "respiratory_allergy"
+    ],
+    "objects": [
+      "疫苗注射器",
+      "预充针管",
+      "接种棉贴"
+    ],
+    "topics": [
+      "疫苗接种",
+      "HPV疫苗",
+      "成人与老年疫苗",
+      "流感预防"
+    ],
+    "aliases": [
+      "预充式疫苗/生物制剂注射器与接种棉贴分体包",
+      "疫苗注射器",
+      "预充针管",
+      "接种棉贴"
+    ],
+    "story_roles": [
+      "给药与急救道具"
+    ],
+    "actions": [
+      "展示预充注射器",
+      "展示接种贴片"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    748,
+    712
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      760,
+      724
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      748,
+      712
+    ],
+    "transparent_ratio": 0.794,
+    "opaque_ratio": 0.2002,
+    "translucent_ratio": 0.0053,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1245,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于疫苗接种、HPV疫苗、成人与老年疫苗、流感预防相关医学科普场景，展示预充式疫苗/生物制剂注射器与接种棉贴分体包的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "vaccine_syringe",
+    "bundle_part_id": "vaccine_syringe",
+    "path": "files/vaccine_syringe.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      748,
+      712
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "vaccine_syringe",
+      "bundle_part_id": "vaccine_syringe",
+      "path": "files/vaccine_syringe.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        712
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "injection_cotton_patch",
+      "bundle_part_id": "injection_cotton_patch",
+      "path": "files/injection_cotton_patch.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        747,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 13.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "d44e1dcbdf97a51c20235ff9a4c43da0639241ffa109d63fac9dc8581f008c59",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "d44e1dcbdf97a51c20235ff9a4c43da0639241ffa109d63fac9dc8581f008c59",
+      "source_size": {
+        "width": 760,
+        "height": 724
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0166
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9834
+      },
+      "span_cm": 13.0,
+      "basis": "主部件像素高度 [12, 712] 对应设计高度 13.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "vaccine_syringe_patch_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/vaccine_syringe.webp",
+      "role": "payload",
+      "sha256": "d44e1dcbdf97a51c20235ff9a4c43da0639241ffa109d63fac9dc8581f008c59",
+      "bytes": 167378
+    },
+    {
+      "path": "files/injection_cotton_patch.webp",
+      "role": "payload",
+      "sha256": "62b1052a5081c02352d23ea3f5e36a2d65e9cb838b1fa185000f650192a22ce9",
+      "bytes": 525858
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2ffc46318d462826c3daee9826143610dc8ba2c11f4ad93886dc0d49b4c6eb47",
+      "bytes": 71850
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "dc120a209c6f6ca8a6d944e87908aa2d4366abef534d23aa88b8ff60b8351c6a",
+      "bytes": 3141
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:vaccine_syringe_patch_papercut_v1@27264aea5f1585bf9c9f",
+    "source_record_sha256": "8a9889272d25c1975d8797bb6a93627a40b3652e96fce457fdcc29709ba1a627",
+    "encodings": [
+      {
+        "path": "files/vaccine_syringe.png",
+        "encoded_path": "files/vaccine_syringe.webp",
+        "source_sha256": "5a13fdb2fb548b667841fd20ab2e773bd6d2ea97e9e615da2339f1ec976b109a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 724,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/injection_cotton_patch.png",
+        "encoded_path": "files/injection_cotton_patch.webp",
+        "source_sha256": "46d0e9ab64d8626cfc1bbd21fee5751013642cf0767e859538bc5fceb47c2311",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 759,
+        "height": 760,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "187a5fa20a32c38ac039"
+}

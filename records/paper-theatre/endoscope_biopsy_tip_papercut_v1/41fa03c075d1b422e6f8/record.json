@@ -1,0 +1,242 @@
+{
+  "schema": "animation_element/v1",
+  "id": "endoscope_biopsy_tip_papercut_v1",
+  "title": "胃肠内镜软管镜头与圈套活检钳分体剪纸包",
+  "kind": "transparent_subject",
+  "entry": "files/endoscope_tip.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "消化内镜弯曲镜头与活检圈套钳分体包",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "oncology_screening"
+    ],
+    "objects": [
+      "胃镜",
+      "肠镜",
+      "内镜镜头",
+      "圈套器",
+      "活检钳"
+    ],
+    "topics": [
+      "肠癌早筛",
+      "息肉内镜切除",
+      "胃食管反流检查"
+    ],
+    "aliases": [
+      "消化内镜弯曲镜头与活检圈套钳分体包",
+      "胃镜",
+      "肠镜",
+      "内镜镜头",
+      "圈套器",
+      "活检钳"
+    ],
+    "story_roles": [
+      "检查与监测道具"
+    ],
+    "actions": [
+      "展示内镜镜头",
+      "展示圈套器"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    748,
+    480
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      760,
+      492
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      748,
+      480
+    ],
+    "transparent_ratio": 0.3307,
+    "opaque_ratio": 0.6613,
+    "translucent_ratio": 0.0073,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于肠癌早筛、息肉内镜切除、胃食管反流检查相关医学科普场景，展示消化内镜弯曲镜头与活检圈套钳分体包的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "endoscope_tip",
+    "bundle_part_id": "endoscope_tip",
+    "path": "files/endoscope_tip.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      748,
+      480
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "endoscope_tip",
+      "bundle_part_id": "endoscope_tip",
+      "path": "files/endoscope_tip.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        480
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "polypectomy_snare",
+      "bundle_part_id": "polypectomy_snare",
+      "path": "files/polypectomy_snare.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        358,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 18.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "b4b84cef931d999fd710a6aa0cf294493d590ec9dd445267a9ebb5423195dc0c",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "b4b84cef931d999fd710a6aa0cf294493d590ec9dd445267a9ebb5423195dc0c",
+      "source_size": {
+        "width": 760,
+        "height": 492
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0244
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9756
+      },
+      "span_cm": 18.0,
+      "basis": "主部件像素高度 [12, 480] 对应设计高度 18.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "endoscope_biopsy_tip_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/endoscope_tip.webp",
+      "role": "payload",
+      "sha256": "b4b84cef931d999fd710a6aa0cf294493d590ec9dd445267a9ebb5423195dc0c",
+      "bytes": 355616
+    },
+    {
+      "path": "files/polypectomy_snare.webp",
+      "role": "payload",
+      "sha256": "a3ddc4dce28d06ea6fd5347ee87c0e2498ab7d31c7ae027672bf83b4be0f067c",
+      "bytes": 113886
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "66f0f7a1c86dc6636184cd1fb91e58c59d0574a29ebc57980e2c4a338953159e",
+      "bytes": 75166
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "cc8286e08d085835ee4d425cae95a17aec316b77a7882cda9016930d6984ae37",
+      "bytes": 3251
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:endoscope_biopsy_tip_papercut_v1@5b8c44b354320844af34",
+    "source_record_sha256": "cd5dc5042733e0dd3378897d8f27a613daedf6ecacd635c4b0542785cc15caca",
+    "encodings": [
+      {
+        "path": "files/endoscope_tip.png",
+        "encoded_path": "files/endoscope_tip.webp",
+        "source_sha256": "450357595a7c8336b5f6d8c68af2597a5df437a90a3745d3eb9572990a931f9f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 492,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/polypectomy_snare.png",
+        "encoded_path": "files/polypectomy_snare.webp",
+        "source_sha256": "a5307c955908d7e919b45688051e9db014106cbd3d0f88d4e86eeb90716065aa",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 370,
+        "height": 760,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "41fa03c075d1b422e6f8"
+}

@@ -19400,6 +19400,870 @@
       "pack_tier": "papercut-core",
       "pair_group_id": "bone_trabeculae_pair",
       "state_role": "pathology"
+    },
+    "blister_pack_pill_papercut_v1": {
+      "category": "care",
+      "display_title": "铝塑泡罩药板与独立单粒药片分体包",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "primary_nutrition",
+        "cardiovascular",
+        "endocrine_metabolic",
+        "neuro_sleep_mental"
+      ],
+      "objects": [
+        "铝塑药板",
+        "泡罩板",
+        "胶囊",
+        "口服药"
+      ],
+      "topics": [
+        "规范服药",
+        "家庭药箱",
+        "止痛药防坑",
+        "抗生素安全"
+      ],
+      "aliases": [
+        "铝塑泡罩药板与独立单粒药片分体包",
+        "铝塑药板",
+        "泡罩板",
+        "胶囊",
+        "口服药"
+      ],
+      "story_roles": [
+        "给药与急救道具"
+      ],
+      "actions": [
+        "取出胶囊",
+        "展示胶囊"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "weekly_pill_organizer_papercut_v1": {
+      "category": "care",
+      "display_title": "七格慢病防漏服分装药盒",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "primary_nutrition",
+        "cardiovascular",
+        "endocrine_metabolic",
+        "neuro_sleep_mental"
+      ],
+      "objects": [
+        "分格药盒",
+        "周药盒",
+        "慢病服药盒"
+      ],
+      "topics": [
+        "长期用药依从性",
+        "老年照护",
+        "高血压",
+        "糖尿病"
+      ],
+      "aliases": [
+        "七格慢病防漏服分装药盒",
+        "分格药盒",
+        "周药盒",
+        "慢病服药盒"
+      ],
+      "story_roles": [
+        "给药与急救道具"
+      ],
+      "actions": [
+        "打开药盒"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "vaccine_syringe_patch_papercut_v1": {
+      "category": "care",
+      "display_title": "预充式疫苗/生物制剂注射器与接种棉贴分体包",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "primary_nutrition",
+        "pediatrics",
+        "obgyn_breast",
+        "respiratory_allergy"
+      ],
+      "objects": [
+        "疫苗注射器",
+        "预充针管",
+        "接种棉贴"
+      ],
+      "topics": [
+        "疫苗接种",
+        "HPV疫苗",
+        "成人与老年疫苗",
+        "流感预防"
+      ],
+      "aliases": [
+        "预充式疫苗/生物制剂注射器与接种棉贴分体包",
+        "疫苗注射器",
+        "预充针管",
+        "接种棉贴"
+      ],
+      "story_roles": [
+        "给药与急救道具"
+      ],
+      "actions": [
+        "展示预充注射器",
+        "展示接种贴片"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "epinephrine_autoinjector_papercut_v1": {
+      "category": "care",
+      "display_title": "肾上腺素急救自注射笔与安全帽分体包",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "respiratory_allergy",
+        "pediatrics"
+      ],
+      "objects": [
+        "肾上腺素笔",
+        "自注射器",
+        "过敏急救笔"
+      ],
+      "topics": [
+        "严重过敏反应",
+        "过敏性休克急救",
+        "大腿外侧肌注示意"
+      ],
+      "aliases": [
+        "肾上腺素急救自注射笔与安全帽分体包",
+        "肾上腺素笔",
+        "自注射器",
+        "过敏急救笔"
+      ],
+      "story_roles": [
+        "给药与急救道具"
+      ],
+      "actions": [
+        "展示急救自注射笔",
+        "分离安全帽"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "inhaler_spacer_mask_papercut_v1": {
+      "category": "care",
+      "display_title": "哮喘储雾罐与贴合面罩分体包",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "respiratory_allergy",
+        "pediatrics"
+      ],
+      "objects": [
+        "储雾罐",
+        "吸入辅助腔",
+        "儿童吸入面罩"
+      ],
+      "topics": [
+        "哮喘规范吸入",
+        "儿童哮喘",
+        "慢阻肺给药"
+      ],
+      "aliases": [
+        "哮喘储雾罐与贴合面罩分体包",
+        "储雾罐",
+        "吸入辅助腔",
+        "儿童吸入面罩"
+      ],
+      "story_roles": [
+        "给药与急救道具"
+      ],
+      "actions": [
+        "展示储雾罐",
+        "展示面罩接口"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "nebulizer_mask_papercut_v1": {
+      "category": "care",
+      "display_title": "家用雾化面罩与药液杯",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "respiratory_allergy",
+        "pediatrics"
+      ],
+      "objects": [
+        "雾化面罩",
+        "雾化杯",
+        "雾化器"
+      ],
+      "topics": [
+        "儿童急症",
+        "哮喘急性期",
+        "呼吸道护理"
+      ],
+      "aliases": [
+        "家用雾化面罩与药液杯",
+        "雾化面罩",
+        "雾化杯",
+        "雾化器"
+      ],
+      "story_roles": [
+        "给药与急救道具"
+      ],
+      "actions": [
+        "展示雾化组件"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "topical_ointment_tube_papercut_v1": {
+      "category": "care",
+      "display_title": "外用软膏药管与旋盖分体包",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "dermatology",
+        "ortho_rheum",
+        "pediatrics",
+        "renal_urology"
+      ],
+      "objects": [
+        "软膏管",
+        "药膏",
+        "润肤霜",
+        "外用药"
+      ],
+      "topics": [
+        "湿疹皮炎护理",
+        "皮肤屏障保湿",
+        "外伤涂抹",
+        "肛肠护理"
+      ],
+      "aliases": [
+        "外用软膏药管与旋盖分体包",
+        "软膏管",
+        "药膏",
+        "润肤霜",
+        "外用药"
+      ],
+      "story_roles": [
+        "给药与急救道具"
+      ],
+      "actions": [
+        "挤出药膏",
+        "旋开瓶盖"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "eye_ear_dropper_papercut_v1": {
+      "category": "care",
+      "display_title": "滴眼液/滴鼻滴耳小瓶",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental",
+        "pediatrics",
+        "respiratory_allergy"
+      ],
+      "objects": [
+        "滴眼液",
+        "眼药水",
+        "滴耳液"
+      ],
+      "topics": [
+        "儿童近视防控",
+        "干眼与结膜炎",
+        "五官高频护理"
+      ],
+      "aliases": [
+        "滴眼液/滴鼻滴耳小瓶",
+        "滴眼液",
+        "眼药水",
+        "滴耳液"
+      ],
+      "story_roles": [
+        "给药与急救道具"
+      ],
+      "actions": [
+        "展示纱布层"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "wound_dressing_kit_papercut_v1": {
+      "category": "care",
+      "display_title": "无菌纱布敷料贴与创可贴分体包",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "ortho_rheum",
+        "dermatology",
+        "pediatrics",
+        "primary_nutrition"
+      ],
+      "objects": [
+        "无菌敷料",
+        "纱布贴",
+        "创可贴"
+      ],
+      "topics": [
+        "居家外伤急救",
+        "家庭药箱",
+        "伤口清洁包扎"
+      ],
+      "aliases": [
+        "无菌纱布敷料贴与创可贴分体包",
+        "无菌敷料",
+        "纱布贴",
+        "创可贴"
+      ],
+      "story_roles": [
+        "给药与急救道具"
+      ],
+      "actions": [
+        "展示创可贴",
+        "展示滴眼液瓶"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "cold_hot_pack_papercut_v1": {
+      "category": "care",
+      "display_title": "物理冷敷冰袋/热敷理疗袋",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ortho_rheum",
+        "pediatrics",
+        "neuro_sleep_mental"
+      ],
+      "objects": [
+        "冰袋",
+        "冷敷袋",
+        "理疗敷袋"
+      ],
+      "topics": [
+        "急性扭伤冷敷",
+        "运动损伤RICE",
+        "偏头痛舒缓"
+      ],
+      "aliases": [
+        "物理冷敷冰袋/热敷理疗袋",
+        "冰袋",
+        "冷敷袋",
+        "理疗敷袋"
+      ],
+      "story_roles": [
+        "给药与急救道具"
+      ],
+      "actions": [
+        "展示冷敷袋"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "pulse_oximeter_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "指夹式脉搏血氧仪",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "respiratory_allergy",
+        "cardiovascular",
+        "pediatrics"
+      ],
+      "objects": [
+        "血氧仪",
+        "指夹血氧计",
+        "脉搏监测"
+      ],
+      "topics": [
+        "慢阻肺居家监测",
+        "流感重症预警",
+        "哮喘评估"
+      ],
+      "aliases": [
+        "指夹式脉搏血氧仪",
+        "血氧仪",
+        "指夹血氧计",
+        "脉搏监测"
+      ],
+      "story_roles": [
+        "检查与监测道具"
+      ],
+      "actions": [
+        "展示血氧仪读数区"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "stethoscope_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "临床双头听诊器",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "primary_nutrition",
+        "cardiovascular",
+        "respiratory_allergy",
+        "pediatrics"
+      ],
+      "objects": [
+        "听诊器",
+        "门诊查体"
+      ],
+      "topics": [
+        "心肺听诊",
+        "门诊评估",
+        "体检筛查"
+      ],
+      "aliases": [
+        "临床双头听诊器",
+        "听诊器",
+        "门诊查体"
+      ],
+      "story_roles": [
+        "检查与监测道具"
+      ],
+      "actions": [
+        "展示听诊器双头"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "holter_ecg_patch_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "动态心电监测贴片与记录盒",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "objects": [
+        "动态心电",
+        "Holter",
+        "心电电极贴"
+      ],
+      "topics": [
+        "心房颤动筛查",
+        "阵发性心悸捕捉",
+        "冠心病随访"
+      ],
+      "aliases": [
+        "动态心电监测贴片与记录盒",
+        "动态心电",
+        "Holter",
+        "心电电极贴"
+      ],
+      "story_roles": [
+        "检查与监测道具"
+      ],
+      "actions": [
+        "展示心电导联"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "lancet_fingerstick_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "指尖采血笔与血滴微件分体包",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "obgyn_breast",
+        "pediatrics"
+      ],
+      "objects": [
+        "采血笔",
+        "采血针",
+        "指尖血滴"
+      ],
+      "topics": [
+        "自我血糖监测",
+        "妊娠期糖尿病",
+        "高尿酸检测"
+      ],
+      "aliases": [
+        "指尖采血笔与血滴微件分体包",
+        "采血笔",
+        "采血针",
+        "指尖血滴"
+      ],
+      "story_roles": [
+        "检查与监测道具"
+      ],
+      "actions": [
+        "展示采血笔",
+        "展示血滴"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "ultrasound_probe_papercut_v1": {
+      "category": "procedures",
+      "display_title": "医用超声检查探头",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "obgyn_breast",
+        "gi_hepatobiliary",
+        "renal_urology",
+        "cardiovascular"
+      ],
+      "objects": [
+        "超声探头",
+        "B超探头",
+        "彩超检查"
+      ],
+      "topics": [
+        "甲状腺超声",
+        "乳腺超声",
+        "肝胆肾超声",
+        "妇产超声",
+        "颈动脉斑块筛查"
+      ],
+      "aliases": [
+        "医用超声检查探头",
+        "超声探头",
+        "B超探头",
+        "彩超检查"
+      ],
+      "story_roles": [
+        "检查与监测道具"
+      ],
+      "actions": [
+        "展示超声探头"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "endoscope_biopsy_tip_papercut_v1": {
+      "category": "procedures",
+      "display_title": "消化内镜弯曲镜头与活检圈套钳分体包",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "oncology_screening"
+      ],
+      "objects": [
+        "胃镜",
+        "肠镜",
+        "内镜镜头",
+        "圈套器",
+        "活检钳"
+      ],
+      "topics": [
+        "肠癌早筛",
+        "息肉内镜切除",
+        "胃食管反流检查"
+      ],
+      "aliases": [
+        "消化内镜弯曲镜头与活检圈套钳分体包",
+        "胃镜",
+        "肠镜",
+        "内镜镜头",
+        "圈套器",
+        "活检钳"
+      ],
+      "story_roles": [
+        "检查与监测道具"
+      ],
+      "actions": [
+        "展示内镜镜头",
+        "展示圈套器"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "ct_mri_gantry_papercut_v1": {
+      "category": "procedures",
+      "display_title": "CT/核磁环形影像检查机架与滑床",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "oncology_screening",
+        "respiratory_allergy",
+        "neuro_sleep_mental",
+        "ortho_rheum",
+        "cardiovascular"
+      ],
+      "objects": [
+        "CT机",
+        "核磁共振",
+        "MRI",
+        "影像检查舱"
+      ],
+      "topics": [
+        "低剂量螺旋CT筛查肺结节",
+        "脑卒中头颅CT",
+        "腰椎核磁",
+        "垂体核磁"
+      ],
+      "aliases": [
+        "CT/核磁环形影像检查机架与滑床",
+        "CT机",
+        "核磁共振",
+        "MRI",
+        "影像检查舱"
+      ],
+      "story_roles": [
+        "检查与监测道具"
+      ],
+      "actions": [
+        "展示滑床与扫描孔"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "body_scale_tape_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "家用体重秤与腰围软尺分体包",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "cardiovascular",
+        "pediatrics",
+        "primary_nutrition"
+      ],
+      "objects": [
+        "体重秤",
+        "体脂秤",
+        "软卷尺",
+        "腰围尺"
+      ],
+      "topics": [
+        "科学减重",
+        "儿童生长体重监测",
+        "心衰水肿每日称重",
+        "腹型肥胖评估"
+      ],
+      "aliases": [
+        "家用体重秤与腰围软尺分体包",
+        "体重秤",
+        "体脂秤",
+        "软卷尺",
+        "腰围尺"
+      ],
+      "story_roles": [
+        "检查与监测道具"
+      ],
+      "actions": [
+        "展示体重秤指针",
+        "展示腰围刻度"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "stool_fit_tube_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "便潜血 FIT 采样管与采样棒分体包",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "oncology_screening",
+        "gi_hepatobiliary"
+      ],
+      "objects": [
+        "便潜血采样管",
+        "FIT试剂管",
+        "粪便采样棒"
+      ],
+      "topics": [
+        "结直肠癌居家初筛",
+        "消化道出血筛查"
+      ],
+      "aliases": [
+        "便潜血 FIT 采样管与采样棒分体包",
+        "便潜血采样管",
+        "FIT试剂管",
+        "粪便采样棒"
+      ],
+      "story_roles": [
+        "检查与监测道具"
+      ],
+      "actions": [
+        "展示采样管",
+        "展示采样棒"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "urine_specimen_cup_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "尿液检验采样杯与试纸条",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "renal_urology",
+        "endocrine_metabolic",
+        "obgyn_breast",
+        "primary_nutrition"
+      ],
+      "objects": [
+        "尿杯",
+        "尿常规标本",
+        "尿蛋白试纸"
+      ],
+      "topics": [
+        "慢性肾病蛋白尿筛查",
+        "泌尿感染",
+        "体检尿常规"
+      ],
+      "aliases": [
+        "尿液检验采样杯与试纸条",
+        "尿杯",
+        "尿常规标本",
+        "尿蛋白试纸"
+      ],
+      "story_roles": [
+        "检查与监测道具"
+      ],
+      "actions": [
+        "展示标本杯与试纸"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "allergen_test_tray_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "过敏原检测点刺对照格板",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "respiratory_allergy",
+        "dermatology",
+        "pediatrics"
+      ],
+      "objects": [
+        "过敏原检测板",
+        "皮肤点刺对照格"
+      ],
+      "topics": [
+        "严重过敏与检测避坑",
+        "食物不耐受鉴别",
+        "过敏性鼻炎查因"
+      ],
+      "aliases": [
+        "过敏原检测点刺对照格板",
+        "过敏原检测板",
+        "皮肤点刺对照格"
+      ],
+      "story_roles": [
+        "检查与监测道具"
+      ],
+      "actions": [
+        "展示检测格板"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "peak_flow_meter_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "哮喘呼气峰流速仪",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "respiratory_allergy",
+        "pediatrics"
+      ],
+      "objects": [
+        "峰流速仪",
+        "PEF监测仪",
+        "红黄绿三区滑尺"
+      ],
+      "topics": [
+        "哮喘行动计划",
+        "居家肺功能监测"
+      ],
+      "aliases": [
+        "哮喘呼气峰流速仪",
+        "峰流速仪",
+        "PEF监测仪",
+        "红黄绿三区滑尺"
+      ],
+      "story_roles": [
+        "检查与监测道具"
+      ],
+      "actions": [
+        "展示峰流速滑标"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
     }
   },
   "policy": "人工策展的发现层；不改原资产版本，不替代当前镜头审查，不限制新创。"
