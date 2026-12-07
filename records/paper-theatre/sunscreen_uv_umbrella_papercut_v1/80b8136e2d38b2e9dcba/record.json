@@ -1,0 +1,240 @@
+{
+  "schema": "animation_element/v1",
+  "id": "sunscreen_uv_umbrella_papercut_v1",
+  "title": "遮阳防紫外线伞与无字防晒乳管分体剪纸包",
+  "kind": "transparent_subject",
+  "entry": "files/uv_sun_umbrella.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle",
+    "sunscreen_uv_umbrella_bundle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "物理防晒遮阳伞与无字防晒霜软管分体包",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "物理防晒遮阳伞与无字防晒霜软管分体包",
+      "遮阳防紫外线伞与无字防晒乳管分体剪纸包",
+      "sunscreen_uv_umbrella_papercut_v1"
+    ],
+    "objects": [
+      "遮阳防紫外线伞与无字防晒乳管分体剪纸包"
+    ],
+    "topics": [
+      "物理防晒遮阳伞与无字防晒霜软管分体包"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    748,
+    622
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      760,
+      634
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      748,
+      622
+    ],
+    "transparent_ratio": 0.6053,
+    "opaque_ratio": 0.3865,
+    "translucent_ratio": 0.0075,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 物理防晒遮阳伞与无字防晒霜软管分体包 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "uv_sun_umbrella",
+    "bundle_part_id": "uv_sun_umbrella",
+    "path": "files/uv_sun_umbrella.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      748,
+      622
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "uv_sun_umbrella",
+      "bundle_part_id": "uv_sun_umbrella",
+      "path": "files/uv_sun_umbrella.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        622
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "sunscreen_lotion_tube",
+      "bundle_part_id": "sunscreen_lotion_tube",
+      "path": "files/sunscreen_lotion_tube.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        414,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 55.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "b77cabb64bf1419fe565032e476c9587a58ad9e38c977a708efe3c7d71993fc9",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "b77cabb64bf1419fe565032e476c9587a58ad9e38c977a708efe3c7d71993fc9",
+      "source_size": {
+        "width": 760,
+        "height": 634
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0189
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9811
+      },
+      "span_cm": 55.0,
+      "basis": "主部件像素高度 [12, 622] 对应设计高度 55.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "sunscreen_uv_umbrella_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/uv_sun_umbrella.webp",
+      "role": "payload",
+      "sha256": "b77cabb64bf1419fe565032e476c9587a58ad9e38c977a708efe3c7d71993fc9",
+      "bytes": 247838
+    },
+    {
+      "path": "files/sunscreen_lotion_tube.webp",
+      "role": "payload",
+      "sha256": "2c9fd5de5f1645991c575fd28fa57589fd07572927e6677a7e9bfdb5b3072f29",
+      "bytes": 290478
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a22c5a91202fa008a7ed8202d47edeab44ef0b4f06d828bf4d4865c36226ed31",
+      "bytes": 81015
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4dc3bd1040502d1ef3215e7a78ab44d9809b8cc017b29fae09b62bd85fc8acf3",
+      "bytes": 3044
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:sunscreen_uv_umbrella_papercut_v1@45d5b3610af9094d47e5",
+    "source_record_sha256": "f57580fffd2570ec0c04e9215c8dbc692cc61bf1946b6a3b56ee648d6c2e506f",
+    "encodings": [
+      {
+        "path": "files/uv_sun_umbrella.png",
+        "encoded_path": "files/uv_sun_umbrella.webp",
+        "source_sha256": "6efbb5a672859536ddcae317b895be3b9bccecb98070d8d5b62337cff8881eb0",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 634,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/sunscreen_lotion_tube.png",
+        "encoded_path": "files/sunscreen_lotion_tube.webp",
+        "source_sha256": "9b17c8ed5c7386ddb252c5e2b295977980e4411f1ed42ec00e06863eaae73c57",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 426,
+        "height": 760,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "80b8136e2d38b2e9dcba"
+}

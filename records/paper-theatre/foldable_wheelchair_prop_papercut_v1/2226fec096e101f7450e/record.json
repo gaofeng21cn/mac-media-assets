@@ -1,0 +1,157 @@
+{
+  "schema": "animation_element/v1",
+  "id": "foldable_wheelchair_prop_papercut_v1",
+  "title": "医用护理轮椅四分之三侧视立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "foldable_wheelchair_prop"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "医用折叠轮椅侧视独立剪纸道具",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "医用折叠轮椅侧视独立剪纸道具",
+      "医用护理轮椅四分之三侧视立体剪纸",
+      "foldable_wheelchair_prop_papercut_v1"
+    ],
+    "objects": [
+      "医用护理轮椅四分之三侧视立体剪纸"
+    ],
+    "topics": [
+      "医用折叠轮椅侧视独立剪纸道具"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    751
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      763
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      751
+    ],
+    "transparent_ratio": 0.5491,
+    "opaque_ratio": 0.4318,
+    "translucent_ratio": 0.0173,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2169,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 医用折叠轮椅侧视独立剪纸道具 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "foldable_wheelchair_prop_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      751
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4a55967c2fb0c2a5229cdaee39144630cdf9a2033d0bd9ea99d89be582c21ffd",
+      "bytes": 440716
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "959172f2f1007d9136699a5594ce2d1e0a1cc17e16c4af84c89c7df0e60a7be8",
+      "bytes": 74426
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5a5036797b7f85495a37dc22f730ad1fb2d57d598fff3710a5e51264f9e7a594",
+      "bytes": 1853
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:foldable_wheelchair_prop_papercut_v1@b5d8efe67c07157501ad",
+    "source_record_sha256": "70de047c0b39629639ecb6abeb396b5195ceb80ab5e8749c07a47d44cd4996d9",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "da7047add73d536cbb5ec7572034125263b1928aa28f8284e255e25f7c48e895",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 763,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2226fec096e101f7450e"
+}

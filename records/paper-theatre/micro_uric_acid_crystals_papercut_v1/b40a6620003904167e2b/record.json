@@ -1,0 +1,168 @@
+{
+  "schema": "animation_element/v1",
+  "id": "micro_uric_acid_crystals_papercut_v1",
+  "title": "针状痛风尿酸盐结晶簇立体剪纸微件",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "micro_uric_acid_crystals"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "针状尿酸盐结晶簇剪纸微件（高尿酸与痛风沉积）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "ortho_rheum",
+      "renal_urology"
+    ],
+    "aliases": [
+      "针状尿酸盐结晶簇剪纸微件（高尿酸与痛风沉积）",
+      "针状痛风尿酸盐结晶簇立体剪纸微件",
+      "micro_uric_acid_crystals_papercut_v1"
+    ],
+    "objects": [
+      "针状痛风尿酸盐结晶簇立体剪纸微件"
+    ],
+    "topics": [
+      "针状尿酸盐结晶簇剪纸微件（高尿酸与痛风沉积）"
+    ],
+    "story_roles": [
+      "微观机制与症状符号"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    838
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      850
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      838
+    ],
+    "transparent_ratio": 0.5871,
+    "opaque_ratio": 0.4042,
+    "translucent_ratio": 0.008,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1026,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 针状尿酸盐结晶簇剪纸微件（高尿酸与痛风沉积） 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "micro_uric_acid_crystals_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      838
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8428ccc77beb4473f400ec633914393dd8d6fb9446f3fe06da7ffb00c72e5c93",
+      "bytes": 442410
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "58f192d2a9d7aaf6f685eb7e228db904eba51320ab9b1956e0e293ed107ff5cd",
+      "bytes": 71469
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6cae9ba88d5517bdee207646d633435fda0cfefc8fc55036873cc52d72961201",
+      "bytes": 1799
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ee7eced282bcbde12ea8a2de45017d28a217925f7b1f7a6212c5d5b5262a5588",
+      "bytes": 518
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:micro_uric_acid_crystals_papercut_v1@f112b455ab0d3396b931",
+    "source_record_sha256": "b7db7e7e4d224241c631339868d04da22637083a46004c9101bdeda57acdc13b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4728215407001093fff77c518e9e4abb4a85b9ba720831812178fbb7ddc95e25",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 850,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b40a6620003904167e2b"
+}

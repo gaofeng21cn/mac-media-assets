@@ -1,0 +1,159 @@
+{
+  "schema": "animation_element/v1",
+  "id": "emergency_phone_card_papercut_v1",
+  "title": "急救呼叫听筒与随身医疗警示卡立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "communication",
+    "emergency_phone_card"
+  ],
+  "discovery": {
+    "category": "communication",
+    "display_title": "紧急呼救话筒与无字急救信息卡剪纸件",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "cardiovascular",
+      "respiratory_allergy",
+      "ortho_rheum",
+      "pediatrics"
+    ],
+    "aliases": [
+      "紧急呼救话筒与无字急救信息卡剪纸件",
+      "急救呼叫听筒与随身医疗警示卡立体剪纸",
+      "emergency_phone_card_papercut_v1"
+    ],
+    "objects": [
+      "急救呼叫听筒与随身医疗警示卡立体剪纸"
+    ],
+    "topics": [
+      "紧急呼救话筒与无字急救信息卡剪纸件"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    835
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      847
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      835
+    ],
+    "transparent_ratio": 0.0555,
+    "opaque_ratio": 0.9445,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 紧急呼救话筒与无字急救信息卡剪纸件 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "emergency_phone_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      835
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b8b4506260ba101816483a79e65ec4a39bd1958287c601403e20de0d7f49af3e",
+      "bytes": 782772
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "be493dde1c72364a3b86a3e830591129a66b08e0b7803f408940ee57e6c7f4c1",
+      "bytes": 73685
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b337b6dee4f809606808f6f25293134c7dbfbb58999fa75ce969b2f2a9e9410d",
+      "bytes": 1867
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:emergency_phone_card_papercut_v1@7cfebf5dd56d9cf5eb1f",
+    "source_record_sha256": "dd9e39aea3c69fc11c53ca67501eac51869c887072414dc7b2eb9f76594339b4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "18a882da547f20820b4f446964f00f904162d701b84e2b904f6cc4026d6c7927",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 847,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9d43cc1bd1f0389485f1"
+}

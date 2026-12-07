@@ -1,0 +1,251 @@
+{
+  "schema": "animation_element/v1",
+  "id": "micro_lipid_droplet_plaque_papercut_v1",
+  "title": "暖金胆固醇脂滴与泡沫沉积团分体剪纸微件包",
+  "kind": "medical_cutout",
+  "entry": "files/ldl_lipid_droplet.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology",
+    "micro_lipid_droplet_plaque_bundle"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "低密度脂蛋白脂滴与血管壁脂质沉积微件包",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "cardiovascular",
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "低密度脂蛋白脂滴与血管壁脂质沉积微件包",
+      "暖金胆固醇脂滴与泡沫沉积团分体剪纸微件包",
+      "micro_lipid_droplet_plaque_papercut_v1"
+    ],
+    "objects": [
+      "暖金胆固醇脂滴与泡沫沉积团分体剪纸微件包"
+    ],
+    "topics": [
+      "低密度脂蛋白脂滴与血管壁脂质沉积微件包"
+    ],
+    "story_roles": [
+      "微观机制与症状符号"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    748,
+    727
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      760,
+      739
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      748,
+      727
+    ],
+    "transparent_ratio": 0.2625,
+    "opaque_ratio": 0.7316,
+    "translucent_ratio": 0.0054,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 36,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 低密度脂蛋白脂滴与血管壁脂质沉积微件包 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "ldl_lipid_droplet",
+    "bundle_part_id": "ldl_lipid_droplet",
+    "path": "files/ldl_lipid_droplet.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": true,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      748,
+      727
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "ldl_lipid_droplet",
+      "bundle_part_id": "ldl_lipid_droplet",
+      "path": "files/ldl_lipid_droplet.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": true,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        727
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "foam_lipid_cluster",
+      "bundle_part_id": "foam_lipid_cluster",
+      "path": "files/foam_lipid_cluster.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": true,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        715
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 7.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "4304f674057be9e70c1275fffebdd1ef3350c0f8e77d90435b587fd8eea6a5e4",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "4304f674057be9e70c1275fffebdd1ef3350c0f8e77d90435b587fd8eea6a5e4",
+      "source_size": {
+        "width": 760,
+        "height": 739
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0162
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9838
+      },
+      "span_cm": 7.0,
+      "basis": "主部件像素高度 [12, 727] 对应设计高度 7.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "micro_lipid_droplet_plaque_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/ldl_lipid_droplet.webp",
+      "role": "payload",
+      "sha256": "4304f674057be9e70c1275fffebdd1ef3350c0f8e77d90435b587fd8eea6a5e4",
+      "bytes": 516714
+    },
+    {
+      "path": "files/foam_lipid_cluster.webp",
+      "role": "payload",
+      "sha256": "0593c8cecd46a025b0b35187ac1ded2e12e6733b1e8e7be8764f7368adc21397",
+      "bytes": 567730
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4874ed7602e93f082f7fd9169df2912c614ed9ed628b949b420c1a51cc1b9ae7",
+      "bytes": 123137
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "998b22bea0099c0ee5cc315d743667216499349af246021a0cd22f1e9ca882f2",
+      "bytes": 2929
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f4ade14b536bb54bb9718499d8db2d2eda0500f906944ce0153085cd47df9af8",
+      "bytes": 521
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:micro_lipid_droplet_plaque_papercut_v1@07cf4046cbd5e912a2e3",
+    "source_record_sha256": "6e4fa2c9a3f929253e805e1befcd89e477c95d875f0dfbcfcf4e587b2f8a4586",
+    "encodings": [
+      {
+        "path": "files/ldl_lipid_droplet.png",
+        "encoded_path": "files/ldl_lipid_droplet.webp",
+        "source_sha256": "cec59f5078480bb279d8ca5f93bb843c68cd95e236366fdfa1e16c3dc2e5e6b1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 739,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/foam_lipid_cluster.png",
+        "encoded_path": "files/foam_lipid_cluster.webp",
+        "source_sha256": "6f1b3cf827134dad74e6b7168de47f2a69e3e9f070870b45fd591bd16ea81405",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 727,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d8ff0d0e7db4b5008bc4"
+}

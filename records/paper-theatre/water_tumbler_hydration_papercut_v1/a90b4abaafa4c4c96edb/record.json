@@ -1,0 +1,159 @@
+{
+  "schema": "animation_element/v1",
+  "id": "water_tumbler_hydration_papercut_v1",
+  "title": "清澈温水杯立体剪纸道具",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle",
+    "water_tumbler_hydration"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "日常足量饮水透明水杯",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "renal_urology",
+      "endocrine_metabolic",
+      "gi_hepatobiliary",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "日常足量饮水透明水杯",
+      "清澈温水杯立体剪纸道具",
+      "water_tumbler_hydration_papercut_v1"
+    ],
+    "objects": [
+      "清澈温水杯立体剪纸道具"
+    ],
+    "topics": [
+      "日常足量饮水透明水杯"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    549,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      561,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      549,
+      848
+    ],
+    "transparent_ratio": 0.2045,
+    "opaque_ratio": 0.7889,
+    "translucent_ratio": 0.006,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2221,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 日常足量饮水透明水杯 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "water_tumbler_hydration_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      549,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fadf4581b54c86bb2333a3939acbf98745f4c0161a477b8ae9863b1196dc4c51",
+      "bytes": 486628
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ead5487d746394c0373d1e87b88c586e5af32555b90ce62c14be21f14463c30a",
+      "bytes": 51596
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3509d0ddfa08768c5f6980e1c5ff6fce43416d18e25fc3fb307a941e2d97c454",
+      "bytes": 1771
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:water_tumbler_hydration_papercut_v1@51d5c0286aef5084c485",
+    "source_record_sha256": "3476c8eed314656b6874872f570f2e2a6931dd83aaf94c6c7da08977526fa06d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d078d7e33c1373b3d8552f9fdac12e0fa0d8f439b6d5d0894e429c8b3c7b77fa",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 561,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a90b4abaafa4c4c96edb"
+}

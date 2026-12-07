@@ -1,0 +1,159 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hand_sanitizer_pump_papercut_v1",
+  "title": "按压泵头手卫生消毒瓶立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "hand_sanitizer_pump"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "按压式免洗洗手液消毒瓶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "gi_hepatobiliary",
+      "respiratory_allergy",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "按压式免洗洗手液消毒瓶",
+      "按压泵头手卫生消毒瓶立体剪纸",
+      "hand_sanitizer_pump_papercut_v1"
+    ],
+    "objects": [
+      "按压泵头手卫生消毒瓶立体剪纸"
+    ],
+    "topics": [
+      "按压式免洗洗手液消毒瓶"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    443,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      455,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      443,
+      848
+    ],
+    "transparent_ratio": 0.2899,
+    "opaque_ratio": 0.7022,
+    "translucent_ratio": 0.0073,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 893,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 按压式免洗洗手液消毒瓶 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "hand_sanitizer_pump_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      443,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "93a3dec52ad267fef7605714b0ab97446850099f6bd7abb635728282f3f98a78",
+      "bytes": 371060
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0127d5590ef8335a1da48898a03aca7b054f450814813a91f5b0daf3666aa5ae",
+      "bytes": 42893
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "56fbaea5bd10658d421a0556957b13cfcb70bbd1a8e27928eee5068ec4d8e0d7",
+      "bytes": 1826
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hand_sanitizer_pump_papercut_v1@ffca463b521f65d7bd0f",
+    "source_record_sha256": "491e3dfa512999213592fa0cfb5650e764679333a552c90c3558b86ade07c32d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0a3a2886722d5af2d4714084ab794149dc62023b6ddc185f5c09f91caeb46a15",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 455,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c4f8043c5d322dc45e8b"
+}

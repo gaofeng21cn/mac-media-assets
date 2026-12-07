@@ -1,0 +1,158 @@
+{
+  "schema": "animation_element/v1",
+  "id": "rehab_resistance_band_papercut_v1",
+  "title": "运动康复环形弹力带立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle",
+    "rehab_resistance_band"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "居家运动康复弹力带",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "ortho_rheum",
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "居家运动康复弹力带",
+      "运动康复环形弹力带立体剪纸",
+      "rehab_resistance_band_papercut_v1"
+    ],
+    "objects": [
+      "运动康复环形弹力带立体剪纸"
+    ],
+    "topics": [
+      "居家运动康复弹力带"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    429
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      441
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      429
+    ],
+    "transparent_ratio": 0.474,
+    "opaque_ratio": 0.5139,
+    "translucent_ratio": 0.0111,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 162,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 居家运动康复弹力带 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "rehab_resistance_band_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      429
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8c9f68d408a61108e56bc128cd3cfcf521005c13c6843b0c8210ece53b2d61b1",
+      "bytes": 288872
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7e8da977418ae582348f32d3a41f559b39d16c10a8ed8bb1d64a801efb4ccde8",
+      "bytes": 51268
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "333f671b5bb15796bd972c56ee814081417c5d40fb3323e76a0297fb550cdc70",
+      "bytes": 1760
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:rehab_resistance_band_papercut_v1@e5bb1e3aadc06d8b1879",
+    "source_record_sha256": "846365727e53d9dc30b5ac27a916c03b5f6e1cbd2f8cad8dcc1acc97699bf58f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2c50c4330bac92ee45a778d18f05bd76dd8c51edd33dc0b07405ec83ef0a66c2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 441,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e836bd9c27ab406a81ae"
+}

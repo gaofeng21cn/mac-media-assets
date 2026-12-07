@@ -1,0 +1,167 @@
+{
+  "schema": "animation_element/v1",
+  "id": "micro_mucus_droplet_cluster_papercut_v1",
+  "title": "呼吸道黏液分泌物叠纸团块微件",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "micro_mucus_droplet_cluster"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "气道浓稠黏液栓与分泌物叠纸团块",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "气道浓稠黏液栓与分泌物叠纸团块",
+      "呼吸道黏液分泌物叠纸团块微件",
+      "micro_mucus_droplet_cluster_papercut_v1"
+    ],
+    "objects": [
+      "呼吸道黏液分泌物叠纸团块微件"
+    ],
+    "topics": [
+      "气道浓稠黏液栓与分泌物叠纸团块"
+    ],
+    "story_roles": [
+      "微观机制与症状符号"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    739
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      751
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      739
+    ],
+    "transparent_ratio": 0.3225,
+    "opaque_ratio": 0.6722,
+    "translucent_ratio": 0.0048,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 209,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 气道浓稠黏液栓与分泌物叠纸团块 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "micro_mucus_droplet_cluster_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      739
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "564af73b27d707c8e71459ecb5d87be94e478e2ea711fe0ad35f0e9ad38a7af8",
+      "bytes": 569304
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "67e29711f31a80475c8ce2a0f14c19cb5dd12d8c3027d11b348980fd4f7727db",
+      "bytes": 71053
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "72f7063a58e900b93a588397f75622844c83075faaabd365d4dbdb4e9839a821",
+      "bytes": 1754
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "aa546735e4ad8e40196bffc6720ed0249e202b47b43c96f851d0baa063c0f753",
+      "bytes": 491
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:micro_mucus_droplet_cluster_papercut_v1@0ae322961c0c368230e9",
+    "source_record_sha256": "b721d798de8bd9d49eb19a00000b450d3a07048cb3d90f6882060c8fa53f5f7d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "891f360b9f7448f944aca1cc840ec9d5b9fd38188d1ee732487314d5c6210d75",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 751,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "89d600187b9791ca1f49"
+}

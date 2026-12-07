@@ -1,0 +1,158 @@
+{
+  "schema": "animation_element/v1",
+  "id": "micro_pain_lightning_spasm_papercut_v1",
+  "title": "急性疼痛锯齿闪电与痉挛波纹立体剪纸符号",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "micro_pain_lightning_spasm"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "珊瑚红锯齿痛感闪电与放射波纹贴片（头痛/痛经/神经痛/关节痛通用）",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "ortho_rheum",
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "珊瑚红锯齿痛感闪电与放射波纹贴片（头痛/痛经/神经痛/关节痛通用）",
+      "急性疼痛锯齿闪电与痉挛波纹立体剪纸符号",
+      "micro_pain_lightning_spasm_papercut_v1"
+    ],
+    "objects": [
+      "急性疼痛锯齿闪电与痉挛波纹立体剪纸符号"
+    ],
+    "topics": [
+      "珊瑚红锯齿痛感闪电与放射波纹贴片（头痛/痛经/神经痛/关节痛通用）"
+    ],
+    "story_roles": [
+      "微观机制与症状符号"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    701,
+    847
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      713,
+      859
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      701,
+      847
+    ],
+    "transparent_ratio": 0.4986,
+    "opaque_ratio": 0.4854,
+    "translucent_ratio": 0.0146,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 珊瑚红锯齿痛感闪电与放射波纹贴片（头痛/痛经/神经痛/关节痛通用） 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "micro_pain_lightning_spasm_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      701,
+      847
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2904c1d2b26aa6e586f17bdb3733c4b88d25ec68bb19746330acf08fbcc9aec1",
+      "bytes": 424316
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "91384e7b2135e331c54fc8bb5b9f72bbc59435c908820c905ae62e7d05f5d02c",
+      "bytes": 65401
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ad4cac958976294671149baba5f47a513427445e0276c5e99f61f53153b12f31",
+      "bytes": 1796
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:micro_pain_lightning_spasm_papercut_v1@0674ae2cba8740f77ec5",
+    "source_record_sha256": "474e7eb9fb2fc37ae6947509d8628660fa3adabbb3ef3b88fb796c33c51dad3a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "3dba593aae1cb8ed27d356cbfaa2607648af47e854b799fafa785266dcd0b37d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 713,
+        "height": 859,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "53d9c0c64afb41270361"
+}

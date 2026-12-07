@@ -1,0 +1,158 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ergonomic_cervical_pillow_papercut_v1",
+  "title": "颈椎生理曲度承托枕立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle",
+    "ergonomic_cervical_pillow"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "护颈承托曲线枕",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "neuro_sleep_mental",
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "护颈承托曲线枕",
+      "颈椎生理曲度承托枕立体剪纸",
+      "ergonomic_cervical_pillow_papercut_v1"
+    ],
+    "objects": [
+      "颈椎生理曲度承托枕立体剪纸"
+    ],
+    "topics": [
+      "护颈承托曲线枕"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    479
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      491
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      479
+    ],
+    "transparent_ratio": 0.3894,
+    "opaque_ratio": 0.6044,
+    "translucent_ratio": 0.0057,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 538,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 护颈承托曲线枕 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "ergonomic_cervical_pillow_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      479
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "58aa60eb310ce03cdb29e614e74e081d9d9b64b40237511de684c2803c572e99",
+      "bytes": 319268
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1909ed35081504a7d9cbdfc755c58e89101946d0d2bb4d5878eefcbfab402fcd",
+      "bytes": 41766
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "599321df4ed0a75263287321394a96d122163601fd82de41c10a3aef8cc076a0",
+      "bytes": 1819
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ergonomic_cervical_pillow_papercut_v1@fbf2eefb321eba4e3a45",
+    "source_record_sha256": "659d1d75f3eb2c080b0b4cf08770209082a01a0c75722ecd76b3a8a2c81bb3f7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "334933ffe4c8b289ce3991b483ea46cf6d4c0aaf24cf6f2fc0bebec699ec9a8c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 491,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9fde1c96e60ce9f830dd"
+}

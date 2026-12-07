@@ -1,0 +1,168 @@
+{
+  "schema": "animation_element/v1",
+  "id": "micro_bacteria_hpylori_papercut_v1",
+  "title": "螺旋鞭毛细菌与幽门螺杆菌立体剪纸微件",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "micro_bacteria_hpylori"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "螺旋鞭毛杆菌剪纸微件（幽门螺杆菌/细菌感染与抗生素鉴别通用）",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "respiratory_allergy",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "螺旋鞭毛杆菌剪纸微件（幽门螺杆菌/细菌感染与抗生素鉴别通用）",
+      "螺旋鞭毛细菌与幽门螺杆菌立体剪纸微件",
+      "micro_bacteria_hpylori_papercut_v1"
+    ],
+    "objects": [
+      "螺旋鞭毛细菌与幽门螺杆菌立体剪纸微件"
+    ],
+    "topics": [
+      "螺旋鞭毛杆菌剪纸微件（幽门螺杆菌/细菌感染与抗生素鉴别通用）"
+    ],
+    "story_roles": [
+      "微观机制与症状符号"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    545
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      557
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      545
+    ],
+    "transparent_ratio": 0.7454,
+    "opaque_ratio": 0.2427,
+    "translucent_ratio": 0.0108,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2789,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 螺旋鞭毛杆菌剪纸微件（幽门螺杆菌/细菌感染与抗生素鉴别通用） 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "micro_bacteria_hpylori_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      545
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2508f0316ef2a149c1359a0d2dc083105f79dd49e39d60649a1e946d9e6e45e1",
+      "bytes": 185666
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c56e513014c79dab49886e9f9d5fefda55cf19c02f11ecd25ed00d73bb0b72a7",
+      "bytes": 45934
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "108b2b556508a2d318b5a0b1d79a345ab3e6afb42f5a394706b73dc8305a8467",
+      "bytes": 1809
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ecb31996751c266d2d6a7a387ba77c71405bce6bb2c4e6b924e6f2cd75303118",
+      "bytes": 546
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:micro_bacteria_hpylori_papercut_v1@1bdb5736e468af47b0e4",
+    "source_record_sha256": "0202bd20f12679785f4843bef3d6e26a1d72efd7805ef3da6f6b7a3b860f2be9",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e7d1481af0ad86a3225efa97c8b784111f783a2478e4ac6dd64b22417de12cf5",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 557,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d965aff9df1a428d674b"
+}

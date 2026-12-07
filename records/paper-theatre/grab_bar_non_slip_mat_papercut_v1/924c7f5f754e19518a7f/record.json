@@ -1,0 +1,241 @@
+{
+  "schema": "animation_element/v1",
+  "id": "grab_bar_non_slip_mat_papercut_v1",
+  "title": "墙面安全扶手与地面防滑纹理垫分体剪纸包",
+  "kind": "transparent_subject",
+  "entry": "files/safety_grab_bar.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle",
+    "grab_bar_non_slip_mat_bundle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "居家卫浴防跌倒安全扶手与防滑垫分体包",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "neuro_sleep_mental",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "居家卫浴防跌倒安全扶手与防滑垫分体包",
+      "墙面安全扶手与地面防滑纹理垫分体剪纸包",
+      "grab_bar_non_slip_mat_papercut_v1"
+    ],
+    "objects": [
+      "墙面安全扶手与地面防滑纹理垫分体剪纸包"
+    ],
+    "topics": [
+      "居家卫浴防跌倒安全扶手与防滑垫分体包"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    748,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      760,
+      748
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      748,
+      736
+    ],
+    "transparent_ratio": 0.725,
+    "opaque_ratio": 0.2672,
+    "translucent_ratio": 0.0073,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1082,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 居家卫浴防跌倒安全扶手与防滑垫分体包 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "safety_grab_bar",
+    "bundle_part_id": "safety_grab_bar",
+    "path": "files/safety_grab_bar.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      748,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "safety_grab_bar",
+      "bundle_part_id": "safety_grab_bar",
+      "path": "files/safety_grab_bar.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        736
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "non_slip_bath_mat",
+      "bundle_part_id": "non_slip_bath_mat",
+      "path": "files/non_slip_bath_mat.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        528
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 35.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "9c07d764145b4e7b0f8f53735a5d14283beaeab2e0bdce448b547462e2d5618f",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "9c07d764145b4e7b0f8f53735a5d14283beaeab2e0bdce448b547462e2d5618f",
+      "source_size": {
+        "width": 760,
+        "height": 748
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.016
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.984
+      },
+      "span_cm": 35.0,
+      "basis": "主部件像素高度 [12, 736] 对应设计高度 35.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "grab_bar_non_slip_mat_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/safety_grab_bar.webp",
+      "role": "payload",
+      "sha256": "9c07d764145b4e7b0f8f53735a5d14283beaeab2e0bdce448b547462e2d5618f",
+      "bytes": 211598
+    },
+    {
+      "path": "files/non_slip_bath_mat.webp",
+      "role": "payload",
+      "sha256": "732c86752a06f65844e401d68a77832792b8e2f9a8a88d0fe95389ff51f2dbb1",
+      "bytes": 432144
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d9b3fe38573eb94cea6fc0216f2205c6d4e56d3dec242bb9816aaebd7ccd7575",
+      "bytes": 116765
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c7a2fac95eb99b4fee0b5da9a51b72fe01f10a19c9153a8eac01b6d99f9b9222",
+      "bytes": 2978
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:grab_bar_non_slip_mat_papercut_v1@e4f7b8c9f29069e0a44f",
+    "source_record_sha256": "eef49e9161c47473d04a36a530c5e9c85ca7b8db8bdb7b26b123237674a58024",
+    "encodings": [
+      {
+        "path": "files/safety_grab_bar.png",
+        "encoded_path": "files/safety_grab_bar.webp",
+        "source_sha256": "69dfadc542b5f893dc234e9608d50c0b8de1e73439e13e5f67193d56e1f27235",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 748,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/non_slip_bath_mat.png",
+        "encoded_path": "files/non_slip_bath_mat.webp",
+        "source_sha256": "62f9bc7ac368bd84aa7ddca169d3b4158dff17e3c5b0a675bb77e43d2b669614",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 540,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "924c7f5f754e19518a7f"
+}

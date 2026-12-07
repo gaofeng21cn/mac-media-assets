@@ -1,0 +1,251 @@
+{
+  "schema": "animation_element/v1",
+  "id": "micro_allergen_pollen_mite_papercut_v1",
+  "title": "花粉颗粒与尘螨过敏原分体剪纸微件包",
+  "kind": "medical_cutout",
+  "entry": "files/pollen_grain.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "micro_allergen_pollen_mite_bundle"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "花粉刺球与尘螨过敏原分体剪纸微件包",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "dermatology",
+      "pediatrics"
+    ],
+    "aliases": [
+      "花粉刺球与尘螨过敏原分体剪纸微件包",
+      "花粉颗粒与尘螨过敏原分体剪纸微件包",
+      "micro_allergen_pollen_mite_papercut_v1"
+    ],
+    "objects": [
+      "花粉颗粒与尘螨过敏原分体剪纸微件包"
+    ],
+    "topics": [
+      "花粉刺球与尘螨过敏原分体剪纸微件包"
+    ],
+    "story_roles": [
+      "微观机制与症状符号"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    748,
+    737
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      760,
+      749
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      748,
+      737
+    ],
+    "transparent_ratio": 0.4221,
+    "opaque_ratio": 0.5689,
+    "translucent_ratio": 0.0082,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 61,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 花粉刺球与尘螨过敏原分体剪纸微件包 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "pollen_grain",
+    "bundle_part_id": "pollen_grain",
+    "path": "files/pollen_grain.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": true,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      748,
+      737
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "pollen_grain",
+      "bundle_part_id": "pollen_grain",
+      "path": "files/pollen_grain.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": true,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        737
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "dust_mite_icon",
+      "bundle_part_id": "dust_mite_icon",
+      "path": "files/dust_mite_icon.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": true,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        641
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 6.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "122a07bbc98e5fc191894ec6bfda3a466613f02d0c8b530127b1dce3c4863dde",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "122a07bbc98e5fc191894ec6bfda3a466613f02d0c8b530127b1dce3c4863dde",
+      "source_size": {
+        "width": 760,
+        "height": 749
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.016
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.984
+      },
+      "span_cm": 6.0,
+      "basis": "主部件像素高度 [12, 737] 对应设计高度 6.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "micro_allergen_pollen_mite_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/pollen_grain.webp",
+      "role": "payload",
+      "sha256": "122a07bbc98e5fc191894ec6bfda3a466613f02d0c8b530127b1dce3c4863dde",
+      "bytes": 539688
+    },
+    {
+      "path": "files/dust_mite_icon.webp",
+      "role": "payload",
+      "sha256": "77b620dce47003b2a8b958ceb8b1e3a2b6741791bab0fafc21e3f1f54eb674f2",
+      "bytes": 376886
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "aec89808f9e645aa67058eb1d0627c67ca138cf12488d7d04aa9bdbe8b9c61cd",
+      "bytes": 131668
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "47f939102ac0da8abcd8ce1da1bf4bbeae91fb5125f6328308b64cf1841067f4",
+      "bytes": 2979
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "1f8d3306cb1a41e2eb194c208d3143c55b929cc7a1bff3256802b812c26411b9",
+      "bytes": 506
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:micro_allergen_pollen_mite_papercut_v1@d5caaa25fcf169344e45",
+    "source_record_sha256": "5104de3f2b36fa038888aad69eec5f9d7cdbbb58ead770bc8631bcf0b38c5970",
+    "encodings": [
+      {
+        "path": "files/pollen_grain.png",
+        "encoded_path": "files/pollen_grain.webp",
+        "source_sha256": "304dedfec8d8f7aa4a343591976ea80e401a8b180cd2cba934db48764edeceef",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 749,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/dust_mite_icon.png",
+        "encoded_path": "files/dust_mite_icon.webp",
+        "source_sha256": "770c8a9356eebff302bbb71624fcd0e22fb46a939ca614ee2e016c2f59386735",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 653,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1db08dfe113e2eb4b6da"
+}
