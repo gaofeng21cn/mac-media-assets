@@ -31,7 +31,7 @@ def boundary(kind,record=None):
 def public_reusable(record):
  return record.get('kind') != 'brand' and (record.get('reuse_scope') or {}).get('kind') != 'author' and not (record.get('source') or {}).get('sample_has_brand')
 
-def paper_rows(workspace,out,cache=None,preparation=None):
+def paper_rows(workspace,out,cache=None,preparation=None,selected_ids=None):
  root=workspace/'assets/paper-theatre';cat=read(root/'catalog.json');rows=[]
  exclusions_path=out/'collections/exclusions.json'
  exclusions=read(exclusions_path).get('items',{}) if exclusions_path.is_file() else {}
@@ -39,6 +39,7 @@ def paper_rows(workspace,out,cache=None,preparation=None):
  assessments=read(local_curation).get('assets',{}) if local_curation.is_file() else {}
  for item in cat.get('items',[]):
   recpath=root/item['record'];rec=read(recpath);entry=f"paper:{rec['id']}@{rec.get('revision',item.get('revision','unknown'))}"
+  if selected_ids and rec['id'] not in selected_ids and entry not in selected_ids: continue
   if not public_reusable(rec) or entry in exclusions or assessments.get(entry,{}).get('status') in {'needs_rebuild','superseded'} or rec.get('status')=='reference_only': continue
   payload=[]
   for f in rec.get('files',[]):
@@ -63,7 +64,7 @@ def paper_rows(workspace,out,cache=None,preparation=None):
  return rows
 
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--workspace',type=Path,required=True);ap.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);ap.add_argument('--cache',type=Path);a=ap.parse_args(); workspace=a.workspace.resolve();out=a.root.resolve();out.mkdir(parents=True,exist_ok=True)
+ ap=argparse.ArgumentParser();ap.add_argument('--workspace',type=Path,required=True);ap.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);ap.add_argument('--cache',type=Path);ap.add_argument('--id',dest='selected_ids',action='append',default=[]);a=ap.parse_args(); workspace=a.workspace.resolve();out=a.root.resolve();out.mkdir(parents=True,exist_ok=True)
  existing={}
  for catalog in ('assets.jsonl',):
   path=out/'catalog'/catalog
@@ -72,7 +73,7 @@ def main():
     if line.strip():
      row=json.loads(line);existing[row['id']]=row
  preparation=[]
- incoming=paper_rows(workspace,out,a.cache,preparation)
+ incoming=paper_rows(workspace,out,a.cache,preparation,set(a.selected_ids) if a.selected_ids else None)
  existing.update({row['id']:row for row in incoming})
  rows=list(existing.values())
  curation_path=out/'collections/curation.json'

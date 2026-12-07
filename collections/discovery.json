@@ -14662,6 +14662,110 @@
         "成人",
         "患者与家属"
       ]
+    },
+    "airway_narrow_papercut_v1": {
+      "category": "pathology",
+      "display_title": "立体剪纸发炎狭窄气道横截面",
+      "aliases": [
+        "哮喘狭窄气道",
+        "支气管狭窄",
+        "发炎气道截面",
+        "airway_narrow_papercut"
+      ],
+      "objects": [
+        "多层立体硬卡纸发炎狭窄支气管横截面"
+      ],
+      "medical_systems": [
+        "呼吸"
+      ],
+      "topics": [
+        "asthma",
+        "airway_inflammation"
+      ],
+      "story_roles": [
+        "解释气道炎症与狭窄",
+        "舒张前后对照基准"
+      ],
+      "actions": [
+        "层叠揭示",
+        "双截面对比"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "view": "cross_section_medical_diagram"
+    },
+    "airway_wide_papercut_v1": {
+      "category": "pathology",
+      "display_title": "立体剪纸舒张后气道横截面（仍保留炎症黏膜）",
+      "aliases": [
+        "支气管舒张截面",
+        "舒张后变宽气道",
+        "黏膜炎症仍在",
+        "airway_wide_papercut"
+      ],
+      "objects": [
+        "外径对齐且保留珊瑚砖红炎症黏膜的舒张气道横截面"
+      ],
+      "medical_systems": [
+        "呼吸"
+      ],
+      "topics": [
+        "asthma",
+        "bronchodilation_vs_antiinflammatory"
+      ],
+      "story_roles": [
+        "对照展示舒张后通气改善",
+        "指出黏膜炎症仍需抗炎药"
+      ],
+      "actions": [
+        "双截面对比",
+        "引线指向珊瑚红黏膜层"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "view": "cross_section_medical_diagram"
+    },
+    "inhaler_papercut_v1": {
+      "category": "care",
+      "display_title": "定量气雾吸入器（立体剪纸版）",
+      "aliases": [
+        "吸入器",
+        "定量吸入器",
+        "气雾剂",
+        "inhaler_papercut"
+      ],
+      "objects": [
+        "青绿与珊瑚色调立体硬卡纸定量吸入器"
+      ],
+      "medical_systems": [
+        "呼吸"
+      ],
+      "topics": [
+        "asthma",
+        "inhaler_therapy"
+      ],
+      "story_roles": [
+        "治疗锚点道具",
+        "桌面实物对照"
+      ],
+      "actions": [
+        "桌面放置",
+        "圆盘展示"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
     }
   },
   "policy": "人工策展的发现层；不改原资产版本，不替代当前镜头审查，不限制新创。"

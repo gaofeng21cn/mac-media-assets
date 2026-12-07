@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "inhaler_papercut_v1",
+  "title": "定量气雾吸入器｜青绿珊瑚色立体剪纸道具",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "inhaler",
+    "asthma",
+    "respiratory",
+    "prop"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "定量气雾吸入器（立体剪纸版）",
+    "aliases": [
+      "吸入器",
+      "定量吸入器",
+      "气雾剂",
+      "inhaler_papercut"
+    ],
+    "objects": [
+      "青绿与珊瑚色调立体硬卡纸定量吸入器"
+    ],
+    "medical_systems": [
+      "呼吸"
+    ],
+    "topics": [
+      "asthma",
+      "inhaler_therapy"
+    ],
+    "story_roles": [
+      "治疗锚点道具",
+      "桌面实物对照"
+    ],
+    "actions": [
+      "桌面放置",
+      "圆盘展示"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "origin": "work/papercut-style-pilot-20261206/",
+    "evidence": "evidence/source_info.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "content_bounds": [
+    3,
+    3,
+    238,
+    299
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      242,
+      302
+    ],
+    "visible_bbox_alpha_ge_25": [
+      3,
+      3,
+      238,
+      299
+    ],
+    "transparent_ratio": 0.491,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 900
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_contact_pending"
+  ],
+  "usage_notes": "立体硬卡纸哮喘定量吸入器道具；不靠药罐颜色单独代表具体化学成分，操作教学需另核说明书。",
+  "asset": {
+    "asset_id": "inhaler_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "不代表具体药物品牌或特定剂型处方。",
+    "content_bounds": [
+      3,
+      3,
+      238,
+      299
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8306629968062a431cd7fffaeaf181aa213796f0d48e1b654d6edd91d634f625",
+      "bytes": 39832
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d2efd3e0e9dd799c1ce0db2db7ef45ff3664109e765385f2106af5e93db5136f",
+      "bytes": 38927
+    },
+    {
+      "path": "evidence/source_info.json",
+      "role": "evidence",
+      "sha256": "8f3861ccf826dfe665c68af467e58b974cb21fcbdca31cd892a15b62606bcadb",
+      "bytes": 232
+    }
+  ],
+  "revision": "85a43432ae71c0cbfa22",
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:inhaler_papercut_v1@3a32d4d2c05b91ac96bb",
+    "source_record_sha256": "d92b4efb88fbfd5292dd81363996ca63c4471f6b1c72b1d7d063388185f2bbbb",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7de080d13e83e86907e387bc839c13093bcb8057cc012322f902e3a228033193",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 242,
+        "height": 302,
+        "alpha_min": 0
+      }
+    ]
+  }
+}

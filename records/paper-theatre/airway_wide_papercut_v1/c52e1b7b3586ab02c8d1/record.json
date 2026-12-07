@@ -1,0 +1,156 @@
+{
+  "schema": "animation_element/v1",
+  "id": "airway_wide_papercut_v1",
+  "title": "哮喘舒张后管腔变宽横截面｜立体多层剪纸图解（保留珊瑚红炎症黏膜，管腔30.9%）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "airway",
+    "asthma",
+    "bronchodilation",
+    "persistent_inflammation",
+    "medical_diagram"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "立体剪纸舒张后气道横截面（仍保留炎症黏膜）",
+    "aliases": [
+      "支气管舒张截面",
+      "舒张后变宽气道",
+      "黏膜炎症仍在",
+      "airway_wide_papercut"
+    ],
+    "objects": [
+      "外径对齐且保留珊瑚砖红炎症黏膜的舒张气道横截面"
+    ],
+    "medical_systems": [
+      "呼吸"
+    ],
+    "topics": [
+      "asthma",
+      "bronchodilation_vs_antiinflammatory"
+    ],
+    "story_roles": [
+      "对照展示舒张后通气改善",
+      "指出黏膜炎症仍需抗炎药"
+    ],
+    "actions": [
+      "双截面对比",
+      "引线指向珊瑚红黏膜层"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ],
+    "view": "cross_section_medical_diagram"
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "work/papercut-phase1-asthma03-20261207/scripts/pack_airway_papercut.py",
+    "evidence_receipt": "evidence/airway_pack_receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "content_bounds": [
+    32,
+    32,
+    735,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      32,
+      735,
+      736
+    ],
+    "transparent_ratio": 0.3436,
+    "stray_1_10": 2078,
+    "semi_bright_pixels": 2183
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_cross_section_with_inflamed_mucosa"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "outer_diameter≈698.4px（与窄版对齐），lumen_area=30.9%（2.86x），严格保留珊瑚砖红炎症黏膜以传达“舒张未消除炎症”。",
+  "asset": {
+    "asset_id": "airway_wide_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意横截面，不代表患者真实临床影像；舒张未消除黏膜炎症。",
+    "content_bounds": [
+      32,
+      32,
+      735,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4391358dbc698e8aedb93ef8099cd2dbdb6c2b6f0c18ccd4e57142a86cbe6112",
+      "bytes": 387270
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3cf0ad720ba62d4f6d53854125e39d5101f5f544fb8d8af353a7b2205ea9ad9d",
+      "bytes": 76193
+    },
+    {
+      "path": "evidence/airway_pack_receipt.json",
+      "role": "evidence",
+      "sha256": "910925218b2cd918d511aaa9d0c788af7efd9379f29b29f61ef46be84d023153",
+      "bytes": 433
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "44e0561d73015128edd0f90aff442d59a436d87e3c75a770d49fc3c3dd06875b",
+      "bytes": 1011
+    }
+  ],
+  "revision": "c52e1b7b3586ab02c8d1",
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:airway_wide_papercut_v1@8c118360bb206ea38c36",
+    "source_record_sha256": "440dc0534bb96354c9c7b8ad1d24a6907e1f716e6ed6a1108439493330b1aa7f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "75da39a14a510022eaa0771959b1a4a1a60fab0c84aa733be7890a2d3a326625",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  }
+}

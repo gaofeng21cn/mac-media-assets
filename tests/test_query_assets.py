@@ -266,4 +266,17 @@ class CharacterDiscoveryTests(unittest.TestCase):
         self.assertIn('code_component', comp_kinds)
         self.assertIn('component', comp_kinds)
 
+    def test_style_filter_isolates_papercut_theatre_and_paper_collage(self):
+        papercut_rows = query(style='papercut_theatre')
+        expected = {'airway_narrow_papercut_v1', 'airway_wide_papercut_v1', 'inhaler_papercut_v1'}
+        self.assertEqual({row['source_id'] for row in papercut_rows}, expected)
+        for row in papercut_rows:
+            self.assertIn('papercut_theatre', row['discovery'].get('style', []))
+        collage_rows = query(style='paper_collage')
+        self.assertTrue(collage_rows)
+        self.assertFalse({row['source_id'] for row in collage_rows} & expected)
+        root = Path(__file__).resolve().parents[1]
+        taxonomy = json.loads((root / 'collections/taxonomy.json').read_text(encoding='utf-8'))
+        self.assertIn('style', taxonomy.get('facets', []))
+
 if __name__=='__main__':unittest.main()

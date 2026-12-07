@@ -192,7 +192,7 @@ def query(root=ROOT, *, text=None, kind=None, series=None, scope=None,
           collection=None, maturity_stage=None, layering=None,
           include_provenance=False, limit=None, character_role=None,
           pose=None, asset_id=None, all_versions=False, include_withdrawn=False,
-          topic=None, system=None, patient_task=None):
+          topic=None, system=None, patient_task=None, style=None):
     root = Path(root)
     pose = {'伸手': 'reach', '接取': 'reach', '递接': 'reach', '伸手接取': 'reach',
             '行走': 'walk', '站立': 'stand', '站姿': 'stand', '坐姿': 'seated', '坐下': 'seated', '躺卧': 'lying', '躺姿': 'lying',
@@ -299,12 +299,17 @@ def query(root=ROOT, *, text=None, kind=None, series=None, scope=None,
         else:
             if medium and medium not in seq(fields.get('medium')):
                 continue
+            if style:
+                row_styles = seq(fields.get('style')) or ['paper_collage']
+                if style not in row_styles:
+                    continue
             record = load(root / row.get('portable_record', '__missing__'), {})
             names = [row.get('title', ''), row.get('source_id', ''), fields.get('display_title', '')] + seq(fields.get('aliases'))
             facets = (seq(row.get('tags')) + seq(fields.get('objects')) + seq(fields.get('topics')) +
                       seq(fields.get('medical_systems')) + seq(fields.get('patient_tasks')) +
                       seq(fields.get('mechanisms')) + seq(fields.get('audiences')) +
                       seq(fields.get('story_roles')) + seq(fields.get('actions')) +
+                      seq(fields.get('style')) +
                       seq(fields.get('layer_contract', {}).get('movable_layers')) +
                       seq(fields.get('layer_contract', {}).get('anchors')) +
                       [fields.get('layering', '')] +
@@ -399,7 +404,7 @@ def select_versions(root, rows, *, all_versions=False):
 
 def main():
     parser = argparse.ArgumentParser()
-    for name in ('query', 'kind', 'series', 'scope', 'usable-for', 'author-id', 'category', 'action', 'story-role', 'medium', 'collection', 'maturity', 'layering', 'character-role', 'pose', 'id', 'topic', 'system', 'patient-task'):
+    for name in ('query', 'kind', 'series', 'scope', 'usable-for', 'author-id', 'category', 'action', 'story-role', 'medium', 'style', 'collection', 'maturity', 'layering', 'character-role', 'pose', 'id', 'topic', 'system', 'patient-task'):
         parser.add_argument('--' + name)
     parser.add_argument('--limit', type=int)
     parser.add_argument('--include-provenance', action='store_true')
@@ -432,7 +437,7 @@ def main():
                  character_role=getattr(args, 'character_role'), pose=args.pose,
                  asset_id=getattr(args, 'id'), all_versions=args.all_versions,
                  include_withdrawn=args.include_withdrawn, topic=args.topic, system=args.system,
-                 patient_task=args.patient_task)
+                 patient_task=args.patient_task, style=args.style)
     if args.json:
         print(json.dumps(rows, ensure_ascii=False, indent=2))
     else:
