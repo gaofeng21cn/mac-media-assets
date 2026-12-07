@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse, hashlib, json
 from pathlib import Path
 from apply_character_anchors import canonical_revision
-from query_assets import load_curation, effective_row, available
+from query_assets import load_curation, effective_row, available, seq
 
 
 def digest(path: Path) -> str:
@@ -13,6 +13,23 @@ def digest(path: Path) -> str:
         for chunk in iter(lambda: fh.read(1024 * 1024), b""):
             h.update(chunk)
     return h.hexdigest()
+
+
+def _verify_image_alpha(path: Path) -> bool:
+    try:
+        from PIL import Image
+    except ImportError:
+        return True
+    with Image.open(path) as raw:
+        rgba = raw.convert("RGBA")
+        w, h = rgba.size
+        alpha = rgba.getchannel("A")
+        px = alpha.load()
+        corners = [px[0, 0], px[w - 1, 0], px[0, h - 1], px[w - 1, h - 1]]
+        hist = alpha.histogram()
+        transparent = hist[0]
+        opaque = sum(hist[220:])
+        return all(c < 24 for c in corners) and transparent > 0 and opaque > 0
 
 
 def main() -> int:
@@ -55,20 +72,46 @@ def main() -> int:
     rows = [json.loads(line) for line in catalog.read_text(encoding="utf-8").splitlines() if line.strip()]
     known = json.loads(collections.read_text(encoding="utf-8"))
     series_ids = set(known.get("series", {})) | set(known.get("aliases", {}))
+
+    taxonomy_path = root / "collections/taxonomy.json"
+    valid_categories = None
+    if taxonomy_path.is_file():
+        taxonomy_data = json.loads(taxonomy_path.read_text(encoding="utf-8"))
+        valid_categories = {item["id"] for item in taxonomy_data.get("categories", [])}
+
+    discovery_path = root / "collections/discovery.json"
+    discovery_assets = {}
+    if discovery_path.is_file():
+        discovery_assets = json.loads(discovery_path.read_text(encoding="utf-8")).get("assets", {})
+
     errors: list[str] = package_errors
+    if valid_categories is not None and discovery_assets:
+        for sid, d_meta in discovery_assets.items():
+            d_cat = (d_meta or {}).get("category")
+            if d_cat not in valid_categories:
+                errors.append(f"discovery_invalid_category:{sid}:{d_cat}")
+            d_styles = seq((d_meta or {}).get("style"))
+            if not d_styles:
+                errors.append(f"discovery_missing_style:{sid}")
+            elif "papercut_theatre" in d_styles and "paper_collage" in d_styles:
+                errors.append(f"discovery_mixed_visual_styles:{sid}")
+
     drifted_files: list[str] = []
     ids: set[str] = set()
     source_revisions: dict[str, set[str]] = {}
     payloads = 0
     remote_payloads = 0
-    from media_store import storage, source_url
+    from media_store import storage, source_url, locate
     storage_spec = storage(root)
     historical_invalid_revisions = 0
     curation = load_curation(root)
+
     for row in rows:
         rid = row.get("id")
-        if row != effective_row(row, curation):
+        eff_row = effective_row(row, curation)
+        if row != eff_row:
             errors.append(f"stale_curation_projection:{rid}")
+        is_avail = available(eff_row)
         evidence = row.get('curation', {}).get('evidence_ref')
         if evidence and not (root / evidence.split('#')[0]).is_file():
             errors.append(f"missing_curation_evidence:{rid}")
@@ -79,12 +122,39 @@ def main() -> int:
         ids.add(rid)
         if row.get('source_id') and row.get('revision'):
             source_revisions.setdefault(row['source_id'], set()).add(row['revision'])
+
+        row_disc = row.get("discovery") or {}
+        eff_disc = discovery_assets.get(row.get("source_id"), row_disc) or {}
+        row_styles = seq(row_disc.get("style"))
+        eff_styles = seq(eff_disc.get("style"))
+
+        if valid_categories is not None and is_avail:
+            cat = eff_disc.get("category")
+            if cat not in valid_categories:
+                errors.append(f"invalid_or_missing_category:{rid}:{cat}")
+            if row_disc.get("category") not in valid_categories:
+                errors.append(f"catalog_row_invalid_category:{rid}:{row_disc.get('category')}")
+            if not eff_styles or not row_styles:
+                errors.append(f"missing_explicit_style:{rid}")
+            elif ("papercut_theatre" in eff_styles and "paper_collage" in eff_styles) or (
+                "papercut_theatre" in row_styles and "paper_collage" in row_styles
+            ):
+                errors.append(f"mixed_visual_styles:{rid}")
+
+        is_papercut = (
+            "papercut_theatre" in eff_styles
+            or "papercut_theatre" in row_styles
+            or "_papercut_" in str(row.get("source_id") or "")
+            or str(row.get("source_id") or "").endswith("_papercut")
+        )
+
+        record = None
         if row.get('portable_record'):
             record_path = (root / row['portable_record']).resolve()
             if not record_path.is_relative_to(root) or not record_path.is_file():
                 errors.append(f"missing_or_outside_record:{rid}")
             else:
-                record = json.loads(record_path.read_text())
+                record = json.loads(record_path.read_text(encoding="utf-8"))
                 if record.get('id') != row.get('source_id') or record.get('revision') != row.get('revision'):
                     errors.append(f"record_identity:{rid}")
                 if digest(record_path) != row.get('portable_record_sha256'):
@@ -103,6 +173,77 @@ def main() -> int:
                 for part in record.get('asset_bundle', []):
                     if part.get('path') not in paths:
                         errors.append(f"missing_bundle_part:{rid}:{part.get('asset_id')}")
+
+        if is_papercut and is_avail:
+            if "papercut_theatre" not in row_styles or "paper_collage" in row_styles:
+                errors.append(f"papercut_row_style_invalid:{rid}")
+            if record is not None:
+                rec_styles = seq((record.get("discovery") or {}).get("style"))
+                if "papercut_theatre" not in rec_styles or "paper_collage" in rec_styles:
+                    errors.append(f"papercut_record_style_invalid:{rid}")
+                rec_files = {f.get("path"): f for f in record.get("files", [])}
+                if "samples/three-backgrounds.jpg" not in rec_files:
+                    errors.append(f"papercut_missing_three_backgrounds:{rid}")
+                else:
+                    tb_bytes = rec_files["samples/three-backgrounds.jpg"].get("bytes", 0)
+                    if tb_bytes <= 0 or tb_bytes > 305 * 1024:
+                        errors.append(f"papercut_three_backgrounds_oversize:{rid}:{tb_bytes}")
+                alpha_m = record.get("alpha_measurement")
+                if not isinstance(alpha_m, dict) or float(alpha_m.get("transparent_ratio", 0.0)) <= 0.02:
+                    errors.append(f"papercut_missing_or_opaque_alpha_measurement:{rid}")
+                asset_meta = record.get("asset")
+                if not isinstance(asset_meta, dict) or not isinstance(asset_meta.get("medical"), bool):
+                    errors.append(f"papercut_missing_medical_flag:{rid}:asset")
+                bundle_parts = record.get("asset_bundle") or []
+                for bpart in bundle_parts:
+                    if not isinstance(bpart.get("medical"), bool):
+                        errors.append(f"papercut_bundle_missing_medical_flag:{rid}:{bpart.get('asset_id')}")
+                if bundle_parts:
+                    hs = record.get("human_scale")
+                    cal = (hs or {}).get("calibration") if isinstance(hs, dict) else None
+                    file_shas = {f.get("sha256") for f in record.get("files", [])}
+                    src_sha = (hs or {}).get("source_sha256") or (cal or {}).get("source_sha256")
+                    if (
+                        not isinstance(hs, dict)
+                        or not isinstance(hs.get("nominal_height_cm"), (int, float))
+                        or hs["nominal_height_cm"] <= 0
+                        or not isinstance(cal, dict)
+                        or cal.get("status") != "calibrated"
+                        or src_sha not in file_shas
+                    ):
+                        errors.append(f"papercut_bundle_uncalibrated_human_scale:{rid}")
+                    has_rig = any(
+                        bp.get("role") == "rig" or str(bp.get("path", "")).endswith("rig.json")
+                        for bp in bundle_parts
+                    )
+                    if has_rig or (record.get("discovery") or {}).get("category") == "characters":
+                        has_atlas = any(
+                            bp.get("role") == "atlas" or str(bp.get("path", "")).lower().endswith((".webp", ".png"))
+                            for bp in bundle_parts
+                        )
+                        if not (has_rig and has_atlas):
+                            errors.append(f"papercut_rig_incomplete_bundle:{rid}")
+                        if not any(p.startswith("samples/assembly") and p.endswith(".jpg") for p in rec_files):
+                            errors.append(f"papercut_rig_missing_assembly_sample:{rid}")
+                        rig_part = next(
+                            (bp for bp in bundle_parts if bp.get("role") == "rig" or str(bp.get("path", "")).endswith("rig.json")),
+                            None,
+                        )
+                        if rig_part is not None:
+                            rig_payload = next(
+                                (it for it in row.get("payload", []) if it["path"].endswith("/" + rig_part["path"])),
+                                None,
+                            )
+                            rig_file = locate(root, rig_payload, verify=False) if rig_payload else None
+                            if rig_file is not None and rig_file.is_file():
+                                rig_json = json.loads(rig_file.read_text(encoding="utf-8"))
+                                req_rig_keys = {
+                                    "version", "actorId", "imageId", "logicalWidth", "logicalHeight",
+                                    "origin", "parts", "joints", "expressions", "forearmNearVariants",
+                                }
+                                if not req_rig_keys.issubset(rig_json.keys()) or not isinstance(rig_json.get("sourceFacesRight"), bool):
+                                    errors.append(f"papercut_rig_spec_invalid:{rid}")
+
         for item in row.get("payload", []):
             payloads += 1
             path = (root / item.get("path", "")).resolve()
@@ -110,8 +251,7 @@ def main() -> int:
                 errors.append(f"payload_outside_root:{rid}")
                 continue
             if item.get('storage') == 'object':
-                from media_store import locate
-                resolved = locate(root,item)
+                resolved = locate(root, item)
                 if resolved is not None:
                     path = resolved
             if not path.is_file():
@@ -132,6 +272,14 @@ def main() -> int:
                 drifted_files.append(f"sha256:{item.get('path')}")
             if path.stat().st_size != item.get("bytes"):
                 drifted_files.append(f"bytes:{item.get('path')}")
+            if (
+                is_papercut
+                and is_avail
+                and item.get("role") == "payload"
+                and Path(item.get("path", "")).suffix.lower() in {".png", ".webp"}
+            ):
+                if not _verify_image_alpha(path):
+                    errors.append(f"papercut_unusable_alpha:{rid}:{item.get('path')}")
         for sid in row.get("series_ids", []):
             if sid not in series_ids:
                 errors.append(f"unknown_series:{sid}:{rid}")
@@ -187,17 +335,47 @@ def main() -> int:
                         errors.append(f"character_coverage_stale_anchors:{role_id}:{pose}:{asset_id}")
     # Optional collections guard resource identity, not creative field completion.
     medical_coverage = root / 'collections/medical-coverage.json'
+    active_rows_by_source = {
+        row['source_id']: row for row in rows if available(effective_row(row, curation))
+    }
     if medical_coverage.is_file():
-        current_sources = {row['source_id'] for row in rows if available(effective_row(row, curation))}
-        for scenario in json.loads(medical_coverage.read_text()).get('scenarios', []):
+        current_sources = set(active_rows_by_source)
+        for scenario in json.loads(medical_coverage.read_text(encoding="utf-8")).get('scenarios', []):
             for source_id in scenario.get('existing_source_ids', []):
                 if source_id not in current_sources:
                     errors.append(f"medical_coverage_source:{scenario['id']}:{source_id}")
+    papercut_coverage_path = root / "collections/papercut-coverage.json"
+    if papercut_coverage_path.is_file():
+        pcov = json.loads(papercut_coverage_path.read_text(encoding="utf-8"))
+        if pcov.get("schema") != "mac_papercut_coverage/v1" or (pcov.get("style_contract") or {}).get("style_id") != "papercut_theatre":
+            errors.append("papercut_coverage_schema_invalid")
+        counted_total = 0
+        counted_covered = 0
+        for group_id, group in (pcov.get("slot_matrix") or {}).items():
+            for slot in group.get("slots", []):
+                counted_total += 1
+                st = slot.get("status")
+                cur_sids = slot.get("current_source_ids") or []
+                cur_aids = slot.get("current_asset_ids") or []
+                if st == "covered":
+                    counted_covered += 1
+                    if not cur_sids or len(cur_sids) != len(slot.get("target_source_ids") or []):
+                        errors.append(f"papercut_coverage_incomplete_slot:{group_id}:{slot.get('id')}")
+                for sid in cur_sids:
+                    matched_row = active_rows_by_source.get(sid)
+                    if not matched_row or "papercut_theatre" not in seq((matched_row.get("discovery") or {}).get("style")):
+                        errors.append(f"papercut_coverage_missing_source:{group_id}:{slot.get('id')}:{sid}")
+                for aid in cur_aids:
+                    if aid not in ids:
+                        errors.append(f"papercut_coverage_missing_asset:{group_id}:{slot.get('id')}:{aid}")
+        summary = pcov.get("summary") or {}
+        if summary.get("total_slots") != counted_total or summary.get("covered_slots") != counted_covered:
+            errors.append(f"papercut_coverage_summary_stale:{summary.get('covered_slots')}/{summary.get('total_slots')}!={counted_covered}/{counted_total}")
     for filename, field in [('assemblies.json', 'assemblies'), ('event-kits.json', 'kits')]:
         source = root / 'collections' / filename
         if not source.is_file():
             continue
-        for collection in json.loads(source.read_text()).get(field, []):
+        for collection in json.loads(source.read_text(encoding="utf-8")).get(field, []):
             for part in collection.get('parts', []):
                 if part.get('asset_id') not in ids:
                     errors.append(f"collection_resource:{filename}:{part.get('asset_id')}")
