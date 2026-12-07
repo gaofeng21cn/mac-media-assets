@@ -431,9 +431,15 @@
             "artery_normal_papercut_v1",
             "artery_plaque_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "artery_normal_papercut_v1",
+            "artery_plaque_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:artery_normal_papercut_v1@f7ef803d91cd278f834f",
+            "paper:artery_plaque_papercut_v1@21e9b9391d66526b8e5f"
+          ]
         },
         {
           "id": "thyroid_nodule_pair",
@@ -443,9 +449,15 @@
             "thyroid_normal_papercut_v1",
             "thyroid_nodule_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "thyroid_normal_papercut_v1",
+            "thyroid_nodule_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:thyroid_normal_papercut_v1@37fe99eecd06745112eb",
+            "paper:thyroid_nodule_papercut_v1@dc678e386c3e0abf02d3"
+          ]
         },
         {
           "id": "liver_steatosis_pair",
@@ -455,9 +467,15 @@
             "liver_healthy_papercut_v1",
             "liver_fatty_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "liver_healthy_papercut_v1",
+            "liver_fatty_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:liver_healthy_papercut_v1@d0b827b08bee7901517c",
+            "paper:liver_fatty_papercut_v1@eb29147694f2149ca919"
+          ]
         },
         {
           "id": "kidney_stone_pair",
@@ -467,9 +485,15 @@
             "kidney_coronal_normal_papercut_v1",
             "kidney_coronal_stone_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "kidney_coronal_normal_papercut_v1",
+            "kidney_coronal_stone_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:kidney_coronal_normal_papercut_v1@2ad428e0ced73841aac9",
+            "paper:kidney_coronal_stone_papercut_v1@e0f5d8dc3cd50a01f96e"
+          ]
         },
         {
           "id": "stomach_reflux_pair",
@@ -479,9 +503,15 @@
             "stomach_normal_papercut_v1",
             "stomach_inflammation_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "stomach_normal_papercut_v1",
+            "stomach_inflammation_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:stomach_normal_papercut_v1@c7ac4afca7b546468acc",
+            "paper:stomach_inflammation_papercut_v1@f4e146eaed57f29e2188"
+          ]
         },
         {
           "id": "knee_cartilage_pair",
@@ -491,9 +521,15 @@
             "knee_healthy_papercut_v1",
             "knee_osteoarthritis_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "knee_healthy_papercut_v1",
+            "knee_osteoarthritis_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:knee_healthy_papercut_v1@e96086d664e064f3693c",
+            "paper:knee_osteoarthritis_papercut_v1@ac4127201f7285453be7"
+          ]
         },
         {
           "id": "lumbar_disc_pair",
@@ -503,9 +539,15 @@
             "lumbar_disc_normal_papercut_v1",
             "lumbar_disc_herniation_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "lumbar_disc_normal_papercut_v1",
+            "lumbar_disc_herniation_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:lumbar_disc_normal_papercut_v1@f9710284596206c6e5a6",
+            "paper:lumbar_disc_herniation_papercut_v1@ba850b955abf3b626d19"
+          ]
         },
         {
           "id": "bone_trabeculae_pair",
@@ -515,18 +557,24 @@
             "bone_dense_papercut_v1",
             "bone_osteoporosis_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "bone_dense_papercut_v1",
+            "bone_osteoporosis_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:bone_dense_papercut_v1@5937dacea5cf51269a62",
+            "paper:bone_osteoporosis_papercut_v1@e7dc22d1ebd970ba0129"
+          ]
         }
       ]
     }
   },
   "summary": {
     "total_slots": 30,
-    "covered_slots": 22,
-    "pending_slots": 8,
-    "active_papercut_assets": 23,
+    "covered_slots": 30,
+    "pending_slots": 0,
+    "active_papercut_assets": 39,
     "by_group": {
       "care_props": {
         "total_slots": 6,
@@ -550,8 +598,8 @@
       },
       "paired_organ_pathology": {
         "total_slots": 9,
-        "covered_slots": 1,
-        "pending_slots": 8
+        "covered_slots": 9,
+        "pending_slots": 0
       }
     }
   }

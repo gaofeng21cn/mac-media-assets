@@ -1,0 +1,166 @@
+{
+  "schema": "animation_element/v1",
+  "id": "liver_fatty_papercut_v1",
+  "title": "脂肪浸润肝脏正面形态（立体剪纸版）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "脂肪肝",
+    "代谢相关脂肪性肝病"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "脂肪浸润肝脏正面形态（1:1 对齐剪纸版）",
+    "aliases": [
+      "脂肪肝示意图",
+      "肝脂肪变性",
+      "liver_fatty_papercut"
+    ],
+    "objects": [
+      "暖金赭石色调嵌脂滴剪纸层的脂肪肝示意"
+    ],
+    "medical_systems": [
+      "肝脏",
+      "代谢",
+      "内分泌"
+    ],
+    "topics": [
+      "fatty_liver",
+      "mafld",
+      "weight_loss"
+    ],
+    "story_roles": [
+      "解释体检轻中度脂肪肝概念",
+      "与健康肝脏 1:1 逆转对照"
+    ],
+    "actions": [
+      "同位演变对比",
+      "脂滴层强调"
+    ],
+    "view": "anterior_schematic_diagram",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    137,
+    736,
+    630
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      137,
+      736,
+      630
+    ],
+    "transparent_ratio": 0.634,
+    "opaque_ratio": 0.3615,
+    "translucent_ratio": 0.0042,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 79,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 liver_healthy_papercut_v1 1:1 对齐，呈暖金黄赭色调并嵌圆润脂滴斑块剪纸层，直观示意肝细胞脂肪堆积。",
+  "asset": {
+    "asset_id": "liver_fatty_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      137,
+      736,
+      630
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8391235a5610ae471ca9af36b025b1831f9abe5559cfce541215c99dd1977a16",
+      "bytes": 302470
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a3e37c93151a6bc7368df0118b6ef7932586283f37971fe8d590819317402d7a",
+      "bytes": 51995
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f4951c54361f8745cea3b4e34f8f288be63bc56fe766fbf761adfc0f07387573",
+      "bytes": 708
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "be9e520289f2f9380d2ffef2a00225b33c26107782b6ab8a691e2418d2936344",
+      "bytes": 561
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:liver_fatty_papercut_v1@758ba45855b8f803afc5",
+    "source_record_sha256": "713fb216e2ecf8221ccdb254509a13d4ef02e69a7e3db234e184caafbb453894",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "920d59b27e6ac8a8fe40c9be56d0b0dfc1ead38b73193e99588be1253a0f331b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "eb29147694f2149ca919"
+}

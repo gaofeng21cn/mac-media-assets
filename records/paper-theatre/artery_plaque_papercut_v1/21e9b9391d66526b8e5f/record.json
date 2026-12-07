@@ -1,0 +1,166 @@
+{
+  "schema": "animation_element/v1",
+  "id": "artery_plaque_papercut_v1",
+  "title": "脂质斑块狭窄动脉横截面（立体剪纸版）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "动脉硬化",
+    "脂质斑块",
+    "血管狭窄"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "脂质斑块狭窄动脉横截面（1:1 对齐剪纸版）",
+    "aliases": [
+      "动脉粥样硬化斑块截面",
+      "血管斑块狭窄",
+      "artery_plaque_papercut"
+    ],
+    "objects": [
+      "含暖金脂质斑块凸起的外径对齐动脉横截面剪纸"
+    ],
+    "medical_systems": [
+      "心血管",
+      "神经"
+    ],
+    "topics": [
+      "atherosclerosis",
+      "plaque_stabilization",
+      "statin_therapy"
+    ],
+    "story_roles": [
+      "解释斑块致管腔狭窄机制",
+      "与正常动脉 1:1 对照"
+    ],
+    "actions": [
+      "双截面对比",
+      "斑块局部高亮"
+    ],
+    "view": "cross_section_medical_diagram",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    41,
+    32,
+    727,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      41,
+      32,
+      727,
+      736
+    ],
+    "transparent_ratio": 0.3575,
+    "opaque_ratio": 0.6376,
+    "translucent_ratio": 0.0045,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2174,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 artery_normal_papercut_v1 严格同外径同视角对齐，内膜下暖金脂质核心与纤维帽凸入管腔致偏心狭窄。",
+  "asset": {
+    "asset_id": "artery_plaque_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      41,
+      32,
+      727,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b3cc012c0b6398660933c53240eb304d501aa624996d7481ca065df4068a9d48",
+      "bytes": 532962
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "db462a831b98ba0535eb893d0dd3bcc3354485312bf315f3184b05490c4b32da",
+      "bytes": 72604
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "96cce74ff737a9cc52c2b21009f4f8eeea9854000ea258983792282d14ef59d9",
+      "bytes": 710
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "320d1ec6ff0c48ead111d644e2ba12883b6f12cfa9678c52f8242759c0c2e99b",
+      "bytes": 560
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:artery_plaque_papercut_v1@f65106b7cdb949be776e",
+    "source_record_sha256": "9999bb089b16680d6bb4ea053e1a38c75296962ac30b7637afcbed3208a95ae8",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4a940e2ed40fa5b45e1158bf968406b009ed597555e63bb5027d7dcf18724c79",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "21e9b9391d66526b8e5f"
+}

@@ -1,0 +1,165 @@
+{
+  "schema": "animation_element/v1",
+  "id": "thyroid_normal_papercut_v1",
+  "title": "正常对称蝶形甲状腺正面示意（立体剪纸版）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "甲状腺",
+    "气管软骨",
+    "正常对照"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "正常蝶形甲状腺正面示意（1:1 对齐剪纸版）",
+    "aliases": [
+      "正常甲状腺",
+      "健康甲状腺双叶",
+      "thyroid_normal_papercut"
+    ],
+    "objects": [
+      "附气管软骨环背景的对称蝶形甲状腺立体剪纸"
+    ],
+    "medical_systems": [
+      "内分泌"
+    ],
+    "topics": [
+      "thyroid_nodules",
+      "hypothyroidism",
+      "graves_disease"
+    ],
+    "story_roles": [
+      "正常甲状腺位置与形态基准",
+      "结节对照基准"
+    ],
+    "actions": [
+      "正面对照",
+      "区域指示"
+    ],
+    "view": "anterior_schematic_diagram",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    54,
+    736,
+    713
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      54,
+      736,
+      713
+    ],
+    "transparent_ratio": 0.4039,
+    "opaque_ratio": 0.588,
+    "translucent_ratio": 0.0073,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 529,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 thyroid_nodule_papercut_v1 1:1 外轮廓对齐，含气管环衬底与对称柔和珊瑚红蝶形双叶及峡部。",
+  "asset": {
+    "asset_id": "thyroid_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      54,
+      736,
+      713
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f14c79402fd3111e354c5be2904fff53b4c3cf3233564e2e3affbd6806190b19",
+      "bytes": 476922
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c76e779c885ee4d3e74f3d14251df01ccf01acfea6bdb51f8a275b860fe1ff28",
+      "bytes": 63804
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5cf6632b1f6f02edb779cf55bd99a89f9477806cc9806089bef52dd3febec354",
+      "bytes": 705
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ec3dcf1da8615adf852d49b3c24d1dfdb2cdad0116fb4b8a6bd8f0b2c60045df",
+      "bytes": 547
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:thyroid_normal_papercut_v1@da9fb902748fb2867ab2",
+    "source_record_sha256": "aeb15f482db6cc351182454e9bbfba9e031dd8fa62164d6b71b51385c6f64687",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "22155e127bdcd60fe84fa325c5a837d267f3acda5237f93886d4a04ad01348c1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "37fe99eecd06745112eb"
+}

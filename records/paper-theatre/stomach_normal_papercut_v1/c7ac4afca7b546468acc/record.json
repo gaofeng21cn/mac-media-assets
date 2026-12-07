@@ -1,0 +1,165 @@
+{
+  "schema": "animation_element/v1",
+  "id": "stomach_normal_papercut_v1",
+  "title": "正常胃与食管下段纵切面示意（立体剪纸版）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "胃",
+    "食管贲门",
+    "胃黏膜"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "正常胃与食管连接纵切面（1:1 对齐剪纸版）",
+    "aliases": [
+      "正常胃切面",
+      "健康胃黏膜贲门",
+      "stomach_normal_papercut"
+    ],
+    "objects": [
+      "贲门闭合且黏膜柔和的正常胃食管纵切面剪纸"
+    ],
+    "medical_systems": [
+      "消化"
+    ],
+    "topics": [
+      "gerd",
+      "gastritis",
+      "h_pylori"
+    ],
+    "story_roles": [
+      "正常消化上腔道屏障基准",
+      "反流与胃炎对照基准"
+    ],
+    "actions": [
+      "同位切面对照",
+      "贲门位置指认"
+    ],
+    "view": "longitudinal_section_medical_diagram",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    58,
+    32,
+    709,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      58,
+      32,
+      709,
+      736
+    ],
+    "transparent_ratio": 0.5723,
+    "opaque_ratio": 0.4216,
+    "translucent_ratio": 0.0055,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 11,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 stomach_inflammation_papercut_v1 1:1 对齐，贲门闭合自然、胃黏膜皱襞柔和均匀、底部平静浅琥珀胃液层。",
+  "asset": {
+    "asset_id": "stomach_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      58,
+      32,
+      709,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7d16cd7b06fa05e699db65e748bc86a5902632c6ec042d545b3c90fc891c4b5c",
+      "bytes": 387070
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "55712c6a31be2479787e4e05de979477e8dac220fb84166a37958f8771fd3d2d",
+      "bytes": 69102
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7cac8cc6d34382e36096c8c36d96cc013ee28065d0be9b974708e4d9c211c74d",
+      "bytes": 705
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f91237ee3e195f5e58c018ac99c50ac17655c1083bca8e8478b864f215ec115e",
+      "bytes": 562
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:stomach_normal_papercut_v1@5765772c7d40efabf19e",
+    "source_record_sha256": "dcf756180c596115c8e061a03098d3724f4b6aa017d8853392be160e4bc8c819",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "aba43ccff1d13e95f160e3c3ad707ecbe73dadd36cb501fcd6e50ee327b69ed3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c7ac4afca7b546468acc"
+}

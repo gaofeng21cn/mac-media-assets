@@ -1,0 +1,166 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lumbar_disc_herniation_papercut_v1",
+  "title": "腰椎间盘突出压迫神经根横切面（立体剪纸版）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "腰椎间盘突出",
+    "坐骨神经痛",
+    "神经根受压"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "腰椎间盘突出压迫神经根（1:1 对齐剪纸版）",
+    "aliases": [
+      "腰突示意图",
+      "椎间盘突出压迫神经",
+      "lumbar_disc_herniation_papercut"
+    ],
+    "objects": [
+      "后外侧髓核突出接触并压迫神经根的腰椎间盘横切面剪纸"
+    ],
+    "medical_systems": [
+      "骨关节",
+      "神经",
+      "康复"
+    ],
+    "topics": [
+      "lumbar_disc_herniation",
+      "sciatica"
+    ],
+    "story_roles": [
+      "解释下肢放射麻痛原因",
+      "与正常椎间盘 1:1 对照"
+    ],
+    "actions": [
+      "双截面对比",
+      "受压神经根指向"
+    ],
+    "view": "axial_section_medical_diagram",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    57,
+    736,
+    710
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      57,
+      736,
+      710
+    ],
+    "transparent_ratio": 0.5558,
+    "opaque_ratio": 0.4385,
+    "translucent_ratio": 0.0052,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 783,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 lumbar_disc_normal_papercut_v1 1:1 对齐，展示后外侧纤维环薄弱突出、珊瑚砖红髓核组织顶压一侧暖金神经根。",
+  "asset": {
+    "asset_id": "lumbar_disc_herniation_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      57,
+      736,
+      710
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0d07eaf7a720e900c6dd26b3e5345987dcdc26373597c3b5493e54b9df5529f4",
+      "bytes": 315718
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ea37195d3b71be114efa47e2f14ac264165389cac4cf25f72f47703836e1285e",
+      "bytes": 58531
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "dd367b8c35dcc9d06d5f6bc078c5b032da8de5eef98f2d1588399c4dab218e2d",
+      "bytes": 716
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "cc28934b83c59bbd6d2ee288dd82caffaf6a1b118468c9259b3157314b359b62",
+      "bytes": 569
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lumbar_disc_herniation_papercut_v1@cd45c651a0622b8b0619",
+    "source_record_sha256": "f9c44c4138fb3177e92b0901530e26ed5a2fdd9338d97830ba946e4e86367f64",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5d0c988e576a9eba47566638bb89835e8fdfbd8168c32bb73e19c23e4510eadc",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ba850b955abf3b626d19"
+}

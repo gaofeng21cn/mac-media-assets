@@ -1,0 +1,166 @@
+{
+  "schema": "animation_element/v1",
+  "id": "knee_osteoarthritis_papercut_v1",
+  "title": "膝关节软骨磨损退变正面切面（立体剪纸版）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "膝骨关节炎",
+    "软骨磨损",
+    "关节间隙变窄"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "膝关节软骨磨损退变示意（1:1 对齐剪纸版）",
+    "aliases": [
+      "膝骨关节炎示意",
+      "关节软骨磨损",
+      "knee_osteoarthritis_papercut"
+    ],
+    "objects": [
+      "软骨变薄毛糙伴珊瑚红滑膜刺激带的退变膝关节剪纸"
+    ],
+    "medical_systems": [
+      "骨关节",
+      "康复"
+    ],
+    "topics": [
+      "knee_osteoarthritis",
+      "cartilage_wear",
+      "joint_rehab"
+    ],
+    "story_roles": [
+      "解释上下楼膝痛与软骨退变机制",
+      "与健康膝关节 1:1 对照"
+    ],
+    "actions": [
+      "双态对比",
+      "磨损区高亮"
+    ],
+    "view": "coronal_section_medical_diagram",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    173,
+    32,
+    595,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      173,
+      32,
+      595,
+      736
+    ],
+    "transparent_ratio": 0.6116,
+    "opaque_ratio": 0.384,
+    "translucent_ratio": 0.004,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 762,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 knee_healthy_papercut_v1 1:1 对齐，展示软骨层变薄毛糙、局部珊瑚砖红炎症反应带与边缘轻微骨赘凸起。",
+  "asset": {
+    "asset_id": "knee_osteoarthritis_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      173,
+      32,
+      595,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "22496481a50dc4f323bacdd840f0213d9a255891852924cf45411ef6c59dd0be",
+      "bytes": 317208
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e146ad8fa82802d249ab8e15b9d3e2cba2ccbd53586bba5ba54c0be8bf7d0997",
+      "bytes": 60085
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f4eea0c73871e1a281ae348a42b5c72c1691dcd5a0c4c19b379a33f754dc2a15",
+      "bytes": 715
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "648a8d71a17ae7fa45018e8ae1a2c1f84e7751eca363640e1e852883534938e5",
+      "bytes": 563
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:knee_osteoarthritis_papercut_v1@5bcb103708f54c98d5b6",
+    "source_record_sha256": "8fcc1f5c587710390f870bf40d9b694de06a18b2701bfd05579bc9a87e1a9311",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a541147b6871d30d9849b6fffb486d9cf6b7b6ab632dbcc15a338d0175a0672c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ac4127201f7285453be7"
+}
