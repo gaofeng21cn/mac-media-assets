@@ -1,0 +1,31 @@
+{
+  "schema": "papercut_pack_receipt/v1",
+  "id": "medicine_bottle_papercut_v1",
+  "mode": "bundle",
+  "tool": "imagegen_magenta_cutout",
+  "prompt": "",
+  "alpha_measurement": {
+    "image_size": [
+      331,
+      520
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      319,
+      508
+    ],
+    "transparent_ratio": 0.2357,
+    "opaque_ratio": 0.7545,
+    "translucent_ratio": 0.0092,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 360,
+    "is_cutout": true
+  }
+}

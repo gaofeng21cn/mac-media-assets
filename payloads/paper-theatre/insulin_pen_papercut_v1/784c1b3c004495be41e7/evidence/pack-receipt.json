@@ -1,0 +1,31 @@
+{
+  "schema": "papercut_pack_receipt/v1",
+  "id": "insulin_pen_papercut_v1",
+  "mode": "single",
+  "tool": "imagegen_magenta_cutout",
+  "prompt": "",
+  "alpha_measurement": {
+    "image_size": [
+      620,
+      613
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      608,
+      601
+    ],
+    "transparent_ratio": 0.7564,
+    "opaque_ratio": 0.2386,
+    "translucent_ratio": 0.0046,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 190,
+    "is_cutout": true
+  }
+}
