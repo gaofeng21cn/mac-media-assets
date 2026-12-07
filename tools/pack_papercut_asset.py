@@ -32,7 +32,11 @@ import tempfile
 from typing import Any
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
-import numpy as np
+
+try:
+    import numpy as np
+except ImportError:
+    np = None
 
 from apply_character_anchors import canonical_revision
 from media_store import ROOT, sha
@@ -56,7 +60,13 @@ def load_font(size: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
     return ImageFont.load_default()
 
 
-def detect_background_mode(arr: np.ndarray) -> str:
+def detect_background_mode(arr: Any) -> str:
+    if np is None:
+        pixels = list(arr.convert("RGBA").getdata())
+        corners = [pixels[0], pixels[arr.width - 1], pixels[-arr.width], pixels[-1]]
+        transparent_corners = all(pixel[3] <= 12 for pixel in corners)
+        transparent_ratio = sum(pixel[3] <= 12 for pixel in pixels) / len(pixels)
+        return "rgba" if transparent_corners and transparent_ratio > 0.18 else "magenta"
     corners = [arr[0, 0], arr[0, -1], arr[-1, 0], arr[-1, -1]]
     if all(int(c[3]) <= 12 for c in corners) and float((arr[..., 3] <= 12).mean()) > 0.18:
         return "rgba"
@@ -69,8 +79,101 @@ def extract_foreground_mask_and_clean(
     clear_interior_magenta: bool = True,
     flood_start_thresh: float = 0.26,
     flood_step_thresh: float = 0.20,
-) -> tuple[np.ndarray, np.ndarray]:
+) -> tuple[Any, Any]:
     """Clean RGBA or #FF00FF chroma-key raw render and return (rgba_u8, fg_mask)."""
+    if np is None:
+        image = arr.convert("RGBA")
+        width, height = image.size
+        pixels = list(image.getdata())
+        mode = detect_background_mode(image)
+        if mode == "rgba":
+            cleaned = [((0, 0, 0, 0) if pixel[3] <= 10 else pixel) for pixel in pixels]
+            result = Image.new("RGBA", image.size)
+            result.putdata(cleaned)
+            return result, [pixel[3] >= 25 for pixel in cleaned]
+
+        def magenta_strength(pixel: tuple[int, int, int, int]) -> float:
+            red, green, blue = (channel / 255.0 for channel in pixel[:3])
+            return max(0.0, min(red, blue) - green)
+
+        background = bytearray(width * height)
+        queue: deque[tuple[int, int]] = deque()
+        for x in range(width):
+            for y in (0, height - 1):
+                index = y * width + x
+                if magenta_strength(pixels[index]) > flood_start_thresh and not background[index]:
+                    background[index] = 1
+                    queue.append((x, y))
+        for y in range(height):
+            for x in (0, width - 1):
+                index = y * width + x
+                if magenta_strength(pixels[index]) > flood_start_thresh and not background[index]:
+                    background[index] = 1
+                    queue.append((x, y))
+        while queue:
+            x, y = queue.popleft()
+            for nx, ny in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)):
+                if 0 <= nx < width and 0 <= ny < height:
+                    index = ny * width + nx
+                    if not background[index] and magenta_strength(pixels[index]) > flood_step_thresh:
+                        background[index] = 1
+                        queue.append((nx, ny))
+
+        if clear_interior_magenta:
+            for index, pixel in enumerate(pixels):
+                red, green, blue = (channel / 255.0 for channel in pixel[:3])
+                if red > 0.72 and blue > 0.72 and green < 0.28 and abs(red - blue) < 0.22:
+                    background[index] = 1
+
+        distance = [4] * (width * height)
+        queue.clear()
+        for index, is_background in enumerate(background):
+            if is_background:
+                distance[index] = 0
+                queue.append((index % width, index // width))
+        while queue:
+            x, y = queue.popleft()
+            index = y * width + x
+            current = distance[index]
+            if current >= 3:
+                continue
+            for nx, ny in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)):
+                if 0 <= nx < width and 0 <= ny < height:
+                    neighbor = ny * width + nx
+                    if distance[neighbor] > current + 1:
+                        distance[neighbor] = current + 1
+                        queue.append((nx, ny))
+
+        output_pixels: list[tuple[int, int, int, int]] = []
+        foreground: list[bool] = []
+        for index, pixel in enumerate(pixels):
+            red, green, blue = (channel / 255.0 for channel in pixel[:3])
+            alpha = 0.0 if background[index] else 1.0
+            if distance[index] in (1, 2):
+                strength = magenta_strength(pixel)
+                t = min(1.0, max(0.0, (strength - 0.05) / 0.22))
+                smooth = t * t * (3.0 - 2.0 * t)
+                alpha = (1.0 - smooth) * (0.85 if distance[index] == 1 else 0.96)
+            if distance[index] in (1, 2, 3):
+                safe_alpha = max(alpha, 0.25)
+                background_weight = 1.0 - alpha
+                red = min(1.0, max(0.0, (red - background_weight * 0.94) / safe_alpha))
+                blue = min(1.0, max(0.0, (blue - background_weight * 0.94) / safe_alpha))
+                spill = max(0.0, min(red, blue) - green)
+                red = max(0.0, red - spill * 1.08)
+                blue = max(0.0, blue - spill * 1.08)
+            alpha_byte = min(255, max(0, int(alpha * 255.0)))
+            if alpha_byte <= 10:
+                alpha_byte = 0
+            if alpha_byte == 0:
+                output_pixels.append((0, 0, 0, 0))
+            else:
+                output_pixels.append((int(red * 255), int(green * 255), int(blue * 255), alpha_byte))
+            foreground.append(alpha_byte >= 25)
+        result = Image.new("RGBA", image.size)
+        result.putdata(output_pixels)
+        return result, foreground
+
     mode = detect_background_mode(arr)
     if mode == "rgba":
         out = arr.copy()
@@ -162,6 +265,62 @@ def extract_foreground_mask_and_clean(
 
 def defringe_cutout_edge(im: Image.Image, trim_px: int = 1) -> Image.Image:
     """Remove 1-2px magenta/purple outer fringe and clamp stray alpha <= 10 to 0."""
+    if np is None:
+        image = im.convert("RGBA")
+        width, height = image.size
+        pixels = list(image.getdata())
+        alpha = [pixel[3] for pixel in pixels]
+        opaque = [value >= 220 for value in alpha]
+        colors = [list(pixel[:3]) for pixel in pixels]
+        current_valid = opaque[:]
+        for _ in range(3):
+            next_valid = current_valid[:]
+            for dy, dx in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+                for y in range(height):
+                    for x in range(width):
+                        index = y * width + x
+                        if next_valid[index] or not (0 <= x + dx < width and 0 <= y + dy < height):
+                            continue
+                        source = (y + dy) * width + x + dx
+                        if current_valid[source]:
+                            colors[index] = colors[source][:]
+                            next_valid[index] = True
+            current_valid = next_valid
+        if trim_px > 0:
+            inner = [value >= 80 for value in alpha]
+            for _ in range(trim_px):
+                eroded = inner[:]
+                for y in range(height):
+                    for x in range(width):
+                        index = y * width + x
+                        if not inner[index]:
+                            eroded[index] = False
+                            continue
+                        for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+                            nx, ny = x + dx, y + dy
+                            if not (0 <= nx < width and 0 <= ny < height and inner[ny * width + nx]):
+                                eroded[index] = False
+                                break
+                for index, retained in enumerate(eroded):
+                    if not retained:
+                        alpha[index] = int(alpha[index] * 0.25)
+                        if alpha[index] < 28:
+                            alpha[index] = 0
+                inner = eroded
+        output = []
+        for index, color in enumerate(colors):
+            red, green, blue = color
+            if alpha[index] > 0 and not opaque[index]:
+                spill = max(0.0, min(red, blue) - green)
+                if spill > 10:
+                    red = max(0, int(red - spill * 1.15))
+                    blue = max(0, int(blue - spill * 1.15))
+            alpha_byte = 0 if alpha[index] <= 10 else alpha[index]
+            output.append((red, green, blue, alpha_byte) if alpha_byte else (0, 0, 0, 0))
+        result = Image.new("RGBA", image.size)
+        result.putdata(output)
+        return result
+
     arr = np.array(im.convert("RGBA")).astype(np.float32)
     a = arr[..., 3]
     h, w = a.shape
@@ -215,7 +374,53 @@ def defringe_cutout_edge(im: Image.Image, trim_px: int = 1) -> Image.Image:
     return Image.fromarray(out, "RGBA")
 
 
-def connected_components(fg: np.ndarray, min_area: int = 800) -> list[dict[str, Any]]:
+def connected_components(fg: Any, min_area: int = 800) -> list[dict[str, Any]]:
+    if np is None:
+        width, height = fg.size if isinstance(fg, Image.Image) else (None, None)
+        if width is None:
+            raise TypeError("Pillow foreground mask must be an image")
+        mask = list(fg.getdata())
+        visited = bytearray(width * height)
+        components = []
+        for start, active in enumerate(mask):
+            if not active or visited[start]:
+                continue
+            queue = deque([start])
+            visited[start] = 1
+            points = []
+            x0 = x1 = start % width
+            y0 = y1 = start // width
+            sum_x = sum_y = 0
+            while queue:
+                index = queue.popleft()
+                x, y = index % width, index // width
+                points.append(index)
+                sum_x += x
+                sum_y += y
+                x0, x1 = min(x0, x), max(x1, x)
+                y0, y1 = min(y0, y), max(y1, y)
+                for nx, ny in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)):
+                    if 0 <= nx < width and 0 <= ny < height:
+                        neighbor = ny * width + nx
+                        if mask[neighbor] and not visited[neighbor]:
+                            visited[neighbor] = 1
+                            queue.append(neighbor)
+            if len(points) >= min_area:
+                box_width, box_height = x1 - x0 + 1, y1 - y0 + 1
+                local_mask = bytearray(box_width * box_height)
+                for index in points:
+                    local_mask[(index // width - y0) * box_width + index % width - x0] = 1
+                components.append({
+                    "label": len(components) + 1,
+                    "bbox": [x0, y0, x1 + 1, y1 + 1],
+                    "w": box_width,
+                    "h": box_height,
+                    "area": len(points),
+                    "cx": sum_x / len(points),
+                    "cy": sum_y / len(points),
+                    "mask": (local_mask, box_width, box_height),
+                })
+        return components
     h, w = fg.shape
     labels = np.zeros((h, w), dtype=np.int32)
     comps: list[dict[str, Any]] = []
@@ -264,8 +469,32 @@ def connected_components(fg: np.ndarray, min_area: int = 800) -> list[dict[str, 
     return comps
 
 
-def crop_component(rgba: np.ndarray, comp: dict[str, Any], pad: int = 4) -> Image.Image:
+def crop_component(rgba: Any, comp: dict[str, Any], pad: int = 4) -> Image.Image:
     x0, y0, x1, y1 = comp["bbox"]
+    if np is None:
+        source = rgba.convert("RGBA")
+        sub_image = source.crop((x0, y0, x1, y1))
+        sub_pixels = list(sub_image.getdata())
+        mask, mask_width, mask_height = comp["mask"]
+        keep = bytearray(mask)
+        for dy in (-2, -1, 0, 1, 2):
+            for dx in (-2, -1, 0, 1, 2):
+                if dx == 0 and dy == 0:
+                    continue
+                for y in range(mask_height):
+                    for x in range(mask_width):
+                        nx, ny = x + dx, y + dy
+                        if 0 <= nx < mask_width and 0 <= ny < mask_height and mask[ny * mask_width + nx]:
+                            keep[y * mask_width + x] = 1
+        for index, retained in enumerate(keep):
+            if not retained:
+                sub_pixels[index] = (0, 0, 0, 0)
+        sub_image.putdata(sub_pixels)
+        if pad > 0:
+            padded = Image.new("RGBA", (sub_image.width + pad * 2, sub_image.height + pad * 2), (0, 0, 0, 0))
+            padded.paste(sub_image, (pad, pad))
+            return padded
+        return sub_image
     sub = rgba[y0:y1, x0:x1].copy()
     mask = comp["mask"]
     h, w = mask.shape
@@ -301,14 +530,20 @@ def extract_clean_cutout(
     normalize_square: tuple[int, int] | None = None,
 ) -> Image.Image:
     """Extract clean cutout from `#FF00FF` or RGBA image with tight transparent margin."""
-    raw = np.array(Image.open(src_path).convert("RGBA"))
+    raw_image = Image.open(src_path).convert("RGBA")
+    raw = raw_image if np is None else np.array(raw_image)
     rgba, fg = extract_foreground_mask_and_clean(
         raw,
         clear_interior_magenta=clear_interior_magenta,
         flood_start_thresh=flood_start_thresh,
         flood_step_thresh=flood_step_thresh,
     )
-    comps = connected_components(fg, min_area=min_area)
+    if np is None:
+        fg_image = Image.new("L", raw_image.size)
+        fg_image.putdata([255 if active else 0 for active in fg])
+        comps = connected_components(fg_image, min_area=min_area)
+    else:
+        comps = connected_components(fg, min_area=min_area)
     if not comps:
         raise ValueError(f"未检测到有效前景主体: {src_path}")
     if keep_all_components:
@@ -316,32 +551,60 @@ def extract_clean_cutout(
         y0 = min(c["bbox"][1] for c in comps)
         x1 = max(c["bbox"][2] for c in comps)
         y1 = max(c["bbox"][3] for c in comps)
-        keep_global = np.zeros_like(fg)
+        if np is None:
+            keep_global = bytearray(raw_image.width * raw_image.height)
+        else:
+            keep_global = np.zeros_like(fg)
         for c in comps:
             bx0, by0, bx1, by1 = c["bbox"]
-            keep_global[by0:by1, bx0:bx1] |= c["mask"]
-        cleaned_rgba = rgba.copy()
+            if np is None:
+                mask, mask_width, _ = c["mask"]
+                for y in range(by1 - by0):
+                    for x in range(bx1 - bx0):
+                        if mask[y * mask_width + x]:
+                            keep_global[(by0 + y) * raw_image.width + bx0 + x] = 1
+            else:
+                keep_global[by0:by1, bx0:bx1] |= c["mask"]
+        cleaned_rgba = rgba.copy() if np is not None else list(rgba.getdata())
         # 2px dilation around valid components
-        dil = keep_global.copy()
-        h_g, w_g = dil.shape
-        for dy in (-2, -1, 0, 1, 2):
-            for dx in (-2, -1, 0, 1, 2):
-                sy0, sy1 = max(0, -dy), min(h_g, h_g - dy)
-                sx0, sx1 = max(0, -dx), min(w_g, w_g - dx)
-                dy0, dx0 = max(0, dy), max(0, dx)
-                dil[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)] |= keep_global[sy0:sy1, sx0:sx1]
-        cleaned_rgba[~dil] = 0
-        cropped = Image.fromarray(cleaned_rgba[y0:y1, x0:x1], "RGBA")
+        if np is None:
+            dil = bytearray(keep_global)
+            for y in range(raw_image.height):
+                for x in range(raw_image.width):
+                    if keep_global[y * raw_image.width + x]:
+                        for dy in range(-2, 3):
+                            for dx in range(-2, 3):
+                                nx, ny = x + dx, y + dy
+                                if 0 <= nx < raw_image.width and 0 <= ny < raw_image.height:
+                                    dil[ny * raw_image.width + nx] = 1
+            cleaned_image = Image.new("RGBA", raw_image.size)
+            cleaned_image.putdata([pixel if dil[i] else (0, 0, 0, 0) for i, pixel in enumerate(cleaned_rgba)])
+            cropped = cleaned_image.crop((x0, y0, x1, y1))
+        else:
+            dil = keep_global.copy()
+            h_g, w_g = dil.shape
+            for dy in (-2, -1, 0, 1, 2):
+                for dx in (-2, -1, 0, 1, 2):
+                    sy0, sy1 = max(0, -dy), min(h_g, h_g - dy)
+                    sx0, sx1 = max(0, -dx), min(w_g, w_g - dx)
+                    dy0, dx0 = max(0, dy), max(0, dx)
+                    dil[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)] |= keep_global[sy0:sy1, sx0:sx1]
+            cleaned_rgba[~dil] = 0
+            cropped = Image.fromarray(cleaned_rgba[y0:y1, x0:x1], "RGBA")
     else:
         comp = max(comps, key=lambda c: c["area"])
         cropped = crop_component(rgba, comp, pad=4)
 
     defringed = defringe_cutout_edge(cropped, trim_px=trim_px)
-    arr = np.array(defringed)
-    ys, xs = np.where(arr[..., 3] >= 25)
-    if len(xs) == 0:
+    if np is None:
+        bbox = defringed.getchannel("A").point(lambda alpha: 255 if alpha >= 25 else 0).getbbox()
+    else:
+        arr = np.array(defringed)
+        ys, xs = np.where(arr[..., 3] >= 25)
+        bbox = (int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1) if len(xs) else None
+    if bbox is None:
         raise ValueError(f"去紫边后无可见像素: {src_path}")
-    tight = defringed.crop((int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1))
+    tight = defringed.crop(bbox)
 
     if normalize_square is not None:
         canvas_size, target_span = normalize_square
@@ -367,6 +630,10 @@ def extract_clean_cutout(
 
 
 def clamp_stray_alpha(im: Image.Image) -> Image.Image:
+    if np is None:
+        result = im.convert("RGBA").copy()
+        result.putdata([(0, 0, 0, 0) if pixel[3] <= 10 else pixel for pixel in result.getdata()])
+        return result
     arr = np.array(im.convert("RGBA"))
     low = arr[..., 3] <= 10
     arr[low] = 0
@@ -375,6 +642,28 @@ def clamp_stray_alpha(im: Image.Image) -> Image.Image:
 
 def measure_alpha(im_or_path: Image.Image | Path) -> dict[str, Any]:
     im = Image.open(im_or_path).convert("RGBA") if isinstance(im_or_path, Path) else im_or_path.convert("RGBA")
+    if np is None:
+        width, height = im.size
+        pixels = list(im.getdata())
+        alpha = [pixel[3] for pixel in pixels]
+        corners = [alpha[0], alpha[width - 1], alpha[-width], alpha[-1]]
+        visible = [index for index, value in enumerate(alpha) if value >= 25]
+        bbox = [min(index % width for index in visible), min(index // width for index in visible), max(index % width for index in visible) + 1, max(index // width for index in visible) + 1] if visible else None
+        total = max(1, width * height)
+        transparent = sum(value == 0 for value in alpha)
+        opaque = sum(value >= 250 for value in alpha)
+        translucent = sum(25 <= value < 250 for value in alpha)
+        stray = sum(1 <= value <= 10 for value in alpha)
+        semi_bright = sum(11 <= pixel[3] < 220 and sum(pixel[:3]) > 660 for pixel in pixels)
+        return {
+            "image_size": [width, height], "corners": corners,
+            "visible_bbox_alpha_ge_25": bbox,
+            "transparent_ratio": round(transparent / total, 4),
+            "opaque_ratio": round(opaque / total, 4),
+            "translucent_ratio": round(translucent / total, 4),
+            "stray_1_10": stray, "semi_bright_pixels": semi_bright,
+            "is_cutout": all(value < 24 for value in corners) and transparent / total > 0.02 and bool(bbox),
+        }
     arr = np.array(im)
     h, w, _ = arr.shape
     a = arr[..., 3]
@@ -433,15 +722,17 @@ def render_three_backgrounds_jpg(
         y0 = header_h + r_idx * row_h
         rgba = im.convert("RGBA")
         # Crop to visible bbox with modest pad so detail is large and crisp
-        arr = np.array(rgba)
-        ys, xs = np.where(arr[..., 3] >= 20)
-        if len(xs):
+        if np is None:
+            bbox = rgba.getchannel("A").point(lambda alpha: 255 if alpha >= 20 else 0).getbbox()
+        else:
+            arr = np.array(rgba)
+            ys, xs = np.where(arr[..., 3] >= 20)
+            bbox = (int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1) if len(xs) else None
+        if bbox:
             pad = 10
             box = (
-                max(0, int(xs.min()) - pad),
-                max(0, int(ys.min()) - pad),
-                min(rgba.width, int(xs.max()) + 1 + pad),
-                min(rgba.height, int(ys.max()) + 1 + pad),
+                max(0, bbox[0] - pad), max(0, bbox[1] - pad),
+                min(rgba.width, bbox[2] + pad), min(rgba.height, bbox[3] + pad),
             )
             rgba = rgba.crop(box)
 
