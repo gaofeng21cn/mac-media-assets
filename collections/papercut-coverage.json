@@ -1186,29 +1186,6 @@
             "ent_eye_dental",
             "pediatrics"
           ]
-        },
-        {
-          "id": "emergency_phone_card",
-          "title": "紧急呼救话筒与无字急救信息卡剪纸件",
-          "priority": "P0",
-          "target_source_ids": [
-            "emergency_phone_card_papercut_v1"
-          ],
-          "status": "covered",
-          "current_source_ids": [
-            "emergency_phone_card_papercut_v1"
-          ],
-          "current_asset_ids": [
-            "paper:emergency_phone_card_papercut_v1@9d43cc1bd1f0389485f1"
-          ],
-          "wave": "E3B",
-          "pack_tier": "papercut-core",
-          "medical_systems": [
-            "cardiovascular",
-            "respiratory_allergy",
-            "ortho_rheum",
-            "pediatrics"
-          ]
         }
       ]
     },
@@ -2013,7 +1990,7 @@
     },
     "mechanism_micro_symbols": {
       "label": "病理机制与微观符号微件",
-      "category": "pathology",
+      "category": "mechanism",
       "priority": "P0",
       "slots": [
         {
@@ -2323,6 +2300,36 @@
           ]
         }
       ]
+    },
+    "triage_and_emergency_maps": {
+      "label": "体表分区与急诊分诊视觉卡",
+      "category": "triage_maps",
+      "priority": "P0",
+      "slots": [
+        {
+          "id": "emergency_phone_card",
+          "title": "紧急呼救话筒与无字急救信息卡剪纸件",
+          "priority": "P0",
+          "target_source_ids": [
+            "emergency_phone_card_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "emergency_phone_card_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:emergency_phone_card_papercut_v1@9d43cc1bd1f0389485f1"
+          ],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular",
+            "respiratory_allergy",
+            "ortho_rheum",
+            "pediatrics"
+          ]
+        }
+      ]
     }
   },
   "summary": {
@@ -2342,8 +2349,8 @@
         "pending_slots": 0
       },
       "lifestyle_and_documents": {
-        "total_slots": 24,
-        "covered_slots": 24,
+        "total_slots": 23,
+        "covered_slots": 23,
         "pending_slots": 0
       },
       "public_puppet_rigs": {
@@ -2359,6 +2366,11 @@
       "mechanism_micro_symbols": {
         "total_slots": 14,
         "covered_slots": 14,
+        "pending_slots": 0
+      },
+      "triage_and_emergency_maps": {
+        "total_slots": 1,
+        "covered_slots": 1,
         "pending_slots": 0
       }
     }

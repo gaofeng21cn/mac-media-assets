@@ -164,6 +164,8 @@ def main() -> int:
                 errors.append(f"invalid_or_missing_category:{rid}:{cat}")
             if row_disc.get("category") not in valid_categories:
                 errors.append(f"catalog_row_invalid_category:{rid}:{row_disc.get('category')}")
+            elif row_disc["category"] != cat:
+                errors.append(f"catalog_discovery_category_mismatch:{rid}:{row_disc['category']}!={cat}")
             if not eff_styles or not row_styles:
                 errors.append(f"missing_explicit_style:{rid}")
             elif ("papercut_theatre" in eff_styles and "paper_collage" in eff_styles) or (

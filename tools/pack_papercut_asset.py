@@ -1045,7 +1045,7 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> d
     taxonomy = json.loads((root / "collections/taxonomy.json").read_text(encoding="utf-8"))
     valid_categories = {c["id"] for c in taxonomy.get("categories", [])}
     if discovery.get("category") not in valid_categories:
-        raise ValueError(f"{identifier}: discovery.category={discovery.get('category')} 不在 15 个标准分类中")
+        raise ValueError(f"{identifier}: discovery.category={discovery.get('category')} 不在 {len(valid_categories)} 个标准分类中")
 
     with tempfile.TemporaryDirectory(prefix=f"papercut-{identifier}-") as tmp:
         stage_dir = Path(tmp)

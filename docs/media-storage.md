@@ -10,7 +10,7 @@
 | 默认目录包 | 全量索引、来源和审核记录、工具、轻量代码组件 | 日常按主题选择素材 |
 | 按主题预取 | 目录包加选中分类、查询或精确版本的媒体缓存 | 外出、离线制作、固定系列 |
 | 离线完整版 | 全部登记媒体、全量索引、来源与审核记录、工具 | 无网制作与完整离线使用 |
-| 剪纸百科包 | 完整目录与工具、纸剧场记录及全部剪纸素材载荷，不含老版拼贴 | `materialize_package.py --profile papercut --export <新目录>` |
+| 剪纸百科包 | 完整目录与工具、纸剧场记录及运行时剪纸素材 | `materialize_package.py --profile papercut --export <新目录>` |
 | 剪纸工作室包 | 剪纸百科包与公共配乐、事件拟音载荷 | `materialize_package.py --profile papercut-studio --export <新目录>` |
 
 所有 MAC 标准安装入口默认依赖轻量目录包；OPL App Full 也集成这份小核心。软件中心在同一素材库详情中提供“安装离线完整版”，先准备轻量核心，再由本库 owner 安装完整媒体。它沿用同一个 Package identity，不另建产品条目。此入口由 Framework、Studio 与本库版本合同协同交付。

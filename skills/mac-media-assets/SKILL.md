@@ -47,6 +47,10 @@ python3 tools/query_assets.py --kind audio --author-id <当前作者档案ID> --
 
 ## 按对象、用途和动作发现
 
+百科目录包含 17 个标准分类，包括 `mechanism`（微观机制与症状符号）和 `triage_maps`（体表分区与急诊分诊卡）。默认安装 `catalog` 轻量包，使用 `python3 tools/media_store.py fetch --pack papercut` 预取运行时剪纸。按分类、关键词、专科或分包批量取用时，默认下载 0 MB 旧版拼贴并跳过开发审看样张。批量获取样张可加 `--include-samples`，按精确 `--id` 取用时默认保留完整文件。取用旧版归档需明确指定 `--include-legacy`、`--pack legacy-collage` 或 `--style paper_collage`。
+
+将已选定的新剪纸沉淀到公共百科时，在 Med Auto Cast 工作台运行 `python3 scripts/media_asset_library.py precipitate --workspace . --spec <清单.json>`。该命令按百科学科与分类打包、生成三底色质检卡并校验目录。加 `--project <单集工程>` 可同时登记精确版本。作者私有形象存放于 `profiles/authors/`。
+
 `query_assets.py --category 配乐 --query 探索 --json` 以中文别名发现情绪配乐；`--action 翻页 --story-role 记录随访` 按可执行动作与叙事用途筛选；`--collection door` 返回组合内精确原件。优先搜索名称、别名、标签与用途；需要追溯才启用 `--include-provenance`，避免来源文本污染物件搜索。标签欠项不限制标题发现，也不限制新创。
 
 装配与事件集合见 `collections/assemblies.json`、`event-kits.json`；声音见 `audio.json`。通过库根本地HTTP服务打开 `tools/preview-engine/index.html` 看可拖动时间轴的实际组合小样，`audio.html` 分别试听BGM/拟音、分轨和变体。复制组合使用MAC的 `use-collection`，保留精确成员、成功导入与欠项，不把多个物件烘焙成新合图。

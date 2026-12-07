@@ -12,6 +12,7 @@ from query_assets import all_catalog_rows
 PACKAGE_MANIFEST = 'opl-package.json'
 MANIFEST_COPY = 'contracts/opl_capability_package_manifest.json'
 OFFLINE_DIGEST = 'contracts/offline-content.json'
+RUNTIME_PROFILES = {'papercut', 'papercut-studio'}
 
 
 def read_package_manifest(root):
@@ -90,13 +91,12 @@ def package_paths(root=ROOT, profile='catalog', rows=None):
                  if profile in {'catalog', 'full'} or row['id'] in bundled_ids
                  or row['id'] in papercut_ids
                  or (profile == 'papercut-studio' and row['id'] in audio_ids))
-    paths.update(part['path'] for row in rows
+    runtime_ids = papercut_ids | (audio_ids if profile == 'papercut-studio' else set())
+    paths.update(part['path'] for row in rows for part in row['payload']
                  if profile == 'full'
-                 or (profile in {'papercut', 'papercut-studio'} and row['id'] in bundled_ids)
-                 or (profile in {'papercut', 'papercut-studio'} and row['id'] in papercut_ids)
-                 or (profile == 'papercut-studio' and row['id'] in audio_ids)
                  or (profile == 'catalog' and row['source_id'] in bundled)
-                 for part in row['payload'])
+                 or (profile in RUNTIME_PROFILES and (row['id'] in bundled_ids
+                     or (row['id'] in runtime_ids and part.get('role') != 'sample'))))
     evidence_refs = collection_docs_evidence_refs(root)
     icon = read(root / PACKAGE_MANIFEST)['identity'].get('icon')
     if icon:
@@ -185,7 +185,15 @@ def export(root, destination, profile='catalog', cache=None):
                and locate(root, part, cache) is None for part in row['payload']):
             missing_rows.append(row)
     if missing_rows:
-        fetch_media(root, missing_rows, cache)
+        bundled = set(storage(root).get('bundled_source_ids', []))
+        runtime = [row for row in missing_rows
+                   if profile in RUNTIME_PROFILES and row['source_id'] not in bundled]
+        runtime_row_ids = {row['id'] for row in runtime}
+        complete = [row for row in missing_rows if row['id'] not in runtime_row_ids]
+        if runtime:
+            fetch_media(root, runtime, cache, runtime_only=True)
+        if complete:
+            fetch_media(root, complete, cache)
     for optional in ['README.md', 'README.en.md', 'LICENSE', 'NOTICE']:
         if (root/optional).is_file():
             paths.append(optional)
