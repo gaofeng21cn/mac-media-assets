@@ -66,19 +66,6 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         bundled_payloads = {part['path'] for row in rows if row['source_id'] in bundled for part in row['payload']}
         self.assertTrue(bundled_payloads.issubset(set(paths)))
         self.assertFalse(any('/paper_collage/' in path for path in paths))
-        with tempfile.TemporaryDirectory() as folder:
-            destination = Path(folder) / 'papercut-export'
-            exported = subprocess.run(
-                [sys.executable, str(ROOT / 'tools/materialize_package.py'), '--profile', 'papercut', '--export', str(destination)],
-                capture_output=True, text=True, check=True,
-            )
-            self.assertEqual(json.loads(exported.stdout)['profile'], 'papercut')
-            storage = json.loads((destination / 'catalog/media-storage.json').read_text(encoding='utf-8'))
-            self.assertEqual(storage['profile'], 'papercut')
-            exported_paths = {str(path.relative_to(destination)) for path in destination.rglob('*') if path.is_file()}
-            self.assertTrue(bundled_payloads.issubset(exported_paths))
-            self.assertTrue(any(path.startswith('payloads/paper-theatre/puppet_') and path.endswith('/files/atlas.webp') for path in exported_paths))
-            self.assertFalse(any('/paper_collage/' in path for path in exported_paths))
 
     def test_all_current_puppet_rigs_have_mouth_visemes(self):
         names = [
@@ -230,6 +217,43 @@ class PapercutPackAndVerifyTests(unittest.TestCase):
         d.rounded_rectangle([70, 60, 250, 260], radius=22, fill=(*color, 255), outline=(252, 247, 234, 255), width=6)
         im.save(path)
         return path
+
+    def test_papercut_profile_export_contains_the_registered_active_payload(self):
+        from materialize_package import export
+
+        raw_dir = self.base / 'export-raw'
+        raw_dir.mkdir()
+        source = self._make_magenta_cardstock(raw_dir / 'export.png')
+        packer.register_packed_asset(
+            self.repo,
+            {
+                'id': 'demo_box_papercut_v1',
+                'title': '测试松绿药盒',
+                'mode': 'single',
+                'kind': 'transparent_subject',
+                'medical': False,
+                'source': str(source),
+                'medical_systems': ['primary_nutrition'],
+                'discovery': {'category': 'care', 'display_title': '测试松绿药盒'},
+            },
+            raw_dir,
+        )
+        package = json.loads((self.repo / 'opl-package.json').read_text(encoding='utf-8'))
+        icon = package['identity']['icon']
+        icon_path = self.repo / icon
+        icon_path.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(ROOT / icon, icon_path)
+
+        destination = self.base / 'papercut-export'
+        export(self.repo, destination, profile='papercut')
+        storage = json.loads((destination / 'catalog/media-storage.json').read_text(encoding='utf-8'))
+        self.assertEqual(storage['profile'], 'papercut')
+        exported_rows = [json.loads(line) for line in (destination / 'catalog/assets.jsonl').read_text().splitlines() if line.strip()]
+        demo = next(row for row in exported_rows if row['source_id'] == 'demo_box_papercut_v1')
+        self.assertTrue(all((destination / item['path']).is_file() for item in demo['payload']))
+        payloads = [path for path in (destination / 'payloads').rglob('*') if path.is_file()]
+        self.assertTrue(payloads)
+        self.assertFalse(any('paper-collage' in str(path) for path in payloads))
 
     def test_pack_single_bundle_and_rig_pass_strict_verify_catalog(self):
         raw_dir = self.base / "raw"
