@@ -1,0 +1,153 @@
+{
+  "schema": "animation_element/v1",
+  "id": "allergen_test_tray_papercut_v1",
+  "title": "过敏原点刺与IgE检测格板立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "过敏原检测点刺对照格板",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "dermatology",
+      "pediatrics"
+    ],
+    "objects": [
+      "过敏原检测板",
+      "皮肤点刺对照格"
+    ],
+    "topics": [
+      "严重过敏与检测避坑",
+      "食物不耐受鉴别",
+      "过敏性鼻炎查因"
+    ],
+    "aliases": [
+      "过敏原检测点刺对照格板",
+      "过敏原检测板",
+      "皮肤点刺对照格"
+    ],
+    "story_roles": [
+      "检查与监测道具"
+    ],
+    "actions": [
+      "展示检测格板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    484
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      496
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      484
+    ],
+    "transparent_ratio": 0.0749,
+    "opaque_ratio": 0.9251,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于严重过敏与检测避坑、食物不耐受鉴别、过敏性鼻炎查因相关医学科普场景，展示过敏原检测点刺对照格板的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "allergen_test_tray_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      484
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "229b16230b0a8f6ca1e984ff99186cc718fc33a236b54c6d719aeecee0fa81ee",
+      "bytes": 410166
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8832422fa2af8138eb5d4fa3b03e2512be83cb714672e1fd1dd4379543b0249f",
+      "bytes": 49389
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e22650ed3ab435fde0d2fbbb78b725ff098073218558b7bd08b4ba1039881da1",
+      "bytes": 1887
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:allergen_test_tray_papercut_v1@935f924e9221b726d413",
+    "source_record_sha256": "a7b47e6f70bc6f53434d48e7eefcc058fa442bff3c5ac52e4ec3fda2ccf6e039",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "300e792abd0ad2c792331ee768ff419c1442c70bfc9464ca0294650eb87b0d92",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 496,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7ffdbabed2cfce8606dc"
+}

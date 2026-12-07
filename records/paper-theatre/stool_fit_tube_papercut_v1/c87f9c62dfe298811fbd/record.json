@@ -1,0 +1,237 @@
+{
+  "schema": "animation_element/v1",
+  "id": "stool_fit_tube_papercut_v1",
+  "title": "居家便潜血FIT采样管与采样棒分体剪纸包",
+  "kind": "transparent_subject",
+  "entry": "files/fit_collection_tube.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "便潜血 FIT 采样管与采样棒分体包",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening",
+      "gi_hepatobiliary"
+    ],
+    "objects": [
+      "便潜血采样管",
+      "FIT试剂管",
+      "粪便采样棒"
+    ],
+    "topics": [
+      "结直肠癌居家初筛",
+      "消化道出血筛查"
+    ],
+    "aliases": [
+      "便潜血 FIT 采样管与采样棒分体包",
+      "便潜血采样管",
+      "FIT试剂管",
+      "粪便采样棒"
+    ],
+    "story_roles": [
+      "检查与监测道具"
+    ],
+    "actions": [
+      "展示采样管",
+      "展示采样棒"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    266,
+    748
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      278,
+      760
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      266,
+      748
+    ],
+    "transparent_ratio": 0.2358,
+    "opaque_ratio": 0.7482,
+    "translucent_ratio": 0.0154,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 506,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于结直肠癌居家初筛、消化道出血筛查相关医学科普场景，展示便潜血 FIT 采样管与采样棒分体包的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "fit_collection_tube",
+    "bundle_part_id": "fit_collection_tube",
+    "path": "files/fit_collection_tube.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      266,
+      748
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "fit_collection_tube",
+      "bundle_part_id": "fit_collection_tube",
+      "path": "files/fit_collection_tube.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        266,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "fit_sampling_wand",
+      "bundle_part_id": "fit_sampling_wand",
+      "path": "files/fit_sampling_wand.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        119,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 10.5,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "e159ac2832b0f54869183483e126407aaf1ae4810d567bb1a4056ea8116d2508",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "e159ac2832b0f54869183483e126407aaf1ae4810d567bb1a4056ea8116d2508",
+      "source_size": {
+        "width": 278,
+        "height": 760
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0158
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9842
+      },
+      "span_cm": 10.5,
+      "basis": "主部件像素高度 [12, 748] 对应设计高度 10.5cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "stool_fit_tube_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/fit_collection_tube.webp",
+      "role": "payload",
+      "sha256": "e159ac2832b0f54869183483e126407aaf1ae4810d567bb1a4056ea8116d2508",
+      "bytes": 196706
+    },
+    {
+      "path": "files/fit_sampling_wand.webp",
+      "role": "payload",
+      "sha256": "52b77931e1943e6b7b423bffb496b2a540fbfa8aa183a0bcc121e58949be9b3e",
+      "bytes": 51410
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c6e23e6af33252789775e3da9ca3988a674459ed16beae3a60420462fe02803f",
+      "bytes": 45996
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c5b09e9c04b7c2478aa7ab0a4d98cd987725c055f301f0bb2d8ee43dbeb0c906",
+      "bytes": 3214
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:stool_fit_tube_papercut_v1@9038e23f62e72fa5eacf",
+    "source_record_sha256": "60a76cfe7c9b16b6ef2eeb618dbebaad96bba93b4470738558939da9fee84f13",
+    "encodings": [
+      {
+        "path": "files/fit_collection_tube.png",
+        "encoded_path": "files/fit_collection_tube.webp",
+        "source_sha256": "b6387d8067e2c47b6cb9d7aeac6fc6d55b3f188ba58ec1cb6ec682dd67033480",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 278,
+        "height": 760,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/fit_sampling_wand.png",
+        "encoded_path": "files/fit_sampling_wand.webp",
+        "source_sha256": "83f3f096361f40c1d48037125cf4d81708903318a0e498ae2f5281f367e53335",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 131,
+        "height": 760,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c87f9c62dfe298811fbd"
+}

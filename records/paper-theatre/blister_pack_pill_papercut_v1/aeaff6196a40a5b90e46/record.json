@@ -1,0 +1,243 @@
+{
+  "schema": "animation_element/v1",
+  "id": "blister_pack_pill_papercut_v1",
+  "title": "铝塑泡罩药板与单粒胶囊分体剪纸包",
+  "kind": "transparent_subject",
+  "entry": "files/blister_sheet.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "铝塑泡罩药板与独立单粒药片分体包",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "primary_nutrition",
+      "cardiovascular",
+      "endocrine_metabolic",
+      "neuro_sleep_mental"
+    ],
+    "objects": [
+      "铝塑药板",
+      "泡罩板",
+      "胶囊",
+      "口服药"
+    ],
+    "topics": [
+      "规范服药",
+      "家庭药箱",
+      "止痛药防坑",
+      "抗生素安全"
+    ],
+    "aliases": [
+      "铝塑泡罩药板与独立单粒药片分体包",
+      "铝塑药板",
+      "泡罩板",
+      "胶囊",
+      "口服药"
+    ],
+    "story_roles": [
+      "给药与急救道具"
+    ],
+    "actions": [
+      "取出胶囊",
+      "展示胶囊"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    643,
+    748
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      655,
+      760
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      643,
+      748
+    ],
+    "transparent_ratio": 0.0671,
+    "opaque_ratio": 0.9329,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于规范服药、家庭药箱、止痛药防坑、抗生素安全相关医学科普场景，展示铝塑泡罩药板与独立单粒药片分体包的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "blister_sheet",
+    "bundle_part_id": "blister_sheet",
+    "path": "files/blister_sheet.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      643,
+      748
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "blister_sheet",
+      "bundle_part_id": "blister_sheet",
+      "path": "files/blister_sheet.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        643,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "single_capsule",
+      "bundle_part_id": "single_capsule",
+      "path": "files/single_capsule.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        724,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 11.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "17489dc9bcf46b7bf0d6ade0bd69694f62ed86a5a5dc6d454a45987da26c2f29",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "17489dc9bcf46b7bf0d6ade0bd69694f62ed86a5a5dc6d454a45987da26c2f29",
+      "source_size": {
+        "width": 655,
+        "height": 760
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0158
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9842
+      },
+      "span_cm": 11.0,
+      "basis": "主部件像素高度 [12, 748] 对应设计高度 11.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "blister_pack_pill_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/blister_sheet.webp",
+      "role": "payload",
+      "sha256": "17489dc9bcf46b7bf0d6ade0bd69694f62ed86a5a5dc6d454a45987da26c2f29",
+      "bytes": 490076
+    },
+    {
+      "path": "files/single_capsule.webp",
+      "role": "payload",
+      "sha256": "a19dddec99f4d0e6c8d0332ce51c35fdb63a8686fa21f45be3258433b0ce5a8f",
+      "bytes": 393342
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8e0b85f61aa1763b4bb030dd60f05b2931439a284443973fb04c88dfc386acba",
+      "bytes": 91826
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ac01b6364772465a9c5b4483be61fc57b6b1ef5676776574db6a61f4d458ae3e",
+      "bytes": 3138
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:blister_pack_pill_papercut_v1@4810c4aab407892a72cf",
+    "source_record_sha256": "9b6a735020bc56b6529910d7e7e635c49d59a176ee034ed8f491e1db2025b7c9",
+    "encodings": [
+      {
+        "path": "files/blister_sheet.png",
+        "encoded_path": "files/blister_sheet.webp",
+        "source_sha256": "ffab412c98e63297443b5d12147f1c1921af6a5948d819b6b4c12cf3ae989316",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 655,
+        "height": 760,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/single_capsule.png",
+        "encoded_path": "files/single_capsule.webp",
+        "source_sha256": "3f10e7cf1a427c68a3c174ffd2b2d7b180dc476339af7fce28bb6d4e2f2d77c2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 736,
+        "height": 760,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "aeaff6196a40a5b90e46"
+}

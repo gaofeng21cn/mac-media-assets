@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "nebulizer_mask_papercut_v1",
+  "title": "雾化吸入面罩与雾化杯立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "家用雾化面罩与药液杯",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "pediatrics"
+    ],
+    "objects": [
+      "雾化面罩",
+      "雾化杯",
+      "雾化器"
+    ],
+    "topics": [
+      "儿童急症",
+      "哮喘急性期",
+      "呼吸道护理"
+    ],
+    "aliases": [
+      "家用雾化面罩与药液杯",
+      "雾化面罩",
+      "雾化杯",
+      "雾化器"
+    ],
+    "story_roles": [
+      "给药与急救道具"
+    ],
+    "actions": [
+      "展示雾化组件"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    434,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      446,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      434,
+      848
+    ],
+    "transparent_ratio": 0.5059,
+    "opaque_ratio": 0.4832,
+    "translucent_ratio": 0.0099,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2098,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于儿童急症、哮喘急性期、呼吸道护理相关医学科普场景，展示家用雾化面罩与药液杯的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "nebulizer_mask_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      434,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "07ed0b80bfa04263871c0c913212187469995f473b7b4ab7da14c16deeef818d",
+      "bytes": 276590
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9d3810bb7880df82011673c2d763c8dab7ed8180b0f08767bb5fbd8427df012c",
+      "bytes": 38335
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "781d3bd2d1699c8a17fdfafe4c747f11b047cbf1924978bf40497919465b5672",
+      "bytes": 1871
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:nebulizer_mask_papercut_v1@8e504e2e232f68d4ce7d",
+    "source_record_sha256": "c2b4f0e0433f4abc184b16709698142bd50a49a7f783d70f1fe1c701c4516337",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "bf7009656ec22e6d791d3407767c5bd5efaa5edba6e56528fe1f55686f5ea490",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 446,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6959ee26c0e986b12158"
+}

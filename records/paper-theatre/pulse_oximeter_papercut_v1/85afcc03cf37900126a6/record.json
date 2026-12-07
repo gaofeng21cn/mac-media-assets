@@ -1,0 +1,155 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pulse_oximeter_papercut_v1",
+  "title": "指夹式脉搏血氧仪立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "指夹式脉搏血氧仪",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "respiratory_allergy",
+      "cardiovascular",
+      "pediatrics"
+    ],
+    "objects": [
+      "血氧仪",
+      "指夹血氧计",
+      "脉搏监测"
+    ],
+    "topics": [
+      "慢阻肺居家监测",
+      "流感重症预警",
+      "哮喘评估"
+    ],
+    "aliases": [
+      "指夹式脉搏血氧仪",
+      "血氧仪",
+      "指夹血氧计",
+      "脉搏监测"
+    ],
+    "story_roles": [
+      "检查与监测道具"
+    ],
+    "actions": [
+      "展示血氧仪读数区"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    800,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      812,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      800,
+      848
+    ],
+    "transparent_ratio": 0.2999,
+    "opaque_ratio": 0.6953,
+    "translucent_ratio": 0.0043,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 15,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于慢阻肺居家监测、流感重症预警、哮喘评估相关医学科普场景，展示指夹式脉搏血氧仪的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "pulse_oximeter_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      800,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2438c32617f8e61435bcb5bc6cd7e8b8bb3634e44da115752f8a9cb3d6f4f253",
+      "bytes": 741698
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "27c78ab722df085a73c8eabe667d93e790d7332fabf31253a16f4f34f7991d26",
+      "bytes": 68522
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4e520ad238087233975a249506ea4b99b28daaef53bb084372892f4aa8e694b5",
+      "bytes": 1903
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pulse_oximeter_papercut_v1@2ebb06adbf90d8440292",
+    "source_record_sha256": "8097c4bb14e717cc511e28dc72c1b049c932e8b21cd890319696931bc4334e99",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0cba43dec0122bd97495041ccfa2d8ca3d6382f6dd3ab0c8072b8010700dcadc",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 812,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "85afcc03cf37900126a6"
+}

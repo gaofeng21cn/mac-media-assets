@@ -1,0 +1,238 @@
+{
+  "schema": "animation_element/v1",
+  "id": "inhaler_spacer_mask_papercut_v1",
+  "title": "气雾储雾罐腔体与面罩分体剪纸包",
+  "kind": "transparent_subject",
+  "entry": "files/spacer_chamber.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "哮喘储雾罐与贴合面罩分体包",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "pediatrics"
+    ],
+    "objects": [
+      "储雾罐",
+      "吸入辅助腔",
+      "儿童吸入面罩"
+    ],
+    "topics": [
+      "哮喘规范吸入",
+      "儿童哮喘",
+      "慢阻肺给药"
+    ],
+    "aliases": [
+      "哮喘储雾罐与贴合面罩分体包",
+      "储雾罐",
+      "吸入辅助腔",
+      "儿童吸入面罩"
+    ],
+    "story_roles": [
+      "给药与急救道具"
+    ],
+    "actions": [
+      "展示储雾罐",
+      "展示面罩接口"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    348,
+    748
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      360,
+      760
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      348,
+      748
+    ],
+    "transparent_ratio": 0.2279,
+    "opaque_ratio": 0.7606,
+    "translucent_ratio": 0.0103,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 581,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于哮喘规范吸入、儿童哮喘、慢阻肺给药相关医学科普场景，展示哮喘储雾罐与贴合面罩分体包的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "spacer_chamber",
+    "bundle_part_id": "spacer_chamber",
+    "path": "files/spacer_chamber.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      348,
+      748
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "spacer_chamber",
+      "bundle_part_id": "spacer_chamber",
+      "path": "files/spacer_chamber.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        348,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "spacer_mask",
+      "bundle_part_id": "spacer_mask",
+      "path": "files/spacer_mask.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        741,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 16.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "bf7a2faa445dd23ba54077f4e293193abb63d17894ca594f0c7de7a2e0421bdc",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "bf7a2faa445dd23ba54077f4e293193abb63d17894ca594f0c7de7a2e0421bdc",
+      "source_size": {
+        "width": 360,
+        "height": 760
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0158
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9842
+      },
+      "span_cm": 16.0,
+      "basis": "主部件像素高度 [12, 748] 对应设计高度 16.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "inhaler_spacer_mask_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/spacer_chamber.webp",
+      "role": "payload",
+      "sha256": "bf7a2faa445dd23ba54077f4e293193abb63d17894ca594f0c7de7a2e0421bdc",
+      "bytes": 314992
+    },
+    {
+      "path": "files/spacer_mask.webp",
+      "role": "payload",
+      "sha256": "0237134dfa6619f5fad9b309dbf733f184d61fdec9231742f440d57484cb28bf",
+      "bytes": 481030
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1c36a7d30707526d6552ba516d083b89628eb17ad30b37368a8d3eed01888452",
+      "bytes": 71004
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a9752e042a3029722265d93115fc2e2f05638a9897bc2df179fe43ec85539d95",
+      "bytes": 3253
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:inhaler_spacer_mask_papercut_v1@6efa85642258c0f24c82",
+    "source_record_sha256": "8bfcc1d80131b845002a496b140783b9f13f0cfdddfce8e0fd87b710037bbfc8",
+    "encodings": [
+      {
+        "path": "files/spacer_chamber.png",
+        "encoded_path": "files/spacer_chamber.webp",
+        "source_sha256": "f4b229ee36a3bd368474c76be741079c00eeb7ff50ead49440f0f4a95ce230e6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 360,
+        "height": 760,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/spacer_mask.png",
+        "encoded_path": "files/spacer_mask.webp",
+        "source_sha256": "4188725c8e17b4e659b5f0c2b7b5ecc52aef800c1611e47b0782ef94dbce6c16",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 753,
+        "height": 760,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "60b406744f6337e2eceb"
+}

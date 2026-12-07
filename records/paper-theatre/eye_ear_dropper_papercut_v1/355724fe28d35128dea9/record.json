@@ -1,0 +1,155 @@
+{
+  "schema": "animation_element/v1",
+  "id": "eye_ear_dropper_papercut_v1",
+  "title": "无品牌滴眼液小瓶立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "滴眼液/滴鼻滴耳小瓶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "pediatrics",
+      "respiratory_allergy"
+    ],
+    "objects": [
+      "滴眼液",
+      "眼药水",
+      "滴耳液"
+    ],
+    "topics": [
+      "儿童近视防控",
+      "干眼与结膜炎",
+      "五官高频护理"
+    ],
+    "aliases": [
+      "滴眼液/滴鼻滴耳小瓶",
+      "滴眼液",
+      "眼药水",
+      "滴耳液"
+    ],
+    "story_roles": [
+      "给药与急救道具"
+    ],
+    "actions": [
+      "展示纱布层"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    358,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      370,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      358,
+      848
+    ],
+    "transparent_ratio": 0.3088,
+    "opaque_ratio": 0.6834,
+    "translucent_ratio": 0.0072,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 609,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于儿童近视防控、干眼与结膜炎、五官高频护理相关医学科普场景，展示滴眼液/滴鼻滴耳小瓶的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "eye_ear_dropper_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      358,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "257033a9048c161fbed7b2c17e4ce973371c44e75cc65acdbdec0a065f3b2ef1",
+      "bytes": 321118
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a7711ac18f8f659eb7022f0f01f277b79bfe5560b70728b8403b9e10b6612fcc",
+      "bytes": 35882
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "24565f8f848b6e250da09c5bb25c5f753cfd34aa99216b81d982adc43de62118",
+      "bytes": 1876
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:eye_ear_dropper_papercut_v1@4c09dc2609ebf763b085",
+    "source_record_sha256": "6f2d9d9316100a374ab6d97a2c54d149050d26b26744f6939c47cfecc54adca2",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "667818a18cf660ef0ce40739525a32be5c830d2f18c4779d943ec661b80205bc",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 370,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "355724fe28d35128dea9"
+}

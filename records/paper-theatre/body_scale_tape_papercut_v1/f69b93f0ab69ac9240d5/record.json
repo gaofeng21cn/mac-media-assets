@@ -1,0 +1,243 @@
+{
+  "schema": "animation_element/v1",
+  "id": "body_scale_tape_papercut_v1",
+  "title": "家用体重体脂秤与腰围软卷尺分体剪纸包",
+  "kind": "transparent_subject",
+  "entry": "files/body_scale.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "家用体重秤与腰围软尺分体包",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "cardiovascular",
+      "pediatrics",
+      "primary_nutrition"
+    ],
+    "objects": [
+      "体重秤",
+      "体脂秤",
+      "软卷尺",
+      "腰围尺"
+    ],
+    "topics": [
+      "科学减重",
+      "儿童生长体重监测",
+      "心衰水肿每日称重",
+      "腹型肥胖评估"
+    ],
+    "aliases": [
+      "家用体重秤与腰围软尺分体包",
+      "体重秤",
+      "体脂秤",
+      "软卷尺",
+      "腰围尺"
+    ],
+    "story_roles": [
+      "检查与监测道具"
+    ],
+    "actions": [
+      "展示体重秤指针",
+      "展示腰围刻度"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    748,
+    640
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      760,
+      652
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      748,
+      640
+    ],
+    "transparent_ratio": 0.276,
+    "opaque_ratio": 0.7178,
+    "translucent_ratio": 0.0056,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 658,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于科学减重、儿童生长体重监测、心衰水肿每日称重、腹型肥胖评估相关医学科普场景，展示家用体重秤与腰围软尺分体包的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "body_scale",
+    "bundle_part_id": "body_scale",
+    "path": "files/body_scale.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      748,
+      640
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "body_scale",
+      "bundle_part_id": "body_scale",
+      "path": "files/body_scale.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        640
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "waist_measuring_tape",
+      "bundle_part_id": "waist_measuring_tape",
+      "path": "files/waist_measuring_tape.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        509
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 30.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "27cc3e8bea63cf774930b5217dc708c1eabea9bcf3c18f7f28ef744b11d9f202",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "27cc3e8bea63cf774930b5217dc708c1eabea9bcf3c18f7f28ef744b11d9f202",
+      "source_size": {
+        "width": 760,
+        "height": 652
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0184
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9816
+      },
+      "span_cm": 30.0,
+      "basis": "主部件像素高度 [12, 640] 对应设计高度 30.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "body_scale_tape_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/body_scale.webp",
+      "role": "payload",
+      "sha256": "27cc3e8bea63cf774930b5217dc708c1eabea9bcf3c18f7f28ef744b11d9f202",
+      "bytes": 434790
+    },
+    {
+      "path": "files/waist_measuring_tape.webp",
+      "role": "payload",
+      "sha256": "80ddee582e9cd20ba6164822a4cf4e07de5887fdf4bf85083687e97ddfd1a70e",
+      "bytes": 356322
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "08556510a456ef5f66360d131f99577e1383c11d1456ccde5175081d4b6d2e3b",
+      "bytes": 99807
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7bea6daab2d4c0b6efe9e400807c38b8eac7156e1e8b24f4240172cbef3ba6b8",
+      "bytes": 3183
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:body_scale_tape_papercut_v1@d327bdf4cf6bd158bde8",
+    "source_record_sha256": "fa629d7e6373f60af06989802a96b2f8a03dc9dbe65f9def901b8b1f25389655",
+    "encodings": [
+      {
+        "path": "files/body_scale.png",
+        "encoded_path": "files/body_scale.webp",
+        "source_sha256": "9f36fdd3683ceb36f75c226b9e128e7c1072d62ca94bddeda180050419839e78",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 652,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/waist_measuring_tape.png",
+        "encoded_path": "files/waist_measuring_tape.webp",
+        "source_sha256": "2efafc128fcd84e38ca31e900b66d8111835dfc9244f9b1957bce1c12ddbc4f9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 521,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f69b93f0ab69ac9240d5"
+}

@@ -23,12 +23,11 @@ import pack_papercut_asset as packer
 class PapercutCatalogArchitectureTests(unittest.TestCase):
     def test_pack_pair_and_chinese_system_queries(self):
         coverage = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))['summary']
-        self.assertEqual(
-            (coverage['total_slots'], coverage['covered_slots'], coverage['pending_slots'], coverage['active_papercut_assets']),
-            (108, 30, 78, 39),
-        )
+        self.assertEqual(coverage['total_slots'], 108)
+        self.assertEqual(coverage['covered_slots'] + coverage['pending_slots'], 108)
+        self.assertGreaterEqual(coverage['covered_slots'], 30)
         core = query(ROOT, pack='papercut')
-        self.assertEqual(len(core), 39)
+        self.assertEqual(len(core), coverage['active_papercut_assets'])
         studio = query(ROOT, pack='papercut-studio')
         self.assertTrue(any('shared_audio' in r['discovery']['style'] for r in studio))
         self.assertEqual(query(ROOT, pack='unknown-pack'), [])

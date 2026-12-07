@@ -1,0 +1,155 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cold_hot_pack_papercut_v1",
+  "title": "居家冷敷冰袋立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "物理冷敷冰袋/热敷理疗袋",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "pediatrics",
+      "neuro_sleep_mental"
+    ],
+    "objects": [
+      "冰袋",
+      "冷敷袋",
+      "理疗敷袋"
+    ],
+    "topics": [
+      "急性扭伤冷敷",
+      "运动损伤RICE",
+      "偏头痛舒缓"
+    ],
+    "aliases": [
+      "物理冷敷冰袋/热敷理疗袋",
+      "冰袋",
+      "冷敷袋",
+      "理疗敷袋"
+    ],
+    "story_roles": [
+      "给药与急救道具"
+    ],
+    "actions": [
+      "展示冷敷袋"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      832
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      820
+    ],
+    "transparent_ratio": 0.0559,
+    "opaque_ratio": 0.9441,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于急性扭伤冷敷、运动损伤RICE、偏头痛舒缓相关医学科普场景，展示物理冷敷冰袋/热敷理疗袋的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "cold_hot_pack_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1ed64db257ec7b3c9a11b3eb54a0820f7b7c3c234e46c89d500679bdd5cc0aaf",
+      "bytes": 825398
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5b2f345c3befac99484386b5ee2a4c142f99774d5951c6620ca80f1886d192cb",
+      "bytes": 76738
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "309a19a28d8e839fef4b8a24e5920515546a7f98ca9402e46b90d5eeae44ecf8",
+      "bytes": 1834
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cold_hot_pack_papercut_v1@9d321d42866a5f934f64",
+    "source_record_sha256": "19c053097fa9daf4d436b5149d742b9b3fe01383bd2f51bc2fac57e136a57aab",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "3ea051126962aaeca36d949aa58ec5acb255762e6abcecd9cb46f3bfae7a91e1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 832,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1e5965a8ee0e79d779ef"
+}

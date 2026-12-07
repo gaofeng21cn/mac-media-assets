@@ -1,0 +1,159 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ultrasound_probe_papercut_v1",
+  "title": "医用彩色超声探头立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "医用超声检查探头",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "obgyn_breast",
+      "gi_hepatobiliary",
+      "renal_urology",
+      "cardiovascular"
+    ],
+    "objects": [
+      "超声探头",
+      "B超探头",
+      "彩超检查"
+    ],
+    "topics": [
+      "甲状腺超声",
+      "乳腺超声",
+      "肝胆肾超声",
+      "妇产超声",
+      "颈动脉斑块筛查"
+    ],
+    "aliases": [
+      "医用超声检查探头",
+      "超声探头",
+      "B超探头",
+      "彩超检查"
+    ],
+    "story_roles": [
+      "检查与监测道具"
+    ],
+    "actions": [
+      "展示超声探头"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    632
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      644
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      632
+    ],
+    "transparent_ratio": 0.6573,
+    "opaque_ratio": 0.3361,
+    "translucent_ratio": 0.006,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 588,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于甲状腺超声、乳腺超声、肝胆肾超声、妇产超声、颈动脉斑块筛查相关医学科普场景，展示医用超声检查探头的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "ultrasound_probe_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      632
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3d0406e4f84b6b616c67e69e862d9ce4a83ef3cd67b3f63de17770d9535e2d55",
+      "bytes": 243902
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "556827a1d997337b357fbcae2ced24263b2bad7409b41e5442b50445729d73d1",
+      "bytes": 37510
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3cb3dfcf7d55a52bd96d5e48d4d76be1fa15024063293c4bd967b15e900a036b",
+      "bytes": 1869
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ultrasound_probe_papercut_v1@c82ec2fab7f82bd78679",
+    "source_record_sha256": "a9fcd6a2427ca416641105f1c5b25f36c5a17babef934fd9cfc8cb85dceda59b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6bfa6da99461d8b7c30e722473d43363d8f8730a7f8b024e81fe6635d8830b3c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 644,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0cf1f90489d04aa1922e"
+}

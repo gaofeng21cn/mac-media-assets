@@ -1,0 +1,240 @@
+{
+  "schema": "animation_element/v1",
+  "id": "wound_dressing_kit_papercut_v1",
+  "title": "无菌纱布敷料与急救创可贴分体剪纸包",
+  "kind": "transparent_subject",
+  "entry": "files/sterile_gauze_pad.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "无菌纱布敷料贴与创可贴分体包",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "ortho_rheum",
+      "dermatology",
+      "pediatrics",
+      "primary_nutrition"
+    ],
+    "objects": [
+      "无菌敷料",
+      "纱布贴",
+      "创可贴"
+    ],
+    "topics": [
+      "居家外伤急救",
+      "家庭药箱",
+      "伤口清洁包扎"
+    ],
+    "aliases": [
+      "无菌纱布敷料贴与创可贴分体包",
+      "无菌敷料",
+      "纱布贴",
+      "创可贴"
+    ],
+    "story_roles": [
+      "给药与急救道具"
+    ],
+    "actions": [
+      "展示创可贴",
+      "展示滴眼液瓶"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    748,
+    746
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      760,
+      758
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      748,
+      746
+    ],
+    "transparent_ratio": 0.0622,
+    "opaque_ratio": 0.9378,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于居家外伤急救、家庭药箱、伤口清洁包扎相关医学科普场景，展示无菌纱布敷料贴与创可贴分体包的外观与部件关系。屏幕或刻度仅作场景示意。",
+  "asset": {
+    "asset_id": "sterile_gauze_pad",
+    "bundle_part_id": "sterile_gauze_pad",
+    "path": "files/sterile_gauze_pad.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      748,
+      746
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "sterile_gauze_pad",
+      "bundle_part_id": "sterile_gauze_pad",
+      "path": "files/sterile_gauze_pad.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        746
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "adhesive_bandage",
+      "bundle_part_id": "adhesive_bandage",
+      "path": "files/adhesive_bandage.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        294
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 10.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "d379f08f24fbc299c51516d022a3f034eca2654ffc5efa736ac0ef969b15ed26",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "d379f08f24fbc299c51516d022a3f034eca2654ffc5efa736ac0ef969b15ed26",
+      "source_size": {
+        "width": 760,
+        "height": 758
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0158
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9842
+      },
+      "span_cm": 10.0,
+      "basis": "主部件像素高度 [12, 746] 对应设计高度 10.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "wound_dressing_kit_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/sterile_gauze_pad.webp",
+      "role": "payload",
+      "sha256": "d379f08f24fbc299c51516d022a3f034eca2654ffc5efa736ac0ef969b15ed26",
+      "bytes": 625034
+    },
+    {
+      "path": "files/adhesive_bandage.webp",
+      "role": "payload",
+      "sha256": "4dc02a6e9eeea793221dd5fa692d8c66270f261af522f2d2555fe03371064ea3",
+      "bytes": 265742
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e34f467ece7a85ea8daefd2a94186af2eb0c0f2acc573b60749f6634a469c053",
+      "bytes": 88010
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "cfd018ad105c984ad88822356c455013297357852a771dff3faeb42152e49f0b",
+      "bytes": 3122
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:wound_dressing_kit_papercut_v1@bc28e7aa3731b0d45bcc",
+    "source_record_sha256": "45d8c75d12e9303d848ff7d4d9250987ea5c0beca9df4411f3619be4280bfc0a",
+    "encodings": [
+      {
+        "path": "files/sterile_gauze_pad.png",
+        "encoded_path": "files/sterile_gauze_pad.webp",
+        "source_sha256": "de2d56f20abc1cf86b87c6387c47117cdd938291ad3274c87b2188b7d00258f6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 758,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/adhesive_bandage.png",
+        "encoded_path": "files/adhesive_bandage.webp",
+        "source_sha256": "a9838e792e0973a246c688858fc420b8ca5cc46e55d31d6c5302f8cc6feee9d2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 306,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4b2b7d11b2305d1a47e9"
+}
