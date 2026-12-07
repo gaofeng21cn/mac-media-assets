@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "skin_barrier_intact_papercut_v1",
+  "title": "完整角质层砖墙脂质屏障立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "skin_barrier_pair",
+    "normal"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "完整角质层砖墙脂质屏障立体剪纸示意",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "respiratory_allergy",
+      "pediatrics"
+    ],
+    "pair_group_id": "skin_barrier_pair",
+    "state_role": "normal",
+    "aliases": [
+      "完整角质层砖墙脂质屏障立体剪纸示意",
+      "皮肤角质砖墙屏障切面：致密锁水砖墙 vs 脂质流失裂隙过敏发炎（1:1 对齐）",
+      "skin_barrier_intact_papercut_v1"
+    ],
+    "objects": [
+      "完整角质层砖墙脂质屏障立体剪纸示意"
+    ],
+    "topics": [
+      "皮肤角质砖墙屏障切面：致密锁水砖墙 vs 脂质流失裂隙过敏发炎（1:1 对齐）"
+    ],
+    "story_roles": [
+      "器官正常解剖基线示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    32,
+    736,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      32,
+      736,
+      736
+    ],
+    "transparent_ratio": 0.1597,
+    "opaque_ratio": 0.8403,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 skin_barrier_inflamed_papercut_v1 严格 1:1 外径对齐，用于湿疹、特应性皮炎与科学护肤科普中展示致密完整的角质层砖墙脂质锁水屏障。",
+  "asset": {
+    "asset_id": "skin_barrier_intact_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      32,
+      736,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "748af396298b37356568c91ef41574b72056a2b69c204708910442c4d35b4900",
+      "bytes": 539972
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c6c17c1f0b1009dc4f058f63a0c1ef0d544989081926549a67e4f856be68a335",
+      "bytes": 77777
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "fd4c65799b17d4947a7d266c3e35292bc75c0ef226915d9d8eae02a3ff91a8fe",
+      "bytes": 2337
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ca8134ff8bc694fa7cfe260b1e4ac8bc19812e84ce13b1c8e2b8f97807420444",
+      "bytes": 762
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:skin_barrier_intact_papercut_v1@959ef31066b10658a17d",
+    "source_record_sha256": "494b3769e148e444003d629093ebf83c650cf8f6cfc8fd70471f8e0e7c0870c0",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c368847a16b358b39ac28762eab34bcecabcea2db95e39baf104149fd77e98c8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c8978b3735acf9e58ce1"
+}

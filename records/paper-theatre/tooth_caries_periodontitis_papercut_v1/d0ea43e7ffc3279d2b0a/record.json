@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "tooth_caries_periodontitis_papercut_v1",
+  "title": "牙冠龋坏牙石堆积与牙龈退缩牙槽骨吸收立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "tooth_periodontal_pair",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "牙冠龋坏牙石堆积与牙龈退缩牙槽骨吸收立体剪纸示意",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "pediatrics"
+    ],
+    "pair_group_id": "tooth_periodontal_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "牙冠龋坏牙石堆积与牙龈退缩牙槽骨吸收立体剪纸示意",
+      "磨牙与牙周切面：饱满粉红牙龈完整釉质 vs 龋洞侵及牙本质与牙周萎缩（1:1 对齐）",
+      "tooth_caries_periodontitis_papercut_v1"
+    ],
+    "objects": [
+      "牙冠龋坏牙石堆积与牙龈退缩牙槽骨吸收立体剪纸示意"
+    ],
+    "topics": [
+      "磨牙与牙周切面：饱满粉红牙龈完整釉质 vs 龋洞侵及牙本质与牙周萎缩（1:1 对齐）"
+    ],
+    "story_roles": [
+      "病理改变1:1对照示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    109,
+    32,
+    659,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      109,
+      32,
+      659,
+      736
+    ],
+    "transparent_ratio": 0.3528,
+    "opaque_ratio": 0.6399,
+    "translucent_ratio": 0.0073,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1195,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 tooth_healthy_papercut_v1 严格 1:1 外框对齐，展示牙冠龋洞深入牙本质及牙颈部牙石刺激伴牙龈退缩、牙槽骨吸收示意。",
+  "asset": {
+    "asset_id": "tooth_caries_periodontitis_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      109,
+      32,
+      659,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "135f6c96f09b08a6b884ec89d1d078a23ffee220eaf0ea724cc5b068ab9d2d4d",
+      "bytes": 547066
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "83cfa30f1b867e1ba4734c981620f46e24a91b624ab9ce48d4718da3157815ee",
+      "bytes": 79142
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "978dba8f08247b1c75c94b9aee992b4cbd53907dafef00dda92146ef6fe591c5",
+      "bytes": 2395
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "29ebb29125cf5ec6eb464e1156b94fa64027f7b07a60e4be884f4ecbddf6f2db",
+      "bytes": 763
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:tooth_caries_periodontitis_papercut_v1@964d2fd2e7f0a9d6ffd2",
+    "source_record_sha256": "0ad1e122d61d364906b552a8bb005fbb28e1a82c274a90aaab3c6a2508c591d0",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "280042b72aa7c344cf8be008c40f55513ccff0d3bb6ba44d2d5b8ae19be4c195",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d0ea43e7ffc3279d2b0a"
+}

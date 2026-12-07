@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "uterus_pcos_cervix_papercut_v1",
+  "title": "卵巢周边多小卵泡排列与宫颈黏膜红斑对照立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "uterus_ovary_pair",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "卵巢周边多小卵泡排列与宫颈黏膜红斑对照立体剪纸示意",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "uterus_ovary_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "卵巢周边多小卵泡排列与宫颈黏膜红斑对照立体剪纸示意",
+      "子宫卵巢与宫颈冠状面：单优势卵泡正常内膜 vs 多囊卵泡串珠与宫颈转化区（1:1 对齐）",
+      "uterus_pcos_cervix_papercut_v1"
+    ],
+    "objects": [
+      "卵巢周边多小卵泡排列与宫颈黏膜红斑对照立体剪纸示意"
+    ],
+    "topics": [
+      "子宫卵巢与宫颈冠状面：单优势卵泡正常内膜 vs 多囊卵泡串珠与宫颈转化区（1:1 对齐）"
+    ],
+    "story_roles": [
+      "病理改变1:1对照示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    84,
+    736,
+    683
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      84,
+      736,
+      683
+    ],
+    "transparent_ratio": 0.4748,
+    "opaque_ratio": 0.5193,
+    "translucent_ratio": 0.0055,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 764,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 uterus_ovary_normal_papercut_v1 严格 1:1 外框对齐，展示卵巢周边多发小卵泡串珠样排列（PCOS 科普示意）与宫颈转化区对照。",
+  "asset": {
+    "asset_id": "uterus_pcos_cervix_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      84,
+      736,
+      683
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a442aca81d03ce7578c38eb060e9cb36b824de2d43f24c4ff2182261261177d9",
+      "bytes": 437212
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1732ed691f7e82831fcaba1c9f17c1ac4decf2d10700bf4e42ca61e3276da32e",
+      "bytes": 80929
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ea41c751a3b710a6eba5b921034f8cd5b057f3647abd50288184f72021fe9ea0",
+      "bytes": 2392
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a4108fa7688bb7c12ff26ed9dfa5b67d0fcdb9de1880d06e341891e343eaff0e",
+      "bytes": 772
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:uterus_pcos_cervix_papercut_v1@ac2ba3e112966d5efc0d",
+    "source_record_sha256": "690409abea6cde717a57974070fc284a0d4fd6992f34c4e6329927a88c57a352",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d96b7c3bc0cf9ec5299e3ce8d55e37df2b77eac8876bd6f1ee3454d1d5860d2e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c9172a51f1dc12737ce9"
+}

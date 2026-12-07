@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "skin_barrier_inflamed_papercut_v1",
+  "title": "角质屏障开裂水分流失与真皮浅层红肿炎症立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "skin_barrier_pair",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "角质屏障开裂水分流失与真皮浅层红肿炎症立体剪纸示意",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "respiratory_allergy",
+      "pediatrics"
+    ],
+    "pair_group_id": "skin_barrier_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "角质屏障开裂水分流失与真皮浅层红肿炎症立体剪纸示意",
+      "皮肤角质砖墙屏障切面：致密锁水砖墙 vs 脂质流失裂隙过敏发炎（1:1 对齐）",
+      "skin_barrier_inflamed_papercut_v1"
+    ],
+    "objects": [
+      "角质屏障开裂水分流失与真皮浅层红肿炎症立体剪纸示意"
+    ],
+    "topics": [
+      "皮肤角质砖墙屏障切面：致密锁水砖墙 vs 脂质流失裂隙过敏发炎（1:1 对齐）"
+    ],
+    "story_roles": [
+      "病理改变1:1对照示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    32,
+    736,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      32,
+      736,
+      736
+    ],
+    "transparent_ratio": 0.1597,
+    "opaque_ratio": 0.8403,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 skin_barrier_intact_papercut_v1 严格 1:1 外径对齐，展示角质砖墙脂质流失开裂、经皮水分丢失增加及真皮浅层红肿炎症反应示意。",
+  "asset": {
+    "asset_id": "skin_barrier_inflamed_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      32,
+      736,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "45cd827f1334b7e9eef5a6e480e383218c4102a54810344da5e0f9ed006bcf5d",
+      "bytes": 575348
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "119eecb269361f375cb6a3655a7c8de8dd4d3bc4ce15591a9178f93d898225dc",
+      "bytes": 94104
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a2264ca82c8eee12b91c71ace1362363547be4225b1c43625047f37315f89eda",
+      "bytes": 2332
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "91f53570dcf5231d1e4fd585f691f730cf0effd04552475821170cadfcded4a4",
+      "bytes": 779
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:skin_barrier_inflamed_papercut_v1@7a5a2b78082b8f67c3e9",
+    "source_record_sha256": "25b8b716ae5bd61271b64b4eca58e777f28a2530fcc452a75ee65c86d527e333",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0e5562452c8dcd10147e857d3e0af5cc71bc150ac12b66eb6ba910354bba29b4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "865e99d08750ceba1972"
+}

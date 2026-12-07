@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "tooth_healthy_papercut_v1",
+  "title": "健康牙釉质牙髓与紧贴牙龈牙槽骨立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "tooth_periodontal_pair",
+    "normal"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "健康牙釉质牙髓与紧贴牙龈牙槽骨立体剪纸示意",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "pediatrics"
+    ],
+    "pair_group_id": "tooth_periodontal_pair",
+    "state_role": "normal",
+    "aliases": [
+      "健康牙釉质牙髓与紧贴牙龈牙槽骨立体剪纸示意",
+      "磨牙与牙周切面：饱满粉红牙龈完整釉质 vs 龋洞侵及牙本质与牙周萎缩（1:1 对齐）",
+      "tooth_healthy_papercut_v1"
+    ],
+    "objects": [
+      "健康牙釉质牙髓与紧贴牙龈牙槽骨立体剪纸示意"
+    ],
+    "topics": [
+      "磨牙与牙周切面：饱满粉红牙龈完整釉质 vs 龋洞侵及牙本质与牙周萎缩（1:1 对齐）"
+    ],
+    "story_roles": [
+      "器官正常解剖基线示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    109,
+    32,
+    659,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      109,
+      32,
+      659,
+      736
+    ],
+    "transparent_ratio": 0.3506,
+    "opaque_ratio": 0.6416,
+    "translucent_ratio": 0.0077,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1343,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 tooth_caries_periodontitis_papercut_v1 严格 1:1 外框对齐，用于龋病预防、刷牙牙线与牙周病科普中展示完整牙釉质、健康牙髓与紧贴牙龈牙槽骨。",
+  "asset": {
+    "asset_id": "tooth_healthy_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      109,
+      32,
+      659,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e291e6179ed7ca967442d4b6f27f73f15e83c305103d8bc302d3cfbfd543267d",
+      "bytes": 577900
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "547fe49d99c68e39f9770c268778245dc61508a265f9a3d5cfb8f9adc79ed041",
+      "bytes": 78360
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8ff4661c63b0737d5d91031972ba2c16b568412e918c411b246195145ce1fa52",
+      "bytes": 2310
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2ab8410741b3bccd4b3ed88919c364adab2082175730d04db9f37b6a12933693",
+      "bytes": 795
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:tooth_healthy_papercut_v1@d0370e40f8f4583e4299",
+    "source_record_sha256": "b43d8bf6e623644bb9dc924a2be6d66d145c33570ed3ad01d01ed90b59df7599",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e83c7e96686d202f884374404dc168541acad7d8da0afdf8b2e42027326272e8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "39aa84a2a0ab13f56923"
+}

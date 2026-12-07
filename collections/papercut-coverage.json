@@ -1738,9 +1738,15 @@
             "breast_normal_papercut_v1",
             "breast_nodule_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "breast_normal_papercut_v1",
+            "breast_nodule_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:breast_normal_papercut_v1@6525f97b160bd2cb0f05",
+            "paper:breast_nodule_papercut_v1@8130cd0fd71e8d0bdcdd"
+          ],
           "wave": "E2B",
           "pack_tier": "papercut-core",
           "medical_systems": [
@@ -1756,9 +1762,15 @@
             "uterus_ovary_normal_papercut_v1",
             "uterus_pcos_cervix_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "uterus_ovary_normal_papercut_v1",
+            "uterus_pcos_cervix_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:uterus_ovary_normal_papercut_v1@3bf06f06faa6b338c60e",
+            "paper:uterus_pcos_cervix_papercut_v1@c9172a51f1dc12737ce9"
+          ],
           "wave": "E2B",
           "pack_tier": "papercut-core",
           "medical_systems": [
@@ -1774,9 +1786,15 @@
             "pelvic_floor_firm_papercut_v1",
             "pelvic_floor_prolapse_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "pelvic_floor_firm_papercut_v1",
+            "pelvic_floor_prolapse_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:pelvic_floor_firm_papercut_v1@f55cbb1ec739a2932c83",
+            "paper:pelvic_floor_prolapse_papercut_v1@40852ea1d6f4d6957081"
+          ],
           "wave": "E2B",
           "pack_tier": "papercut-specialty",
           "medical_systems": [
@@ -1792,9 +1810,15 @@
             "eyeball_normal_papercut_v1",
             "eyeball_myopia_elongated_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "eyeball_normal_papercut_v1",
+            "eyeball_myopia_elongated_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:eyeball_normal_papercut_v1@492dc8d84520bbde11b6",
+            "paper:eyeball_myopia_elongated_papercut_v1@bba721ee9bd72e421709"
+          ],
           "wave": "E2B",
           "pack_tier": "papercut-specialty",
           "medical_systems": [
@@ -1810,9 +1834,15 @@
             "tooth_healthy_papercut_v1",
             "tooth_caries_periodontitis_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "tooth_healthy_papercut_v1",
+            "tooth_caries_periodontitis_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:tooth_healthy_papercut_v1@39aa84a2a0ab13f56923",
+            "paper:tooth_caries_periodontitis_papercut_v1@d0ea43e7ffc3279d2b0a"
+          ],
           "wave": "E2B",
           "pack_tier": "papercut-specialty",
           "medical_systems": [
@@ -1828,9 +1858,15 @@
             "skin_barrier_intact_papercut_v1",
             "skin_barrier_inflamed_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "skin_barrier_intact_papercut_v1",
+            "skin_barrier_inflamed_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:skin_barrier_intact_papercut_v1@c8978b3735acf9e58ce1",
+            "paper:skin_barrier_inflamed_papercut_v1@865e99d08750ceba1972"
+          ],
           "wave": "E2B",
           "pack_tier": "papercut-specialty",
           "medical_systems": [
@@ -1847,9 +1883,15 @@
             "blood_rbc_normal_papercut_v1",
             "blood_rbc_iron_deficiency_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "blood_rbc_normal_papercut_v1",
+            "blood_rbc_iron_deficiency_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:blood_rbc_normal_papercut_v1@df8745101dea5cb180e0",
+            "paper:blood_rbc_iron_deficiency_papercut_v1@0c53b2343137eb4b4906"
+          ],
           "wave": "E2B",
           "pack_tier": "papercut-specialty",
           "medical_systems": [
@@ -2121,9 +2163,9 @@
   },
   "summary": {
     "total_slots": 108,
-    "covered_slots": 60,
-    "pending_slots": 48,
-    "active_papercut_assets": 77,
+    "covered_slots": 67,
+    "pending_slots": 41,
+    "active_papercut_assets": 91,
     "by_group": {
       "care_props": {
         "total_slots": 16,
@@ -2147,8 +2189,8 @@
       },
       "paired_organ_pathology": {
         "total_slots": 24,
-        "covered_slots": 17,
-        "pending_slots": 7
+        "covered_slots": 24,
+        "pending_slots": 0
       },
       "mechanism_micro_symbols": {
         "total_slots": 14,

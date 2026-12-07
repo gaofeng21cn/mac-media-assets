@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "uterus_ovary_normal_papercut_v1",
+  "title": "正常子宫宫颈与周期排卵卵巢立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "uterus_ovary_pair",
+    "normal"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "正常子宫宫颈与周期排卵卵巢立体剪纸示意",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "uterus_ovary_pair",
+    "state_role": "normal",
+    "aliases": [
+      "正常子宫宫颈与周期排卵卵巢立体剪纸示意",
+      "子宫卵巢与宫颈冠状面：单优势卵泡正常内膜 vs 多囊卵泡串珠与宫颈转化区（1:1 对齐）",
+      "uterus_ovary_normal_papercut_v1"
+    ],
+    "objects": [
+      "正常子宫宫颈与周期排卵卵巢立体剪纸示意"
+    ],
+    "topics": [
+      "子宫卵巢与宫颈冠状面：单优势卵泡正常内膜 vs 多囊卵泡串珠与宫颈转化区（1:1 对齐）"
+    ],
+    "story_roles": [
+      "器官正常解剖基线示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    84,
+    736,
+    683
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      84,
+      736,
+      683
+    ],
+    "transparent_ratio": 0.4752,
+    "opaque_ratio": 0.5189,
+    "translucent_ratio": 0.0056,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 800,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 uterus_pcos_cervix_papercut_v1 严格 1:1 外框对齐，用于多囊卵巢综合征、月经周期与宫颈筛查科普中展示正常子宫宫颈及单优势卵泡排卵卵巢。",
+  "asset": {
+    "asset_id": "uterus_ovary_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      84,
+      736,
+      683
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "33fe58ee4103348d5c33e505b5833c3c8c42ed4d638e87f8892a2dc735fb442c",
+      "bytes": 435772
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ec8d45c807afc78fa2493067d6495ef716b23677547626ea030335199f345dcf",
+      "bytes": 77080
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "711670ba0f64ce83b098bd56ab2db20721fe32cf8bcf14437975b8b8140fbcb5",
+      "bytes": 2297
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7a3b65bdb31931a3d2e391776bb132975b93ca93aac4c7c306cdd4391c578ee3",
+      "bytes": 774
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:uterus_ovary_normal_papercut_v1@c63fc0c2b43a3e1c72c2",
+    "source_record_sha256": "8b35cb8b1089b9d179a751606bd7120e5da5f76e93813b2117c7b4d5c32d0434",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ace247d54b7e6e8ec64a3f5c4afdf15d03964e401c5eb89bb3a69b068eea80d4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3bf06f06faa6b338c60e"
+}

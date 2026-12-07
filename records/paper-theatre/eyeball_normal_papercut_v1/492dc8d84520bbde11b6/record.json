@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "eyeball_normal_papercut_v1",
+  "title": "正常眼轴光线汇聚视网膜立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "eyeball_refraction_pair",
+    "normal"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "正常眼轴光线汇聚视网膜立体剪纸示意",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "pediatrics"
+    ],
+    "pair_group_id": "eyeball_refraction_pair",
+    "state_role": "normal",
+    "aliases": [
+      "正常眼轴光线汇聚视网膜立体剪纸示意",
+      "眼球屈光矢状切面：正常眼轴精准落网膜 vs 近视眼轴拉长焦点前移（1:1 对齐）",
+      "eyeball_normal_papercut_v1"
+    ],
+    "objects": [
+      "正常眼轴光线汇聚视网膜立体剪纸示意"
+    ],
+    "topics": [
+      "眼球屈光矢状切面：正常眼轴精准落网膜 vs 近视眼轴拉长焦点前移（1:1 对齐）"
+    ],
+    "story_roles": [
+      "器官正常解剖基线示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    119,
+    736,
+    648
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      119,
+      736,
+      648
+    ],
+    "transparent_ratio": 0.4989,
+    "opaque_ratio": 0.4963,
+    "translucent_ratio": 0.0044,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1605,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 eyeball_myopia_elongated_papercut_v1 严格 1:1 外框对齐，用于儿童青少年近视防控与眼健康科普中展示正常眼轴平行光线精准聚焦于视网膜。",
+  "asset": {
+    "asset_id": "eyeball_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      119,
+      736,
+      648
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "24169b8046b2c6aaa4a4b8fad905de7839e7409c460b1fc94c74ae5213760960",
+      "bytes": 330348
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7a1b92147602905ed2532ebe0439be55212437e6f081b8f895194e1d05aaab2e",
+      "bytes": 57375
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "75de51c956408dd854660cde5e25dcdd0bfbcc44745ee64fd6f4b685ed07b056",
+      "bytes": 2330
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "159a0e877ed97b76e5cc0e82d36a22a06ba87b8242982ea1fac1057567b2557e",
+      "bytes": 774
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:eyeball_normal_papercut_v1@036114b3b37a98156f9d",
+    "source_record_sha256": "3950eef2e6435bd654f466f3bedcc8479da47cb7bc163f09c3cd76c60f014964",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6164a1216c2ab654fe2d910c338bd5e6e4004b00c0d52e31e2e291bdec2bdc7d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "492dc8d84520bbde11b6"
+}
