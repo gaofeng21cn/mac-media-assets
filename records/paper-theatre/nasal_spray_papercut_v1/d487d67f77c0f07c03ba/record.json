@@ -1,0 +1,161 @@
+{
+  "schema": "animation_element/v1",
+  "id": "nasal_spray_papercut_v1",
+  "title": "定量鼻喷雾瓶（立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "鼻喷剂",
+    "过敏性鼻炎",
+    "鼻窦炎"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "定量鼻喷雾瓶（立体剪纸版）",
+    "aliases": [
+      "鼻喷雾器",
+      "鼻用喷雾",
+      "鼻喷激素瓶",
+      "nasal_spray_papercut"
+    ],
+    "objects": [
+      "奶白瓶身配松绿双翼喷嘴的立体剪纸鼻喷瓶"
+    ],
+    "medical_systems": [
+      "耳鼻喉",
+      "呼吸"
+    ],
+    "topics": [
+      "allergic_rhinitis",
+      "nasal_care"
+    ],
+    "story_roles": [
+      "鼻腔局部给药道具",
+      "外用喷雾规范讲解"
+    ],
+    "actions": [
+      "竖直放置",
+      "按压示意"
+    ],
+    "patient_tasks": [
+      "用药与治疗"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    262,
+    528
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      274,
+      540
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      262,
+      528
+    ],
+    "transparent_ratio": 0.499,
+    "opaque_ratio": 0.4881,
+    "translucent_ratio": 0.012,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 460,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "通用定量鼻喷雾瓶，适用于鼻炎、鼻窦炎、儿童腺样体及上气道护理科普。",
+  "asset": {
+    "asset_id": "nasal_spray_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      262,
+      528
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d5ec0b457bdb7208eba27abdedb35342126004d6494b5c1ffdbda9e5f35b5501",
+      "bytes": 91254
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "10de81be01f41fa25f2ed933725cd879cbedcac9cc8528f0f08ad8585b71ebe1",
+      "bytes": 36781
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5800ec60a7b1866b7bcc2205a24e6409e862580572d0fc854e928f1de342648d",
+      "bytes": 536
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:nasal_spray_papercut_v1@a89598cb17191c7145b7",
+    "source_record_sha256": "727b9aea3fcb4953cb4ab122ffa17a8ec3c21e0859380fe70b80bf3c2538a836",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f32b463b331a5c544ef6a5d496525073291c9715d783e8c05567cb1e233c417f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 274,
+        "height": 540,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d487d67f77c0f07c03ba"
+}

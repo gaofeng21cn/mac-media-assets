@@ -84,9 +84,13 @@
           "target_source_ids": [
             "medicine_box_teal_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "medicine_box_teal_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:medicine_box_teal_papercut_v1@188a5b96dedc08665344"
+          ]
         },
         {
           "id": "medicine_box_coral",
@@ -95,9 +99,13 @@
           "target_source_ids": [
             "medicine_box_coral_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "medicine_box_coral_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:medicine_box_coral_papercut_v1@08391b270e473d94e622"
+          ]
         },
         {
           "id": "medicine_bottle_bundle",
@@ -106,9 +114,13 @@
           "target_source_ids": [
             "medicine_bottle_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "medicine_bottle_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:medicine_bottle_papercut_v1@954664cde9db1aff5a0e"
+          ]
         },
         {
           "id": "insulin_pen",
@@ -117,9 +129,13 @@
           "target_source_ids": [
             "insulin_pen_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "insulin_pen_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:insulin_pen_papercut_v1@784c1b3c004495be41e7"
+          ]
         },
         {
           "id": "nasal_spray",
@@ -128,9 +144,13 @@
           "target_source_ids": [
             "nasal_spray_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": []
+          "status": "covered",
+          "current_source_ids": [
+            "nasal_spray_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:nasal_spray_papercut_v1@d487d67f77c0f07c03ba"
+          ]
         }
       ]
     },
@@ -444,14 +464,14 @@
   },
   "summary": {
     "total_slots": 30,
-    "covered_slots": 2,
-    "pending_slots": 28,
-    "active_papercut_assets": 3,
+    "covered_slots": 7,
+    "pending_slots": 23,
+    "active_papercut_assets": 8,
     "by_group": {
       "care_props": {
         "total_slots": 6,
-        "covered_slots": 1,
-        "pending_slots": 5
+        "covered_slots": 6,
+        "pending_slots": 0
       },
       "monitoring_devices": {
         "total_slots": 4,

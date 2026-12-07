@@ -1,0 +1,164 @@
+{
+  "schema": "animation_element/v1",
+  "id": "medicine_box_coral_papercut_v1",
+  "title": "警示与应急药盒（珊瑚砖红立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "药盒",
+    "应急药",
+    "警示对照"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "警示与应急药盒（珊瑚砖红立体剪纸版）",
+    "aliases": [
+      "珊瑚红药盒",
+      "应急药盒",
+      "警示药盒",
+      "medicine_box_coral_papercut"
+    ],
+    "objects": [
+      "珊瑚砖红与暖米白多层硬卡纸立体剪纸药盒"
+    ],
+    "medical_systems": [
+      "跨系统",
+      "呼吸",
+      "心血管"
+    ],
+    "topics": [
+      "medication_safety",
+      "rescue_vs_controller"
+    ],
+    "story_roles": [
+      "应急/警示用药锚点",
+      "与常规药盒分类对照"
+    ],
+    "actions": [
+      "桌面放置",
+      "分类对比",
+      "禁忌提示"
+    ],
+    "patient_tasks": [
+      "用药与治疗",
+      "识别危险信号"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    548,
+    467
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      560,
+      479
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      548,
+      467
+    ],
+    "transparent_ratio": 0.2436,
+    "opaque_ratio": 0.7487,
+    "translucent_ratio": 0.007,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于救急/警示类药物或与常规松绿药盒做双盒分类对照，通用无字无品牌包装。",
+  "asset": {
+    "asset_id": "medicine_box_coral_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      548,
+      467
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9d59dfa7fe7ae911a9f7c87be0112fbef30ce8da36721906689a1553fb570e21",
+      "bytes": 241342
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "387609e069ac77353a36b0ac3f6ae88c4d0666568625aae7358393951c905342",
+      "bytes": 71056
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "75b1bff4da6274affe7d8518f7afbb94efc8a7277fbffb989a87a9d2699f5995",
+      "bytes": 542
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:medicine_box_coral_papercut_v1@be48a41465f1d55958b2",
+    "source_record_sha256": "a2567a275a974a039fc51cc1bf31456704d8154c606792487e2f5610d577835e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "34b453d90864ecc2e1acfad19a0ec071cb893532152fe81f15bdbfd752221137",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 560,
+        "height": 479,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "08391b270e473d94e622"
+}

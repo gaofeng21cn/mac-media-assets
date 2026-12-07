@@ -1,0 +1,162 @@
+{
+  "schema": "animation_element/v1",
+  "id": "insulin_pen_papercut_v1",
+  "title": "通用代谢/胰岛素注射笔（立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "注射笔",
+    "胰岛素笔",
+    "GLP-1"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "通用代谢/胰岛素注射笔（立体剪纸版）",
+    "aliases": [
+      "胰岛素笔",
+      "代谢注射笔",
+      "GLP-1注射笔",
+      "insulin_pen_papercut"
+    ],
+    "objects": [
+      "松绿与暖金旋钮硬卡纸注射笔"
+    ],
+    "medical_systems": [
+      "内分泌",
+      "代谢"
+    ],
+    "topics": [
+      "diabetes",
+      "insulin_therapy",
+      "weight_management"
+    ],
+    "story_roles": [
+      "皮下注射给药工具示意",
+      "居家用药规范锚点"
+    ],
+    "actions": [
+      "桌面展示",
+      "圆盘聚焦"
+    ],
+    "patient_tasks": [
+      "用药与治疗"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    608,
+    601
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      620,
+      613
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      608,
+      601
+    ],
+    "transparent_ratio": 0.7564,
+    "opaque_ratio": 0.2386,
+    "translucent_ratio": 0.0046,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 190,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "闭合笔帽状态的无品牌通用代谢/胰岛素注射笔，适合糖尿病、减重代谢等系列。",
+  "asset": {
+    "asset_id": "insulin_pen_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      608,
+      601
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "58ab6cf3d13b0694660aff7e3ca1755a5a0183a9e20c0d0c1fdccec58a9490b7",
+      "bytes": 114284
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f49c64b73baeaa0004549f875a230589b88ba0dcbd086c62beef1c22e2f54bff",
+      "bytes": 42546
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d5259e6c455eedc94ca9f813490ec7a2b150f6bdafb55a1cea726fa3ee042ff6",
+      "bytes": 538
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:insulin_pen_papercut_v1@fae2322e075979b38f9a",
+    "source_record_sha256": "d7ec5880050c10adbd32d9bc4db8d58ed373a4715d4485cb748d5090796e6f40",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4aec6b9864d3b170f38b910d08090e15c6eaa05f6475c87c6065d6e720288bd8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 620,
+        "height": 613,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "784c1b3c004495be41e7"
+}
