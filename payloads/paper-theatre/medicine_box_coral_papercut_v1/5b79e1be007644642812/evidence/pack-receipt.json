@@ -1,0 +1,31 @@
+{
+  "schema": "papercut_pack_receipt/v1",
+  "id": "medicine_box_coral_papercut_v1",
+  "mode": "single",
+  "tool": "imagegen_magenta_cutout",
+  "prompt": "",
+  "alpha_measurement": {
+    "image_size": [
+      362,
+      560
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      350,
+      548
+    ],
+    "transparent_ratio": 0.1587,
+    "opaque_ratio": 0.8312,
+    "translucent_ratio": 0.0085,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  }
+}

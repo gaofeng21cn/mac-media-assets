@@ -1,0 +1,161 @@
+{
+  "schema": "animation_element/v1",
+  "id": "smartphone_ui_papercut_v1",
+  "title": "非空白健康记录界面智能手机（立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "documents",
+    "智能手机",
+    "健康记录UI",
+    "用药提醒"
+  ],
+  "discovery": {
+    "category": "documents",
+    "display_title": "非空白健康记录界面智能手机（立体剪纸版）",
+    "aliases": [
+      "健康打卡手机",
+      "慢病记录App界面手机",
+      "提醒手机",
+      "smartphone_ui_papercut"
+    ],
+    "objects": [
+      "内嵌折线卡与打卡条的立体剪纸智能手机"
+    ],
+    "medical_systems": [
+      "跨系统"
+    ],
+    "topics": [
+      "digital_health_log",
+      "medication_reminder"
+    ],
+    "story_roles": [
+      "手机端症状与指标记录承接",
+      "线上随访或闹钟提醒道具"
+    ],
+    "actions": [
+      "手持或桌面斜靠展示",
+      "圆盘聚焦"
+    ],
+    "patient_tasks": [
+      "居家监测",
+      "日常行动"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    380,
+    548
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      392,
+      560
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      380,
+      548
+    ],
+    "transparent_ratio": 0.182,
+    "opaque_ratio": 0.8084,
+    "translucent_ratio": 0.0087,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "屏幕内嵌松绿趋势折线卡与暖金进度条圆标卡片的非空白智能手机剪纸，严禁文字与空白黑屏。",
+  "asset": {
+    "asset_id": "smartphone_ui_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      380,
+      548
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c6c7f714ff618c9e6c38e3973c8fb606fca3c1dfb99dcbcd344d658e8aa22764",
+      "bytes": 218512
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "41d36a7c3c0c6cb682b32b3859160850cb1e86b82a3623ddcae4b66a5dc2ed50",
+      "bytes": 55992
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3ed80fef58c1ff2a2bafceb6730d4a3212b9a04ace9c38d6612e71b216ad4104",
+      "bytes": 537
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:smartphone_ui_papercut_v1@ad185ac7e28c5b051e6c",
+    "source_record_sha256": "546194ee208e3932748f4c2b38f1f8ba7424111ad0d7eca14ac5835dde36f3bd",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4c12d541238786119b2e9d66a44c3b6ec896b3ba53924dc41c473aa5199a27e9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 392,
+        "height": 560,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "673dd1fd5c583661f50a"
+}

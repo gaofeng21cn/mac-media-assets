@@ -1,0 +1,161 @@
+{
+  "schema": "animation_element/v1",
+  "id": "medical_folder_papercut_v1",
+  "title": "病历复查档案夹（立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "documents",
+    "病历夹",
+    "复查资料",
+    "就诊准备"
+  ],
+  "discovery": {
+    "category": "documents",
+    "display_title": "病历复查档案夹（立体剪纸版）",
+    "aliases": [
+      "门诊病历夹",
+      "复查档案袋",
+      "检查单文件夹",
+      "medical_folder_papercut"
+    ],
+    "objects": [
+      "暖金赭石封皮配松绿分类耳的立体剪纸档案夹"
+    ],
+    "medical_systems": [
+      "跨系统"
+    ],
+    "topics": [
+      "clinic_visit_prep",
+      "medical_records"
+    ],
+    "story_roles": [
+      "既往检查单整理收纳",
+      "医患沟通资料交接锚点"
+    ],
+    "actions": [
+      "桌面平放",
+      "递交展示"
+    ],
+    "patient_tasks": [
+      "就医沟通",
+      "复查准备"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    568,
+    566
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      580,
+      578
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      568,
+      566
+    ],
+    "transparent_ratio": 0.119,
+    "opaque_ratio": 0.873,
+    "translucent_ratio": 0.0071,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 486,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "带松绿分类标签耳与奶白内页色条的病历复查档案夹剪纸，无文字，适合就诊携带资料场景。",
+  "asset": {
+    "asset_id": "medical_folder_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      568,
+      566
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "beb1817ccb8f8943b46fff770d3d159f052ff99b04e13973270fac7c10f22cdd",
+      "bytes": 328108
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b815f07723ce964277f805a5b54ba01db4d356e450b3107881c9bc8992f52c95",
+      "bytes": 46407
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c04c074c291432b01aefd7d0f0ae44acbfbf604eb89945117f86ad38e2f256c0",
+      "bytes": 539
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:medical_folder_papercut_v1@8ec5a80b4172ed2d3da0",
+    "source_record_sha256": "3d44322b35cc82272fc2b6ed025d0762be891723c246db4224f39079c94f9df7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e12d6eedbcd3a6ebbdad237d3ceb6d42a4e82565492710ab5bbd6cdc8cf0ae2c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 580,
+        "height": 578,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "87cba15f24a61d9c131e"
+}

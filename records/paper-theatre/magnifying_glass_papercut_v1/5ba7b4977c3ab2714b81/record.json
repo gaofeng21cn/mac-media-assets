@@ -1,0 +1,161 @@
+{
+  "schema": "animation_element/v1",
+  "id": "magnifying_glass_papercut_v1",
+  "title": "观察检验与说明书放大镜（立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "放大镜",
+    "阅读说明书",
+    "细节排查"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "观察检验与说明书放大镜（立体剪纸版）",
+    "aliases": [
+      "放大镜",
+      "细节观察镜",
+      "查验放大镜",
+      "magnifying_glass_papercut"
+    ],
+    "objects": [
+      "胡桃木柄与松绿金边立体剪纸放大镜"
+    ],
+    "medical_systems": [
+      "跨系统"
+    ],
+    "topics": [
+      "label_reading",
+      "screening_clue"
+    ],
+    "story_roles": [
+      "引导视线聚焦关键细节",
+      "核对成分或化验关键项示意"
+    ],
+    "actions": [
+      "悬停聚焦",
+      "斜置点明重点"
+    ],
+    "patient_tasks": [
+      "检查与解读",
+      "用药与治疗"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    488,
+    528
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      500,
+      540
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      488,
+      528
+    ],
+    "transparent_ratio": 0.6148,
+    "opaque_ratio": 0.378,
+    "translucent_ratio": 0.0064,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "木棕手柄配松绿暖金双圈镜框与浅青半透斜向高光镜面的立体剪纸放大镜。",
+  "asset": {
+    "asset_id": "magnifying_glass_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      488,
+      528
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "94a3c5fffddf771af286d1d869fb18b8c88a0a7dcd11bd1974dc704d3f79ca6b",
+      "bytes": 134620
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f4dd2534bed9776979b3a7762ce9f42eb9d2d56ea8756b0f781cd788f0eaa8ee",
+      "bytes": 44586
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5d341c0e47a887f62ee28884680170edae7ce247f4d3cb1d4715272920f445a5",
+      "bytes": 540
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:magnifying_glass_papercut_v1@f596ed54e4e660649d30",
+    "source_record_sha256": "5518c74fa5c7fdb613ccd6605fa0d7894128ffb2615cdcf1a49cb65536670ca9",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "828655b25d5c3e7f0b6275023095c58b6175664d628fab4d452d303775a22257",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 500,
+        "height": 540,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5ba7b4977c3ab2714b81"
+}

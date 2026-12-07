@@ -1,0 +1,247 @@
+{
+  "schema": "animation_element/v1",
+  "id": "bp_monitor_cuff_papercut_v1",
+  "title": "上臂式电子血压计主机与袖带分体包（立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/bp_monitor_body_papercut_v1.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "血压计",
+    "袖带",
+    "家庭血压监测"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "上臂式电子血压计主机与袖带分体包（立体剪纸版）",
+    "aliases": [
+      "电子血压计",
+      "血压袖带",
+      "家庭测血压",
+      "bp_monitor_cuff_papercut"
+    ],
+    "objects": [
+      "电子血压计主机剪纸",
+      "上臂测压袖带与导气管剪纸"
+    ],
+    "medical_systems": [
+      "心血管",
+      "肾脏",
+      "孕产"
+    ],
+    "topics": [
+      "hypertension",
+      "home_bp_monitoring"
+    ],
+    "story_roles": [
+      "居家血压监测核心器械",
+      "袖带佩戴与主机读数分步演示"
+    ],
+    "actions": [
+      "桌面测压摆放",
+      "袖带配对展示"
+    ],
+    "patient_tasks": [
+      "居家监测",
+      "复查准备"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    427,
+    548
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      439,
+      560
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      427,
+      548
+    ],
+    "transparent_ratio": 0.1335,
+    "opaque_ratio": 0.8583,
+    "translucent_ratio": 0.008,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 882,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "无数字几何状态条屏幕的上臂式血压计主机与独立袖带分体包，支持家庭测压全流程讲解。",
+  "asset": {
+    "asset_id": "bp_monitor_body_papercut_v1",
+    "bundle_part_id": "bp_monitor_body_papercut_v1",
+    "path": "files/bp_monitor_body_papercut_v1.webp",
+    "role": "monitor_body",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      427,
+      548
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "bp_monitor_body_papercut_v1",
+      "bundle_part_id": "bp_monitor_body_papercut_v1",
+      "path": "files/bp_monitor_body_papercut_v1.webp",
+      "role": "monitor_body",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        427,
+        548
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "bp_cuff_papercut_v1",
+      "bundle_part_id": "bp_cuff_papercut_v1",
+      "path": "files/bp_cuff_papercut_v1.webp",
+      "role": "cuff",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        508,
+        491
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 15.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "5ba8d0a5e34fc88ce44e8572180c855db0ced54c750a6abf348b019dbf55aab5",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "5ba8d0a5e34fc88ce44e8572180c855db0ced54c750a6abf348b019dbf55aab5",
+      "source_size": {
+        "width": 439,
+        "height": 560
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0214
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9786
+      },
+      "span_cm": 15.0,
+      "basis": "主部件像素高度 [12, 548] 对应设计高度 15.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "bp_monitor_cuff_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/bp_monitor_body_papercut_v1.webp",
+      "role": "payload",
+      "sha256": "5ba8d0a5e34fc88ce44e8572180c855db0ced54c750a6abf348b019dbf55aab5",
+      "bytes": 235802
+    },
+    {
+      "path": "files/bp_cuff_papercut_v1.webp",
+      "role": "payload",
+      "sha256": "0bc691dc727275d79de4cc7413d277bf12fead7551707feb22feacd97d43bb03",
+      "bytes": 192920
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0d8cfb912669a1f62fbd37799a370aa2e1cb37ca789bbe76717ac012d83a3483",
+      "bytes": 87400
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b06d99d23b57ba390d39c6e0ea589e30639be4ac0019e836d86264f32b640482",
+      "bytes": 541
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:bp_monitor_cuff_papercut_v1@f4d56f36538dbc6711fe",
+    "source_record_sha256": "9589e63dcecacefc07eaf06954e56a009ccd2baa8c0f0fe5cfac436e85f618e7",
+    "encodings": [
+      {
+        "path": "files/bp_monitor_body_papercut_v1.png",
+        "encoded_path": "files/bp_monitor_body_papercut_v1.webp",
+        "source_sha256": "09957a48f8da1a3466ee8d8639683b245085acffc9d48db70173b5acf3021670",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 439,
+        "height": 560,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/bp_cuff_papercut_v1.png",
+        "encoded_path": "files/bp_cuff_papercut_v1.webp",
+        "source_sha256": "c97583b47af0a31c07e5d85045c98292710419f7974226e46755bc6b402acc6e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 520,
+        "height": 503,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ca33c92b20e1a77cb1ce"
+}

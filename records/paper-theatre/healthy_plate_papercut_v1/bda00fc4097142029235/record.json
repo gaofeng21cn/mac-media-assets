@@ -1,0 +1,165 @@
+{
+  "schema": "animation_element/v1",
+  "id": "healthy_plate_papercut_v1",
+  "title": "均衡膳食分格餐盘（立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle",
+    "健康餐盘",
+    "均衡饮食",
+    "控糖减盐"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "均衡膳食分格餐盘（立体剪纸版）",
+    "aliases": [
+      "211健康餐盘",
+      "控糖分格餐盘",
+      "均衡营养餐盘",
+      "healthy_plate_papercut"
+    ],
+    "objects": [
+      "含松绿蔬菜、珊瑚番茄、暖金粗粮与奶白蛋白的分格卡纸餐盘"
+    ],
+    "medical_systems": [
+      "代谢",
+      "内分泌",
+      "心血管",
+      "消化",
+      "肾脏"
+    ],
+    "topics": [
+      "nutrition",
+      "balanced_diet",
+      "glycemic_control"
+    ],
+    "story_roles": [
+      "饮食结构调整直观模板",
+      "生活方式干预核心道具"
+    ],
+    "actions": [
+      "桌面平置展示",
+      "分格比例讲解"
+    ],
+    "patient_tasks": [
+      "日常行动"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    588,
+    562
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      600,
+      574
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      588,
+      562
+    ],
+    "transparent_ratio": 0.2771,
+    "opaque_ratio": 0.7164,
+    "translucent_ratio": 0.0059,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1054,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "蔬菜、优质蛋白与全谷物粗粮分格拼贴的立体剪纸餐盘，适用于代谢、心肾、消化与孕期营养系列。",
+  "asset": {
+    "asset_id": "healthy_plate_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      588,
+      562
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "01dd06c8c187465d0c5b71d914014eb29030c7d954f7884940c98808081e76af",
+      "bytes": 367046
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ee31b53b002e1526de2ec663b4b7cbcef24cf63af0a0f04abcfddac25a0ececa",
+      "bytes": 90210
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "dcce569cd994762cdcee8ea0925dff5fb6b69155d9b32a6c7ea3fc9f4a127f41",
+      "bytes": 541
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:healthy_plate_papercut_v1@31350175632eb103284f",
+    "source_record_sha256": "d52a6e512692aba5460202c3068f00b7ea5ca3587c523d44d034edede7bee2c2",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a32d7198e5d9d2f03b1805d01ffc54cad6bf605ac6b20719549f08eab7253ace",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 600,
+        "height": 574,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "bda00fc4097142029235"
+}

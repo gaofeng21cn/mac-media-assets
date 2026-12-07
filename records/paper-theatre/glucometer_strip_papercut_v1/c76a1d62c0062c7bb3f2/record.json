@@ -1,0 +1,246 @@
+{
+  "schema": "animation_element/v1",
+  "id": "glucometer_strip_papercut_v1",
+  "title": "便携血糖仪主机与试纸分体包（立体剪纸版）",
+  "kind": "transparent_subject",
+  "entry": "files/glucometer_body_papercut_v1.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "血糖仪",
+    "血糖试纸",
+    "指尖血糖"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "便携血糖仪主机与试纸分体包（立体剪纸版）",
+    "aliases": [
+      "血糖仪",
+      "血糖试纸",
+      "指尖测糖",
+      "glucometer_strip_papercut"
+    ],
+    "objects": [
+      "松绿奶白便携血糖仪主机",
+      "暖金触点血糖试纸条"
+    ],
+    "medical_systems": [
+      "内分泌",
+      "代谢",
+      "孕产"
+    ],
+    "topics": [
+      "diabetes",
+      "blood_glucose_monitoring"
+    ],
+    "story_roles": [
+      "居家血糖自测器械",
+      "试纸插槽配合演示"
+    ],
+    "actions": [
+      "插入试纸",
+      "桌面陈列"
+    ],
+    "patient_tasks": [
+      "居家监测"
+    ],
+    "audiences": [
+      "患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    334,
+    488
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      346,
+      500
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      334,
+      488
+    ],
+    "transparent_ratio": 0.2554,
+    "opaque_ratio": 0.7351,
+    "translucent_ratio": 0.0082,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "便携血糖仪与独立试纸条分体包，无文字无数字，支持插条采样动作示意。",
+  "asset": {
+    "asset_id": "glucometer_body_papercut_v1",
+    "bundle_part_id": "glucometer_body_papercut_v1",
+    "path": "files/glucometer_body_papercut_v1.webp",
+    "role": "meter_body",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      334,
+      488
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "glucometer_body_papercut_v1",
+      "bundle_part_id": "glucometer_body_papercut_v1",
+      "path": "files/glucometer_body_papercut_v1.webp",
+      "role": "meter_body",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        334,
+        488
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "glucose_strip_papercut_v1",
+      "bundle_part_id": "glucose_strip_papercut_v1",
+      "path": "files/glucose_strip_papercut_v1.webp",
+      "role": "test_strip",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        262,
+        288
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 9.5,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "980ff43e228b69a7db5f22ce5a4572b51ca19798c36f467651237b09f159e0ab",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "980ff43e228b69a7db5f22ce5a4572b51ca19798c36f467651237b09f159e0ab",
+      "source_size": {
+        "width": 346,
+        "height": 500
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.024
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.976
+      },
+      "span_cm": 9.5,
+      "basis": "主部件像素高度 [12, 488] 对应设计高度 9.5cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "glucometer_strip_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/glucometer_body_papercut_v1.webp",
+      "role": "payload",
+      "sha256": "980ff43e228b69a7db5f22ce5a4572b51ca19798c36f467651237b09f159e0ab",
+      "bytes": 155730
+    },
+    {
+      "path": "files/glucose_strip_papercut_v1.webp",
+      "role": "payload",
+      "sha256": "e3dede3d131a59be7f9c0c483bde3dcdea22b2e940060e09de2835ad6c8472ff",
+      "bytes": 25588
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e22024ead97be2b86007344aeea00bf8c9b925c65f71226bc44829715994d715",
+      "bytes": 71977
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b9b1c1d1fe27a091b86ec8fe7772dc0ba5d8d8b71f9e04e8a291b3fbab3581a1",
+      "bytes": 541
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:glucometer_strip_papercut_v1@6af6ca2805a542605837",
+    "source_record_sha256": "fd6525a78405f6dd7324e44b21eb4b5dd33258f7113cbbbaa5fb4f0f48308bf9",
+    "encodings": [
+      {
+        "path": "files/glucometer_body_papercut_v1.png",
+        "encoded_path": "files/glucometer_body_papercut_v1.webp",
+        "source_sha256": "fee88d1e3a0b8a38d95a14b7dd14f1f90cb2a3c565edb821e52f1ef4dca88274",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 346,
+        "height": 500,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/glucose_strip_papercut_v1.png",
+        "encoded_path": "files/glucose_strip_papercut_v1.webp",
+        "source_sha256": "75adaad82a5d5b0c8b399ad0051615ed93381155caf3fdbe4fa45499838de44e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 274,
+        "height": 300,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c76a1d62c0062c7bb3f2"
+}
