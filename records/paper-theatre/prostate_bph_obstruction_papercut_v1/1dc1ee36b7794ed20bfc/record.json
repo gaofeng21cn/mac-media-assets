@@ -1,0 +1,169 @@
+{
+  "schema": "animation_element/v1",
+  "id": "prostate_bph_obstruction_papercut_v1",
+  "title": "前列腺增生压迫尿道与膀胱壁增厚残余尿立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "prostate_bladder_pair",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "前列腺增生压迫尿道与膀胱壁增厚残余尿立体剪纸示意",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology"
+    ],
+    "pair_group_id": "prostate_bladder_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "前列腺增生压迫尿道与膀胱壁增厚残余尿立体剪纸示意",
+      "膀胱与前列腺冠状切面：宽畅尿道出口 vs 前列腺增生挤压残余尿（1:1 对齐）",
+      "prostate_bph_obstruction_papercut_v1"
+    ],
+    "objects": [
+      "前列腺增生压迫尿道与膀胱壁增厚残余尿立体剪纸示意"
+    ],
+    "topics": [
+      "膀胱与前列腺冠状切面：宽畅尿道出口 vs 前列腺增生挤压残余尿（1:1 对齐）"
+    ],
+    "story_roles": [
+      "病理改变1:1对照示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    96,
+    32,
+    672,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      96,
+      32,
+      672,
+      736
+    ],
+    "transparent_ratio": 0.4933,
+    "opaque_ratio": 0.5016,
+    "translucent_ratio": 0.0046,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 834,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 prostate_normal_papercut_v1 严格 1:1 外框对齐，展示前列腺增生向内挤压尿道及膀胱壁代偿增厚、残余尿潴留示意。",
+  "asset": {
+    "asset_id": "prostate_bph_obstruction_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      96,
+      32,
+      672,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3ccfb4aff5878d13d390a7aa42de77a8dcabb8c037dabf759cdb2b07a96b79ac",
+      "bytes": 389048
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ab10fe47d5d1fdf7b3ef112c268d8a582870f0d2febba521207ee3a9dbdb43e0",
+      "bytes": 65302
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d0db3a2a8d42439e4cc1bfd4f3a2e49a4a35ede1d16b263cba8ab8739bcc13c4",
+      "bytes": 2356
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c4627dd3cf0a2f53b90ea5653e0ad0baa35f6d1058423bb2ec74ff58af313b5e",
+      "bytes": 757
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:prostate_bph_obstruction_papercut_v1@4111588bfbce6450702d",
+    "source_record_sha256": "ea503de45c6603580d53426eaf00b11f94c6e4558d6145d1265e6e9b858acbf4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "44fa4b53f5e6b058a81657d2ae4a00746f5a17726549c0c10382eae078af04de",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1dc1ee36b7794ed20bfc"
+}

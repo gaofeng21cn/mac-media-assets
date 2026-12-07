@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "brain_vessel_stroke_papercut_v1",
+  "title": "脑血管栓塞与缺血卒中病灶立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "brain_stroke_pair",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "脑血管栓塞与缺血卒中病灶立体剪纸示意",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "cardiovascular",
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "brain_stroke_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "脑血管栓塞与缺血卒中病灶立体剪纸示意",
+      "大脑与脑血管：正常灌注 vs 脑卒中血管阻塞缺血区（1:1 对齐）",
+      "brain_vessel_stroke_papercut_v1"
+    ],
+    "objects": [
+      "脑血管栓塞与缺血卒中病灶立体剪纸示意"
+    ],
+    "topics": [
+      "大脑与脑血管：正常灌注 vs 脑卒中血管阻塞缺血区（1:1 对齐）"
+    ],
+    "story_roles": [
+      "病理改变1:1对照示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    103,
+    736,
+    664
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      103,
+      736,
+      664
+    ],
+    "transparent_ratio": 0.545,
+    "opaque_ratio": 0.4501,
+    "translucent_ratio": 0.0045,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 414,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 brain_vessel_normal_papercut_v1 严格 1:1 外径对齐，展示大脑中动脉分支栓塞闭塞及供血区缺血性卒中范围示意。",
+  "asset": {
+    "asset_id": "brain_vessel_stroke_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      103,
+      736,
+      664
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "08d965e9f6c344eed8d15313700a8309775336f20ae153bd1d263d83499f64c9",
+      "bytes": 412500
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "497d1c52a2bad1842d079687732de0e29636566a08400ca7d4f81f7d9a83e361",
+      "bytes": 86260
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d7794128adcd8ee8dc2e282b457f8ddfef23681b065ee5df7a7498db971f95f9",
+      "bytes": 2309
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "8f79d216a4204e355346b98cec49ab86846d5c110dc048e3f7b635eff61e3c77",
+      "bytes": 733
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:brain_vessel_stroke_papercut_v1@6091752c4609ca347661",
+    "source_record_sha256": "dc204f5804889f989fbec37094e2cede4b377716f52262b3fea4282abd20828e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "640cae56f02d658dded5137b11cc5ab73dd2bd0edd30e15c3c860d7595983c73",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c00180d5ec5a531c3bcb"
+}

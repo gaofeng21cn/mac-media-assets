@@ -1,0 +1,169 @@
+{
+  "schema": "animation_element/v1",
+  "id": "vein_valve_normal_papercut_v1",
+  "title": "正常静脉单向瓣膜向心回流立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "leg_vein_valve_pair",
+    "normal"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "正常静脉单向瓣膜向心回流立体剪纸示意",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "leg_vein_valve_pair",
+    "state_role": "normal",
+    "aliases": [
+      "正常静脉单向瓣膜向心回流立体剪纸示意",
+      "下肢静脉纵切：正常单向瓣膜闭合 vs 瓣膜反流曲张血栓（1:1 对齐）",
+      "vein_valve_normal_papercut_v1"
+    ],
+    "objects": [
+      "正常静脉单向瓣膜向心回流立体剪纸示意"
+    ],
+    "topics": [
+      "下肢静脉纵切：正常单向瓣膜闭合 vs 瓣膜反流曲张血栓（1:1 对齐）"
+    ],
+    "story_roles": [
+      "器官正常解剖基线示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    268,
+    32,
+    499,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      268,
+      32,
+      499,
+      736
+    ],
+    "transparent_ratio": 0.7344,
+    "opaque_ratio": 0.2602,
+    "translucent_ratio": 0.0053,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1544,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 vein_valve_thrombosis_papercut_v1 严格 1:1 外框对齐，用于下肢静脉曲张与深静脉血栓预防科普中展示正常静脉单向瓣膜向心回流。",
+  "asset": {
+    "asset_id": "vein_valve_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      268,
+      32,
+      499,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f790d0869e2a7cae5d5e70d29ead5d5094cd1999cab006cb5d090562ee37f172",
+      "bytes": 188968
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5f2685612208f5349ea559c03b7c12a3e80c9aa6efac461d84b94c89a77d19f5",
+      "bytes": 44819
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8d79ee908f16f2803097a15efc83c5eade0b5e184abbee63e2587a1f09f85844",
+      "bytes": 2334
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f04a0481b6e87a2beb2640c4cc78d52f9940858ab196220727416584baec47ad",
+      "bytes": 758
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:vein_valve_normal_papercut_v1@109b2211e86ab59ac30f",
+    "source_record_sha256": "c25c3ab0b779835da8584633ef1976ac803f3c6584bd60ba60ef3e1cbdbf6840",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1bb3b7c1f2b6e5191f542a1616510e32dd7c0c82987a0e5e42254ecac4ec2b72",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e6f823de00abbdd02d5c"
+}
