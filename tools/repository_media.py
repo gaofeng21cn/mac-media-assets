@@ -16,7 +16,7 @@ from media_store import ROOT, contained, locked, matches, read, sha, storage
 from optimize_media import POLICY, canonical, prepare_asset, rewrite, text_references, write
 
 MEDIA = {'.png','.jpg','.jpeg','.webp','.gif','.tif','.tiff','.avif','.wav','.flac','.mp3','.m4a','.ogg','.mp4','.mov','.zip','.gz','.7z','.psd'}
-SKIP = {'.git','node_modules','__pycache__','.venv','work','output','.playwright-cli'}
+SKIP = {'.git','node_modules','__pycache__','.venv','work','output','.playwright-cli','assets'}
 
 
 def state_root():

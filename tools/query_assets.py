@@ -300,7 +300,8 @@ def query(root=ROOT, *, text=None, kind=None, series=None, scope=None,
             if medium and medium not in seq(fields.get('medium')):
                 continue
             if style:
-                row_styles = seq(fields.get('style')) or ['paper_collage']
+                default_style = ['shared_audio'] if row.get('kind') in {'audio', 'music_score'} else ['paper_collage']
+                row_styles = seq(fields.get('style')) or default_style
                 if style not in row_styles:
                     continue
             record = load(root / row.get('portable_record', '__missing__'), {})

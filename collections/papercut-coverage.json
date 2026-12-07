@@ -1,0 +1,478 @@
+{
+  "schema": "mac_papercut_coverage/v1",
+  "style_contract": {
+    "style_id": "papercut_theatre",
+    "display_name": "2.5 头身立体剪纸剧场",
+    "reference_style_doc": "templates/animation/styles/papercut_theatre/STYLE.md",
+    "material": {
+      "craft": "layered_thick_cardstock_papercut",
+      "edge": "clean_scissor_cut_with_subtle_layer_drop_shadow",
+      "surface": "matte_micro_paper_fibre_grain",
+      "forbidden": [
+        "watercolor_bleed",
+        "oil_brushstrokes",
+        "photorealistic_texture",
+        "embedded_text_or_brand_logos"
+      ]
+    },
+    "palette": {
+      "warm_cream": [
+        "#fcf7ea",
+        "#f5eee0"
+      ],
+      "pine_teal": [
+        "#185549",
+        "#2c7a6b"
+      ],
+      "coral_brick": [
+        "#c8513c",
+        "#a93624"
+      ],
+      "warm_ochre_gold": [
+        "#d8b87a",
+        "#e7c47a"
+      ],
+      "walnut_caption_apron": [
+        "#63432b",
+        "#4c321e"
+      ]
+    },
+    "proportion_standard": {
+      "puppet_ratio": "2.5_head",
+      "head_height_fraction_range": [
+        0.4,
+        0.43
+      ],
+      "reference_head_height_fraction": 0.418,
+      "age_morphology_rule": "dedicated_age_and_pregnancy_proportions_never_rescale_adult",
+      "rig_runtime_contract": "PuppetRigSpec_v1_12fps_on_twos"
+    },
+    "qa_gates": {
+      "three_backgrounds_sample": "samples/three-backgrounds.jpg",
+      "three_backgrounds_max_bytes": 312320,
+      "puppet_assembly_sample": "samples/assembly-check.jpg",
+      "stray_alpha_lte_10_cleared": true,
+      "lossless_delivery_codec": "webp_lossless_exact",
+      "privacy_redline": "public_generic_only_zero_author_persona_or_brand"
+    }
+  },
+  "slot_matrix": {
+    "care_props": {
+      "label": "治疗与照护高频道具",
+      "category": "care",
+      "priority": "P0",
+      "slots": [
+        {
+          "id": "inhaler_reliever_prop",
+          "title": "定量气雾吸入器",
+          "priority": "P0",
+          "target_source_ids": [
+            "inhaler_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "inhaler_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:inhaler_papercut_v1@85a43432ae71c0cbfa22"
+          ]
+        },
+        {
+          "id": "medicine_box_teal",
+          "title": "松绿常规控制药盒（无字通用包装）",
+          "priority": "P0",
+          "target_source_ids": [
+            "medicine_box_teal_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "medicine_box_coral",
+          "title": "珊瑚砖红警示/应急药盒（无字通用包装）",
+          "priority": "P0",
+          "target_source_ids": [
+            "medicine_box_coral_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "medicine_bottle_bundle",
+          "title": "口服药瓶与可开合瓶盖分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "medicine_bottle_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "insulin_pen",
+          "title": "通用胰岛素/代谢注射笔",
+          "priority": "P0",
+          "target_source_ids": [
+            "insulin_pen_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "nasal_spray",
+          "title": "定量鼻喷雾瓶",
+          "priority": "P0",
+          "target_source_ids": [
+            "nasal_spray_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        }
+      ]
+    },
+    "monitoring_devices": {
+      "label": "检查与家庭监测器械",
+      "category": "monitoring",
+      "priority": "P0",
+      "slots": [
+        {
+          "id": "bp_monitor_cuff_bundle",
+          "title": "上臂式电子血压计主机与袖带分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "bp_monitor_cuff_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "glucometer_strip_bundle",
+          "title": "便携血糖仪主机与试纸分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "glucometer_strip_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "thermometer",
+          "title": "电子体温计",
+          "priority": "P0",
+          "target_source_ids": [
+            "thermometer_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "lab_tube_rack",
+          "title": "采血试管与试管架",
+          "priority": "P0",
+          "target_source_ids": [
+            "lab_tube_rack_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        }
+      ]
+    },
+    "lifestyle_and_documents": {
+      "label": "资料时间与健康生活小件",
+      "category": "documents",
+      "priority": "P0",
+      "slots": [
+        {
+          "id": "medical_folder",
+          "title": "病历复查档案夹",
+          "priority": "P0",
+          "target_source_ids": [
+            "medical_folder_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "symptom_calendar",
+          "title": "随访与症状打卡台历",
+          "priority": "P0",
+          "target_source_ids": [
+            "symptom_calendar_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "smartphone_ui",
+          "title": "非空白健康记录界面智能手机",
+          "priority": "P0",
+          "target_source_ids": [
+            "smartphone_ui_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "healthy_plate",
+          "title": "均衡膳食分格餐盘",
+          "priority": "P0",
+          "target_source_ids": [
+            "healthy_plate_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "magnifying_glass",
+          "title": "观察检验/说明书放大镜",
+          "priority": "P0",
+          "target_source_ids": [
+            "magnifying_glass_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        }
+      ]
+    },
+    "public_puppet_rigs": {
+      "label": "公共 2.5 头身患者/家属/医生纸偶骨架",
+      "category": "characters",
+      "priority": "P0",
+      "slots": [
+        {
+          "id": "puppet_adult_woman",
+          "title": "成年女性患者/家属全身 2.5 头身纸偶骨架",
+          "priority": "P0",
+          "target_source_ids": [
+            "puppet_adult_woman_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "puppet_adult_man",
+          "title": "成年男性患者/家属全身 2.5 头身纸偶骨架",
+          "priority": "P0",
+          "target_source_ids": [
+            "puppet_adult_man_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "puppet_elder",
+          "title": "温和长辈全身 2.5 头身纸偶骨架（独立老年体态）",
+          "priority": "P0",
+          "target_source_ids": [
+            "puppet_elder_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "puppet_child",
+          "title": "儿童全身 2.5 头身纸偶骨架（真实儿童比例）",
+          "priority": "P0",
+          "target_source_ids": [
+            "puppet_child_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "puppet_pregnant_woman",
+          "title": "孕期女性全身 2.5 头身纸偶骨架",
+          "priority": "P1",
+          "target_source_ids": [
+            "puppet_pregnant_woman_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "puppet_clinician_generic",
+          "title": "无品牌通用医生全身 2.5 头身纸偶骨架",
+          "priority": "P1",
+          "target_source_ids": [
+            "puppet_clinician_generic_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        }
+      ]
+    },
+    "paired_organ_pathology": {
+      "label": "高频器官与病理 1:1 外径对齐配对剪纸图",
+      "category": "pathology",
+      "priority": "P1",
+      "slots": [
+        {
+          "id": "airway_pair",
+          "title": "支气管横截面：狭窄发炎 vs 舒张留炎（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "airway_narrow_papercut_v1",
+            "airway_wide_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "airway_narrow_papercut_v1",
+            "airway_wide_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:airway_narrow_papercut_v1@87ba0f5a2a16128b3d78",
+            "paper:airway_wide_papercut_v1@c52e1b7b3586ab02c8d1"
+          ]
+        },
+        {
+          "id": "artery_plaque_pair",
+          "title": "动脉横截面：正常通畅 vs 脂质斑块狭窄（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "artery_normal_papercut_v1",
+            "artery_plaque_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "thyroid_nodule_pair",
+          "title": "甲状腺正面：正常腺叶 vs 结节示意（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "thyroid_normal_papercut_v1",
+            "thyroid_nodule_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "liver_steatosis_pair",
+          "title": "肝脏形态：健康红润肝 vs 脂肪浸润肝（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "liver_healthy_papercut_v1",
+            "liver_fatty_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "kidney_stone_pair",
+          "title": "肾脏冠状切面：正常集合系统 vs 结石/积水示意（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "kidney_coronal_normal_papercut_v1",
+            "kidney_coronal_stone_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "stomach_reflux_pair",
+          "title": "胃食管连接：正常贲门黏膜 vs 反流发炎示意（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "stomach_normal_papercut_v1",
+            "stomach_inflammation_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "knee_cartilage_pair",
+          "title": "膝关节矢状/正面：健康厚软骨 vs 退变磨损（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "knee_healthy_papercut_v1",
+            "knee_osteoarthritis_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "lumbar_disc_pair",
+          "title": "腰椎间盘切面：正常髓核纤维环 vs 突出压迫神经根（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "lumbar_disc_normal_papercut_v1",
+            "lumbar_disc_herniation_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        },
+        {
+          "id": "bone_trabeculae_pair",
+          "title": "松质骨骨小梁：致密正常 vs 稀疏骨质疏松（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "bone_dense_papercut_v1",
+            "bone_osteoporosis_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": []
+        }
+      ]
+    }
+  },
+  "summary": {
+    "total_slots": 30,
+    "covered_slots": 2,
+    "pending_slots": 28,
+    "active_papercut_assets": 3,
+    "by_group": {
+      "care_props": {
+        "total_slots": 6,
+        "covered_slots": 1,
+        "pending_slots": 5
+      },
+      "monitoring_devices": {
+        "total_slots": 4,
+        "covered_slots": 0,
+        "pending_slots": 4
+      },
+      "lifestyle_and_documents": {
+        "total_slots": 5,
+        "covered_slots": 0,
+        "pending_slots": 5
+      },
+      "public_puppet_rigs": {
+        "total_slots": 6,
+        "covered_slots": 0,
+        "pending_slots": 6
+      },
+      "paired_organ_pathology": {
+        "total_slots": 9,
+        "covered_slots": 1,
+        "pending_slots": 8
+      }
+    }
+  }
+}

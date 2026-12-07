@@ -86,19 +86,49 @@ def main():
    if curation[row['id']].get('display_title'): row['title']=curation[row['id']]['display_title']
  # Curated discovery is independent of immutable originals. Sync must preserve
  # it without making classification or creative metadata an admission gate.
+ taxonomy_path=out/'collections/taxonomy.json'
+ valid_categories={item['id'] for item in read(taxonomy_path).get('categories',[])} if taxonomy_path.is_file() else set()
+ legacy_category_map={'food':'lifestyle','scenery':'stage','environment':'stage','care_handover':'care','medical_prop':'monitoring','props':'lifestyle'}
+ def normalize_discovery(row,disc):
+  d=dict(disc or {})
+  cat=d.get('category')
+  if valid_categories and cat not in valid_categories:
+   kind=row.get('kind','')
+   sid=str(row.get('source_id') or '')
+   if cat in legacy_category_map: d['category']=legacy_category_map[cat]
+   elif kind in {'environment','environment_plate'}: d['category']='stage'
+   elif kind=='audio': d['category']='sfx'
+   elif kind=='music_score': d['category']='bgm'
+   elif kind=='motion_recipe': d['category']='motion'
+   elif kind=='medical_cutout': d['category']='anatomy'
+   elif sid.startswith('character_') or 'sit_pose' in sid: d['category']='characters'
+   else: d['category']='lifestyle'
+  styles=d.get('style')
+  if isinstance(styles,str): styles=[styles]
+  if not styles:
+   if '_papercut_' in str(row.get('source_id') or '') or str(row.get('source_id') or '').endswith('_papercut'):
+    styles=['papercut_theatre']
+   elif row.get('kind') in {'audio','music_score'}:
+    styles=['shared_audio']
+   else:
+    styles=['paper_collage']
+  d['style']=styles
+  return d
  discovery_path=out/'collections/discovery.json'
  discovery_config=read(discovery_path) if discovery_path.is_file() else {'schema':'mac_asset_discovery/v1','assets':{}}
  discovery=discovery_config.get('assets',{})
  for row in incoming:
   if row.get('discovery') and row.get('source_id') not in discovery:
-   discovery[row['source_id']]=row['discovery']
+   discovery[row['source_id']]=normalize_discovery(row,row['discovery'])
  discovery_config['assets']=discovery
  if discovery:
   discovery_path.parent.mkdir(parents=True,exist_ok=True)
   discovery_path.write_text(json.dumps(discovery_config,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  for row in rows:
   if row.get('source_id') in discovery:
-   row['discovery']=discovery[row['source_id']]
+   row['discovery']=normalize_discovery(row,discovery[row['source_id']])
+  elif row.get('discovery'):
+   row['discovery']=normalize_discovery(row,row['discovery'])
  series_config=read(SERIES_FILE) if SERIES_FILE.is_file() else {}
  aliases=series_config.get('aliases',{})
  for row in rows:
