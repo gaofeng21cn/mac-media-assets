@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "breast_nodule_papercut_v1",
+  "title": "乳腺小叶内局限性结节立体剪纸对照示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "breast_lobule_pair",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "乳腺小叶内局限性结节立体剪纸对照示意",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "obgyn_breast",
+      "oncology_screening"
+    ],
+    "pair_group_id": "breast_lobule_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "乳腺小叶内局限性结节立体剪纸对照示意",
+      "乳腺小叶与导管切面：正常腺体结构 vs 规则良性结节/囊肿示意（1:1 对齐）",
+      "breast_nodule_papercut_v1"
+    ],
+    "objects": [
+      "乳腺小叶内局限性结节立体剪纸对照示意"
+    ],
+    "topics": [
+      "乳腺小叶与导管切面：正常腺体结构 vs 规则良性结节/囊肿示意（1:1 对齐）"
+    ],
+    "story_roles": [
+      "病理改变1:1对照示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    119,
+    32,
+    649,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      119,
+      32,
+      649,
+      736
+    ],
+    "transparent_ratio": 0.4809,
+    "opaque_ratio": 0.5131,
+    "translucent_ratio": 0.0057,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1459,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 breast_normal_papercut_v1 严格 1:1 外径对齐，展示乳腺腺体内局限性囊实性结节的科普筛查对照示意。",
+  "asset": {
+    "asset_id": "breast_nodule_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      119,
+      32,
+      649,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "688696da6c82575cedb1b3221933901fcfa4c0f27b9b61deab22ba34c64b541c",
+      "bytes": 445960
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "bf3d77c009ea9d89b14132c628dde2ebd7056211e3cef2e0c6fd1d866b30b2f7",
+      "bytes": 78399
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "cf2dcda9df3fd304d775b4bc628bac5b870d9bc0431df6247c091ef734fe8ac8",
+      "bytes": 2312
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "5fa53615837b03560f3edd8b157354f39940b49f5ef1ab0958c4c74be59bca6c",
+      "bytes": 717
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:breast_nodule_papercut_v1@167e217d7f6da826e266",
+    "source_record_sha256": "3774f6ac6add66968ec6a8cb008d030386211885accaa8e3ea7d5633f58879cf",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "99c390963aa76e33749294333521762d691477e05ec11b5625bd487f41153134",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8130cd0fd71e8d0bdcdd"
+}

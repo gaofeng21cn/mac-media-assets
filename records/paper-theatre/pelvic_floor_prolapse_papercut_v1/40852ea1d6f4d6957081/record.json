@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pelvic_floor_prolapse_papercut_v1",
+  "title": "盆底肌吊床松弛下垂与腹压漏尿脱垂立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "pelvic_floor_pair",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "盆底肌吊床松弛下垂与腹压漏尿脱垂立体剪纸示意",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "ortho_rheum"
+    ],
+    "pair_group_id": "pelvic_floor_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "盆底肌吊床松弛下垂与腹压漏尿脱垂立体剪纸示意",
+      "女性盆腔矢状吊床：紧致盆底肌承托 vs 产后盆底松弛膀胱下移（1:1 对齐）",
+      "pelvic_floor_prolapse_papercut_v1"
+    ],
+    "objects": [
+      "盆底肌吊床松弛下垂与腹压漏尿脱垂立体剪纸示意"
+    ],
+    "topics": [
+      "女性盆腔矢状吊床：紧致盆底肌承托 vs 产后盆底松弛膀胱下移（1:1 对齐）"
+    ],
+    "story_roles": [
+      "病理改变1:1对照示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    117,
+    736,
+    651
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      117,
+      736,
+      651
+    ],
+    "transparent_ratio": 0.4723,
+    "opaque_ratio": 0.523,
+    "translucent_ratio": 0.0042,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1142,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 pelvic_floor_firm_papercut_v1 严格 1:1 外框对齐，展示盆底肌群松弛下垂导致膀胱颈下移与盆腔器官轻度脱垂示意。",
+  "asset": {
+    "asset_id": "pelvic_floor_prolapse_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      117,
+      736,
+      651
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "30ebac65d6991d94fb87fb81d6e0d3da6f57924597bd9c947dd26f31c8acfa52",
+      "bytes": 372080
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "11f4c10271dd42719423b8d1eba7158a3e28b585951eb3c6ee06d81357dffe9d",
+      "bytes": 59582
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "165f5bbc257136111ee31ac285930e7bded633a04416a207fd76e56b1649e174",
+      "bytes": 2320
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9fb4e825881c28568d37b0cb76b55d793959420a40a523dcf170a616173a00e8",
+      "bytes": 748
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pelvic_floor_prolapse_papercut_v1@f7a07dccf8605590f54b",
+    "source_record_sha256": "caa456b2d9689bc2c278635743d91c44c1408bf233e312500e46701ca0be6802",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "490baed958219f3379708c33adee860a6999eb813f537f78850447cf71eb2a07",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "40852ea1d6f4d6957081"
+}

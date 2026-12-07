@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "blood_rbc_normal_papercut_v1",
+  "title": "正常血管腔饱满红润双凹圆盘红细胞群立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "blood_rbc_anemia_pair",
+    "normal"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "正常血管腔饱满红润双凹圆盘红细胞群立体剪纸示意",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "hematology",
+      "obgyn_breast",
+      "pediatrics",
+      "primary_nutrition"
+    ],
+    "pair_group_id": "blood_rbc_anemia_pair",
+    "state_role": "normal",
+    "aliases": [
+      "正常血管腔饱满红润双凹圆盘红细胞群立体剪纸示意",
+      "微血管内红细胞对照：饱满双凹红细胞正常密度 vs 缺铁性小细胞低色素稀疏（1:1 对齐）",
+      "blood_rbc_normal_papercut_v1"
+    ],
+    "objects": [
+      "正常血管腔饱满红润双凹圆盘红细胞群立体剪纸示意"
+    ],
+    "topics": [
+      "微血管内红细胞对照：饱满双凹红细胞正常密度 vs 缺铁性小细胞低色素稀疏（1:1 对齐）"
+    ],
+    "story_roles": [
+      "器官正常解剖基线示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    32,
+    728,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      32,
+      728,
+      736
+    ],
+    "transparent_ratio": 0.3572,
+    "opaque_ratio": 0.6374,
+    "translucent_ratio": 0.005,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 blood_rbc_iron_deficiency_papercut_v1 严格 1:1 外圆环对齐，用于缺铁性贫血、孕产妇与儿童营养科普中展示正常密度与饱满红润的双凹圆盘状红细胞。",
+  "asset": {
+    "asset_id": "blood_rbc_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      32,
+      728,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1ae561ff2afd1f3c42fd0d54444e7d46edf67a130fe69bca729362b0692ca791",
+      "bytes": 515068
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c81944dee8e141421b875935357d3bc740f8ba39feb7e0a25bdf9928b7f53b00",
+      "bytes": 102590
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "88ef6aa503ff43c2818902c8243ed6adb4bf7bda2503a0f847155ec0a0f9ea19",
+      "bytes": 2265
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "98ee1d15ac18137f5e2bc1119b387f4883da6db44b870458094457bb82b7410f",
+      "bytes": 804
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:blood_rbc_normal_papercut_v1@da31c5f8db91df23526a",
+    "source_record_sha256": "c3f546b2a410be2446cdfd28ee0b48ce5d9b4c5927bcccb3a6c53f99a6b563f4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5ba4fe8fffe7446c121e71b71b6ff2d40e47643c4ee12bd496d231547ae5118c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "df8745101dea5cb180e0"
+}

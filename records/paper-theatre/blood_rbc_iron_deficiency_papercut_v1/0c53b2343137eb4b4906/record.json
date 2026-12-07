@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "blood_rbc_iron_deficiency_papercut_v1",
+  "title": "缺铁性贫血苍白中心淡染稀疏小红细胞群立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "blood_rbc_anemia_pair",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "缺铁性贫血苍白中心淡染稀疏小红细胞群立体剪纸示意",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "hematology",
+      "obgyn_breast",
+      "pediatrics",
+      "primary_nutrition"
+    ],
+    "pair_group_id": "blood_rbc_anemia_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "缺铁性贫血苍白中心淡染稀疏小红细胞群立体剪纸示意",
+      "微血管内红细胞对照：饱满双凹红细胞正常密度 vs 缺铁性小细胞低色素稀疏（1:1 对齐）",
+      "blood_rbc_iron_deficiency_papercut_v1"
+    ],
+    "objects": [
+      "缺铁性贫血苍白中心淡染稀疏小红细胞群立体剪纸示意"
+    ],
+    "topics": [
+      "微血管内红细胞对照：饱满双凹红细胞正常密度 vs 缺铁性小细胞低色素稀疏（1:1 对齐）"
+    ],
+    "story_roles": [
+      "病理改变1:1对照示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    32,
+    728,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      32,
+      728,
+      736
+    ],
+    "transparent_ratio": 0.3577,
+    "opaque_ratio": 0.6369,
+    "translucent_ratio": 0.005,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 blood_rbc_normal_papercut_v1 严格 1:1 外圆环对齐，展示缺铁性贫血时红细胞数量稀疏、体积偏小且中心淡染区扩大的小细胞低色素科普示意。",
+  "asset": {
+    "asset_id": "blood_rbc_iron_deficiency_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      32,
+      728,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e25999857555542231b898421a1bae07c63fe24ca0c7301853494fdb4ecbfefd",
+      "bytes": 428206
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b9865479e3fe2254235860cf5b0b0a826da0503972380f913e9a13047f4bbfd3",
+      "bytes": 84681
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "dfb7485f27e1a5befb1954f1cfe1b77b25e904a81d640687bb137dddc1bf1638",
+      "bytes": 2377
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f4030cc9ed58f11efe9708ab96ad07f69c2826430ef36a8a20d45ede54f120f7",
+      "bytes": 792
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:blood_rbc_iron_deficiency_papercut_v1@47721a426eb56df25b91",
+    "source_record_sha256": "9f68dadb9dfac9ddce1f3acae12f1133466658c605f89220c0eed5e63ec39b71",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4fcb6c87ed0281dd114c484d8c8536ed5d162b5165f62e1313792497da1fe9d8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0c53b2343137eb4b4906"
+}

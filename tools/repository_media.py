@@ -441,7 +441,7 @@ def publish(root, framework):
         if before.returncode:
             if 'OCI artifact is not authenticated readable at ' not in before.stderr:
                 raise ValueError('OCI现状核对失败；未重试写入')
-            pushed=subprocess.run(['oras','cp','--from-oci-layout',str(Path(folder)/'layout')+':media',reference],
+            pushed=subprocess.run(['oras','cp','--concurrency','16','--from-oci-layout',str(Path(folder)/'layout')+':media',reference],
                                   capture_output=True,text=True,timeout=900)
             if pushed.returncode:
                 raise ValueError('OCI媒体推送失败：'+(pushed.stderr.strip() or pushed.stdout.strip()))

@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pelvic_floor_firm_papercut_v1",
+  "title": "正常紧致盆底肌吊床稳固承托盆腔器官立体剪纸示意",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "pelvic_floor_pair",
+    "normal"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "正常紧致盆底肌吊床稳固承托盆腔器官立体剪纸示意",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "ortho_rheum"
+    ],
+    "pair_group_id": "pelvic_floor_pair",
+    "state_role": "normal",
+    "aliases": [
+      "正常紧致盆底肌吊床稳固承托盆腔器官立体剪纸示意",
+      "女性盆腔矢状吊床：紧致盆底肌承托 vs 产后盆底松弛膀胱下移（1:1 对齐）",
+      "pelvic_floor_firm_papercut_v1"
+    ],
+    "objects": [
+      "正常紧致盆底肌吊床稳固承托盆腔器官立体剪纸示意"
+    ],
+    "topics": [
+      "女性盆腔矢状吊床：紧致盆底肌承托 vs 产后盆底松弛膀胱下移（1:1 对齐）"
+    ],
+    "story_roles": [
+      "器官正常解剖基线示意"
+    ],
+    "actions": [
+      "1:1同屏并排对照",
+      "叠影渐变切换"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    117,
+    736,
+    651
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      117,
+      736,
+      651
+    ],
+    "transparent_ratio": 0.4717,
+    "opaque_ratio": 0.5236,
+    "translucent_ratio": 0.0043,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 977,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 pelvic_floor_prolapse_papercut_v1 严格 1:1 外框对齐，用于产后盆底康复与压力性尿失禁科普中展示紧致盆底肌吊床对膀胱子宫的稳固承托。",
+  "asset": {
+    "asset_id": "pelvic_floor_firm_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      117,
+      736,
+      651
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0e01daf5657a920e18661074efaa8b593061bbcef2c826a0b17e737dfdea58c6",
+      "bytes": 375922
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "710fde4a77f78ec3466e908f354b93736b15471b547681ee82faee7d4799bee6",
+      "bytes": 62310
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1915c1a144bb77fa86a5f4167cac90915cd3c08350bd6e3238549ab0532d3ec7",
+      "bytes": 2256
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0b324ce61fb2dbce7c9c3ae13559823b9e7199673cc0017d94940f6a0ec8c89c",
+      "bytes": 783
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pelvic_floor_firm_papercut_v1@87c1eff39e9f81ebc3f9",
+    "source_record_sha256": "39e1aebad437bec8c2c68b8d971660a2145536c48c292ada6ba2457d9840dc7a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1e3ee52970e460e8a53c87421caa05c0cc7180d51745763806a58d9ac7899212",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f55cbb1ec739a2932c83"
+}
