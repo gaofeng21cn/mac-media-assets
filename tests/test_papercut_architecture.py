@@ -71,6 +71,8 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
             'puppet_adult_woman_papercut_v1', 'puppet_adult_man_papercut_v1',
             'puppet_elder_papercut_v1', 'puppet_child_papercut_v1',
             'puppet_pregnant_woman_papercut_v1', 'puppet_clinician_generic_papercut_v1',
+            'puppet_toddler_papercut_v1', 'puppet_teen_student_papercut_v1',
+            'puppet_elder_mobility_aid_papercut_v1', 'puppet_postpartum_mother_papercut_v1',
         ]
         from media_store import fetch as fetch_media, locate
         puppet_rows = [query(ROOT, asset_id=name)[0] for name in names]

@@ -1238,9 +1238,13 @@
           "target_source_ids": [
             "puppet_toddler_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "puppet_toddler_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:puppet_toddler_papercut_v1@27783176d44ba79b8a1a"
+          ],
           "wave": "E3A",
           "pack_tier": "papercut-specialty",
           "medical_systems": [
@@ -1256,9 +1260,13 @@
           "target_source_ids": [
             "puppet_teen_student_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "puppet_teen_student_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:puppet_teen_student_papercut_v1@00ab5907fcbdb1aa9587"
+          ],
           "wave": "E3A",
           "pack_tier": "papercut-specialty",
           "medical_systems": [
@@ -1274,9 +1282,13 @@
           "target_source_ids": [
             "puppet_elder_mobility_aid_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "puppet_elder_mobility_aid_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:puppet_elder_mobility_aid_papercut_v1@c95ce6711493722bfd28"
+          ],
           "wave": "E3A",
           "pack_tier": "papercut-specialty",
           "medical_systems": [
@@ -1292,9 +1304,13 @@
           "target_source_ids": [
             "puppet_postpartum_mother_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "puppet_postpartum_mother_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:puppet_postpartum_mother_papercut_v1@e95d7f784e789b8a4096"
+          ],
           "wave": "E3A",
           "pack_tier": "papercut-specialty",
           "medical_systems": [
@@ -1310,9 +1326,13 @@
           "target_source_ids": [
             "closeup_hand_fingerstick_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "closeup_hand_fingerstick_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:closeup_hand_fingerstick_papercut_v1@3963059750be7e7a6160"
+          ],
           "wave": "E3A",
           "pack_tier": "papercut-core",
           "medical_systems": [
@@ -1328,9 +1348,13 @@
           "target_source_ids": [
             "closeup_hand_hemostasis_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "closeup_hand_hemostasis_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:closeup_hand_hemostasis_papercut_v1@2e7ba697b0ddfb723419"
+          ],
           "wave": "E3A",
           "pack_tier": "papercut-specialty",
           "medical_systems": [
@@ -1346,9 +1370,13 @@
           "target_source_ids": [
             "closeup_hand_device_grip_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "closeup_hand_device_grip_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:closeup_hand_device_grip_papercut_v1@70f9da4b176a6fe38e83"
+          ],
           "wave": "E3A",
           "pack_tier": "papercut-core",
           "medical_systems": [
@@ -1364,9 +1392,13 @@
           "target_source_ids": [
             "posture_bp_seated_arm_papercut_v1"
           ],
-          "status": "planned",
-          "current_source_ids": [],
-          "current_asset_ids": [],
+          "status": "covered",
+          "current_source_ids": [
+            "posture_bp_seated_arm_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:posture_bp_seated_arm_papercut_v1@21adbed42b5093395850"
+          ],
           "wave": "E3A",
           "pack_tier": "papercut-core",
           "medical_systems": [
@@ -2163,9 +2195,9 @@
   },
   "summary": {
     "total_slots": 108,
-    "covered_slots": 67,
-    "pending_slots": 41,
-    "active_papercut_assets": 91,
+    "covered_slots": 75,
+    "pending_slots": 33,
+    "active_papercut_assets": 99,
     "by_group": {
       "care_props": {
         "total_slots": 16,
@@ -2184,8 +2216,8 @@
       },
       "public_puppet_rigs": {
         "total_slots": 14,
-        "covered_slots": 6,
-        "pending_slots": 8
+        "covered_slots": 14,
+        "pending_slots": 0
       },
       "paired_organ_pathology": {
         "total_slots": 24,

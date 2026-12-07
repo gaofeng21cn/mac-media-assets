@@ -1,0 +1,256 @@
+{
+  "schema": "animation_element/v1",
+  "id": "puppet_postpartum_mother_papercut_v1",
+  "title": "公共产后与育儿期女性全身 2.5 头身纸偶骨架（含三档说话口型）",
+  "kind": "transparent_subject",
+  "entry": "files/atlas.webp",
+  "tags": [
+    "papercut_theatre",
+    "characters",
+    "puppet_rig",
+    "产后妈妈",
+    "哺乳期",
+    "育儿母亲",
+    "2.5头身"
+  ],
+  "discovery": {
+    "category": "characters",
+    "display_title": "产后与育儿期女性全身 2.5 头身纸偶骨架（含说话口型贴片）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "pediatrics",
+      "hematology"
+    ],
+    "aliases": [
+      "产后妈妈纸偶",
+      "哺乳期母亲剪纸骨架",
+      "宝妈角色纸偶",
+      "puppet_postpartum_mother_papercut"
+    ],
+    "objects": [
+      "柔和丸子头珊瑚暖米家居开衫的产后女性 2.5 头身纸偶骨架"
+    ],
+    "topics": [
+      "postpartum_recovery",
+      "breastfeeding",
+      "pelvic_floor_rehab",
+      "maternal_health"
+    ],
+    "story_roles": [
+      "产后康复与母婴科普主角",
+      "家庭育儿母亲角色"
+    ],
+    "actions": [
+      "温和站立",
+      "眨眼",
+      "开口交流",
+      "摊手讲解",
+      "低头照护"
+    ],
+    "patient_tasks": [
+      "产后康复",
+      "营养补充",
+      "居家育儿"
+    ],
+    "audiences": [
+      "孕产妇与家庭照护者"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "puppet_rig",
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "papercut_rig_pack",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    1324,
+    637
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1336,
+      649
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      1324,
+      637
+    ],
+    "transparent_ratio": 0.5252,
+    "opaque_ratio": 0.4599,
+    "translucent_ratio": 0.0144,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 82,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending",
+    "assembly_qa": "checked_6_pose_3_bg_sheet"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "专为产后盆底康复、哺乳期营养与贫血调理、新生儿照护与产后情绪支持科普设计的温和年轻妈妈 2.5 头身纸偶骨架，含三档说话口型贴片。",
+  "asset": {
+    "asset_id": "puppet_postpartum_mother_papercut_v1",
+    "path": "files/atlas.webp",
+    "visual_layer": "character",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "公共通用 2.5 头身立体剪纸角色，不含私有作者身份特征，不替代真实临床体征演示。",
+    "content_bounds": [
+      12,
+      12,
+      1324,
+      637
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "puppet_postpartum_mother_papercut_v1_atlas",
+      "bundle_part_id": "atlas",
+      "path": "files/atlas.webp",
+      "role": "atlas",
+      "visual_layer": "character",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        1324,
+        637
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+    },
+    {
+      "asset_id": "puppet_postpartum_mother_papercut_v1_rig",
+      "bundle_part_id": "rig",
+      "path": "files/rig.json",
+      "role": "rig",
+      "visual_layer": "rig_spec",
+      "medical": false
+    }
+  ],
+  "registration": {
+    "rig_file": "files/rig.json",
+    "facing": "right",
+    "sourceFacesRight": true,
+    "hasStaticLowerBody": true
+  },
+  "human_scale": {
+    "nominal_height_cm": 162.0,
+    "height_status": "stylized_chibi_2_5_head_reference",
+    "scale_family": "papercut_2_5_head_postpartum",
+    "pose": "papercut_fullbody",
+    "subject": "character",
+    "head_height_ratio": 0.412,
+    "source_sha256": "f82fa6bb681dbcd56c48f2fe1753e35be0ccfb80bef74260495ca44f35b77f31",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "f82fa6bb681dbcd56c48f2fe1753e35be0ccfb80bef74260495ca44f35b77f31",
+      "source_size": {
+        "width": 1336,
+        "height": 649
+      },
+      "logical_size": {
+        "width": 340,
+        "height": 637
+      },
+      "logical_bounds": [
+        18,
+        16,
+        322,
+        619
+      ],
+      "from": {
+        "x": 0.5,
+        "y": 0.0251
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9717
+      },
+      "span_cm": 162.0,
+      "basis": "2.5头身立体剪纸全身站立骨架，头高占总站高 41.2%，双脚落于逻辑原点 FLOOR，设计身高 162.0cm。"
+    },
+    "source_id": "puppet_postpartum_mother_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/atlas.webp",
+      "role": "payload",
+      "sha256": "f82fa6bb681dbcd56c48f2fe1753e35be0ccfb80bef74260495ca44f35b77f31",
+      "bytes": 481760
+    },
+    {
+      "path": "files/rig.json",
+      "role": "rig",
+      "sha256": "8aa68a18f85c3f2d754fbeada4d1c4839a5b7f15a33b25920921a00ab887af45",
+      "bytes": 3092
+    },
+    {
+      "path": "samples/assembly-check.jpg",
+      "role": "sample",
+      "sha256": "a3f6848c62238113e0329efa90af65d1563413ce3cc92cb8fefcf053a83b73ac",
+      "bytes": 86487
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "059e6c4637cced2efe22850ce1adf4cbc02c1c4371702bda9184b63f5fb07cbb",
+      "bytes": 56866
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e3c5c3873a1a7988785d3f54d8dbd360c2b39dad5180cf5199085fa27f7bc9ae",
+      "bytes": 556
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:puppet_postpartum_mother_papercut_v1@c7a84520435dac55926e",
+    "source_record_sha256": "383bec7c1928fb52bcad04e7e55c56cc63c239eacb54cce9ab53d78d35db73e2",
+    "encodings": [
+      {
+        "path": "files/atlas.png",
+        "encoded_path": "files/atlas.webp",
+        "source_sha256": "9544cf45bdd353878452a1ef85b4d3b980a6a62d0f523552d52c6f57b17f6301",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1336,
+        "height": 649,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e95d7f784e789b8a4096"
+}

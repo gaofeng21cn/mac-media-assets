@@ -1,0 +1,240 @@
+{
+  "schema": "animation_element/v1",
+  "id": "closeup_hand_device_grip_papercut_v1",
+  "title": "通用双层夹持特写手（手掌底+拇指前景分体包）",
+  "kind": "transparent_subject",
+  "entry": "files/palm_fingers_back.webp",
+  "tags": [
+    "papercut_theatre",
+    "characters",
+    "closeup_hand",
+    "双层握持手",
+    "器械操作特写"
+  ],
+  "discovery": {
+    "category": "characters",
+    "display_title": "通用双层夹持特写手（手掌底+拇指前景遮挡分体，可夹任意吸入器/注射笔）",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "primary_nutrition",
+      "respiratory_allergy",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "双层夹持特写手",
+      "握药瓶握吸入器通用手",
+      "前景拇指遮挡握持手"
+    ],
+    "objects": [
+      "托持四指与手掌后层剪纸",
+      "弯曲环抱拇指前层遮挡剪纸"
+    ],
+    "topics": [
+      "device_administration",
+      "inhaler_technique",
+      "injection_pen_grip"
+    ],
+    "story_roles": [
+      "通用器械操作双层夹持容器"
+    ],
+    "actions": [
+      "夹持给药器械",
+      "旋转展示器械"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    420,
+    342
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      432,
+      354
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      420,
+      342
+    ],
+    "transparent_ratio": 0.5767,
+    "opaque_ratio": 0.4233,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "采用后层四指手掌底 + 前层拇指遮挡双层夹持结构，可在舞台中间层插入任意吸入器、胰岛素笔、自注射笔、鼻喷瓶或药瓶实现自然握持动作。",
+  "asset": {
+    "asset_id": "palm_fingers_back",
+    "bundle_part_id": "palm_fingers_back",
+    "path": "files/palm_fingers_back.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      420,
+      342
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "palm_fingers_back",
+      "bundle_part_id": "palm_fingers_back",
+      "path": "files/palm_fingers_back.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        420,
+        342
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "thumb_foreground_wrap",
+      "bundle_part_id": "thumb_foreground_wrap",
+      "path": "files/thumb_foreground_wrap.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        311,
+        420
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 16.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "6cd201fe6436b9260e82e6802c4916986845103ccb6468e0b2f8daf6171ab541",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "6cd201fe6436b9260e82e6802c4916986845103ccb6468e0b2f8daf6171ab541",
+      "source_size": {
+        "width": 432,
+        "height": 354
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0339
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9661
+      },
+      "span_cm": 16.0,
+      "basis": "主部件像素高度 [12, 342] 对应设计高度 16.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "closeup_hand_device_grip_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/palm_fingers_back.webp",
+      "role": "payload",
+      "sha256": "6cd201fe6436b9260e82e6802c4916986845103ccb6468e0b2f8daf6171ab541",
+      "bytes": 22360
+    },
+    {
+      "path": "files/thumb_foreground_wrap.webp",
+      "role": "payload",
+      "sha256": "82e85bbd971484336edb3b8e951b6b827070f86dd31a0068e5f80a7fbc50113b",
+      "bytes": 20202
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c4933248b22ce627c7131fd579ee432b1da7b1222690185b8db8abf4832029e2",
+      "bytes": 83217
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "48736cba0a08f2a41611593d07bacf5454f6d48b66d838581dd1f574bb3e51f3",
+      "bytes": 546
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:closeup_hand_device_grip_papercut_v1@d4d5f1e31e7a2b9c2647",
+    "source_record_sha256": "835997f07814ecaa1d85d7b5772e4ab66b5c48cc428f23a3e6f638c6c4db8c13",
+    "encodings": [
+      {
+        "path": "files/palm_fingers_back.png",
+        "encoded_path": "files/palm_fingers_back.webp",
+        "source_sha256": "a1369f20e1cdda76a639454e60a24eb0cf1ed8791a4d2a54c1465d884002a4c2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 432,
+        "height": 354,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/thumb_foreground_wrap.png",
+        "encoded_path": "files/thumb_foreground_wrap.webp",
+        "source_sha256": "fd571f5168122a388afe96dc2fc388f4c788da595e84aa9ef35f2b9cf209a967",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 323,
+        "height": 432,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "70f9da4b176a6fe38e83"
+}

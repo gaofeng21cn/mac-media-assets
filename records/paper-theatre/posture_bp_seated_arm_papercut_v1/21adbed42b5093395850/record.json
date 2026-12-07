@@ -1,0 +1,155 @@
+{
+  "schema": "animation_element/v1",
+  "id": "posture_bp_seated_arm_papercut_v1",
+  "title": "标准坐姿平放桌面与心脏同高测压手臂局部组件",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "characters",
+    "posture",
+    "标准坐姿测血压",
+    "袖带与心脏同高"
+  ],
+  "discovery": {
+    "category": "characters",
+    "display_title": "标准坐姿平放桌面与心脏同高测压手臂局部组件",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "cardiovascular",
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "标准测血压坐姿手臂",
+      "袖带与心脏同高示意",
+      "家庭测血压正确体位"
+    ],
+    "objects": [
+      "平放桌面佩戴松绿上臂袖带且与心脏同高的标准坐姿半身剪纸组件"
+    ],
+    "topics": [
+      "home_bp_monitoring",
+      "bp_measurement_posture",
+      "hypertension_self_care"
+    ],
+    "story_roles": [
+      "标准体位示范组件"
+    ],
+    "actions": [
+      "静坐平放手臂",
+      "对齐心脏水平测压"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    420,
+    386
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      432,
+      398
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      420,
+      386
+    ],
+    "transparent_ratio": 0.4578,
+    "opaque_ratio": 0.5422,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于家庭血压监测规范坐姿科普：展示上臂自然平放桌面、松绿袖带绑于肘窝上方且与心脏处于同一水平线的标准测压体位。",
+  "asset": {
+    "asset_id": "posture_bp_seated_arm_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      420,
+      386
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fad86e526f380d0c93981245193585d07dfdbd250870dd5ddff6cb1bad970d26",
+      "bytes": 20052
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2e0fdcaf04d2b14ffe5066d676f232948f98bb65bb9aba4db8e7cb9368abac3b",
+      "bytes": 53304
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f2b8940ac2dd1bf2e4d5f6c0f9bffda5d1ab1b12e428a4361e627dbf3dc176b2",
+      "bytes": 543
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:posture_bp_seated_arm_papercut_v1@f3fc84ea0fbe39ff2a56",
+    "source_record_sha256": "8b93f59432deb02971c17bd8d4138b237caca8842b75c4a58c013474ff48204e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c3697f02c061bfaf923d91a383d20821fb6f088b20140869f74a78f2fcabf2e9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 432,
+        "height": 398,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "21adbed42b5093395850"
+}
