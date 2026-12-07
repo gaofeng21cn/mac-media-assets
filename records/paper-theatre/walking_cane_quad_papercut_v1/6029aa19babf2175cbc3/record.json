@@ -1,0 +1,158 @@
+{
+  "schema": "animation_element/v1",
+  "id": "walking_cane_quad_papercut_v1",
+  "title": "四角底座稳固助行手杖立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "walking_cane_quad"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "四角稳固防滑助行手杖",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "cardiovascular",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "四角稳固防滑助行手杖",
+      "四角底座稳固助行手杖立体剪纸",
+      "walking_cane_quad_papercut_v1"
+    ],
+    "objects": [
+      "四角底座稳固助行手杖立体剪纸"
+    ],
+    "topics": [
+      "四角稳固防滑助行手杖"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    379,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      391,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      379,
+      848
+    ],
+    "transparent_ratio": 0.7788,
+    "opaque_ratio": 0.2097,
+    "translucent_ratio": 0.0104,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 四角稳固防滑助行手杖 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "walking_cane_quad_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      379,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b9c8acb392f18a6adca74906b6ecc12bb59f4ccb6d0236cad2840982bfbe8e9b",
+      "bytes": 109910
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "65c30cdf2fada44db05bdaccdc7aa2d74e8334648e76a473b7c93af2d4c7f778",
+      "bytes": 31068
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "755dd7169760e1149cc3450eb6fc4cf0b32fb1e884abc1d2bdbbbe619e67a43c",
+      "bytes": 1797
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:walking_cane_quad_papercut_v1@4a6343ac3c02d7d8fdd1",
+    "source_record_sha256": "a2c9487b4a677c519e911f2336694057c6728055e2e512bfd2889a4e482f3de4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1ddfc54d65939a43aeddac3dbd53c450f23d87a9d72aecaf83f3daacab3e29fc",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 391,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6029aa19babf2175cbc3"
+}

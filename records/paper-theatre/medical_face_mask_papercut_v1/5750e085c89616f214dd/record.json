@@ -1,0 +1,158 @@
+{
+  "schema": "animation_element/v1",
+  "id": "medical_face_mask_papercut_v1",
+  "title": "松绿浅青叠褶医用防护口罩立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "medical_face_mask"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "医用外科防护口罩",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "respiratory_allergy",
+      "pediatrics",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "医用外科防护口罩",
+      "松绿浅青叠褶医用防护口罩立体剪纸",
+      "medical_face_mask_papercut_v1"
+    ],
+    "objects": [
+      "松绿浅青叠褶医用防护口罩立体剪纸"
+    ],
+    "topics": [
+      "医用外科防护口罩"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    543
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      555
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      543
+    ],
+    "transparent_ratio": 0.4667,
+    "opaque_ratio": 0.5237,
+    "translucent_ratio": 0.0088,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2018,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 医用外科防护口罩 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "medical_face_mask_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      543
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "811be8ea15e02f5ba36a778fae58265bbe2c70953d1ef2c179d30ff5260d2dde",
+      "bytes": 322704
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2b07b03334b3e463c192939781a0526d48d495879cf0daa0dca4a1ca86d1ba45",
+      "bytes": 44750
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "58cf3cdc7d20aa8e76d70adeebffc13b2d4926b0bbd040535be0e1cd232bbdd9",
+      "bytes": 1791
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:medical_face_mask_papercut_v1@61250eaeb0b11b6b4243",
+    "source_record_sha256": "0b5ab67a9e7e3e8cfa5dae92b9f5bff1951b340f97ae321283cb622de46aa25e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f71a50052d77a7c18126137f5233b64d0bd2f34267925155b07d6686c94028e4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 555,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5750e085c89616f214dd"
+}

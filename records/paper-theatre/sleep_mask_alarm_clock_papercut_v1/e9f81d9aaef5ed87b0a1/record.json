@@ -1,0 +1,241 @@
+{
+  "schema": "animation_element/v1",
+  "id": "sleep_mask_alarm_clock_papercut_v1",
+  "title": "遮光眼罩与床头无字指针闹钟分体剪纸包",
+  "kind": "transparent_subject",
+  "entry": "files/bedside_clock.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle",
+    "sleep_mask_alarm_clock_bundle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "遮光睡眠眼罩与昼夜节律指针闹钟分体包",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "pediatrics",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "遮光睡眠眼罩与昼夜节律指针闹钟分体包",
+      "遮光眼罩与床头无字指针闹钟分体剪纸包",
+      "sleep_mask_alarm_clock_papercut_v1"
+    ],
+    "objects": [
+      "遮光眼罩与床头无字指针闹钟分体剪纸包"
+    ],
+    "topics": [
+      "遮光睡眠眼罩与昼夜节律指针闹钟分体包"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    570,
+    748
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      582,
+      760
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      570,
+      748
+    ],
+    "transparent_ratio": 0.2947,
+    "opaque_ratio": 0.6932,
+    "translucent_ratio": 0.0111,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 遮光睡眠眼罩与昼夜节律指针闹钟分体包 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "bedside_clock",
+    "bundle_part_id": "bedside_clock",
+    "path": "files/bedside_clock.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      570,
+      748
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "bedside_clock",
+      "bundle_part_id": "bedside_clock",
+      "path": "files/bedside_clock.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        570,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "sleep_eye_mask",
+      "bundle_part_id": "sleep_eye_mask",
+      "path": "files/sleep_eye_mask.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        465
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 12.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "33fe54ff6615e688e2ec2a81fe953f80b5751e1494891510e8c9043d27c37c4e",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "33fe54ff6615e688e2ec2a81fe953f80b5751e1494891510e8c9043d27c37c4e",
+      "source_size": {
+        "width": 582,
+        "height": 760
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0158
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9842
+      },
+      "span_cm": 12.0,
+      "basis": "主部件像素高度 [12, 748] 对应设计高度 12.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "sleep_mask_alarm_clock_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/bedside_clock.webp",
+      "role": "payload",
+      "sha256": "33fe54ff6615e688e2ec2a81fe953f80b5751e1494891510e8c9043d27c37c4e",
+      "bytes": 390398
+    },
+    {
+      "path": "files/sleep_eye_mask.webp",
+      "role": "payload",
+      "sha256": "f2e33d1c4f98c9f6e22f33d908470666cbf62361e77718da83bec24e48f8438b",
+      "bytes": 315982
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "395ea98f3a2143a4f79599cdb84a639f57971a1dcf340ac8af7bf434aadf6252",
+      "bytes": 99593
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "68260c6550de84c2b5fa1ab9d7bdc37196e16f851c39d88ddca60a9a921facd9",
+      "bytes": 3021
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:sleep_mask_alarm_clock_papercut_v1@5808a765360bfaa6b870",
+    "source_record_sha256": "d39b86270afb3744d6a24f900014e308f310911967932138550f468a40af2b8d",
+    "encodings": [
+      {
+        "path": "files/bedside_clock.png",
+        "encoded_path": "files/bedside_clock.webp",
+        "source_sha256": "80dd3dd9fed5653d48921aed95b510a0588c910951690b3f8b6a5cc011404c77",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 582,
+        "height": 760,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/sleep_eye_mask.png",
+        "encoded_path": "files/sleep_eye_mask.webp",
+        "source_sha256": "8f2d27e010cfeabc0b6da67a4b87238f9d9c7180632fcb638e6fbdb5157b3697",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 477,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e9f81d9aaef5ed87b0a1"
+}

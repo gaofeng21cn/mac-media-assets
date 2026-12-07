@@ -1,0 +1,252 @@
+{
+  "schema": "animation_element/v1",
+  "id": "micro_antibody_shield_papercut_v1",
+  "title": "Y型免疫抗体与防护盾牌分体剪纸微件包",
+  "kind": "medical_cutout",
+  "entry": "files/y_antibody.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology",
+    "micro_antibody_shield_bundle"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "Y 型特异性抗体与免疫防护盾牌分体微件包",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "primary_nutrition",
+      "hematology",
+      "respiratory_allergy",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "Y 型特异性抗体与免疫防护盾牌分体微件包",
+      "Y型免疫抗体与防护盾牌分体剪纸微件包",
+      "micro_antibody_shield_papercut_v1"
+    ],
+    "objects": [
+      "Y型免疫抗体与防护盾牌分体剪纸微件包"
+    ],
+    "topics": [
+      "Y 型特异性抗体与免疫防护盾牌分体微件包"
+    ],
+    "story_roles": [
+      "微观机制与症状符号"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    685,
+    748
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      697,
+      760
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      685,
+      748
+    ],
+    "transparent_ratio": 0.6712,
+    "opaque_ratio": 0.3198,
+    "translucent_ratio": 0.0081,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 20,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 Y 型特异性抗体与免疫防护盾牌分体微件包 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "y_antibody",
+    "bundle_part_id": "y_antibody",
+    "path": "files/y_antibody.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": true,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      685,
+      748
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "y_antibody",
+      "bundle_part_id": "y_antibody",
+      "path": "files/y_antibody.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": true,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        685,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "immune_shield",
+      "bundle_part_id": "immune_shield",
+      "path": "files/immune_shield.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": true,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        615,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 9.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "6599cab780484e8088d6bbd1e5e4cb84c894f9a13ade268971a5a4eb70c58f92",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "6599cab780484e8088d6bbd1e5e4cb84c894f9a13ade268971a5a4eb70c58f92",
+      "source_size": {
+        "width": 697,
+        "height": 760
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0158
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9842
+      },
+      "span_cm": 9.0,
+      "basis": "主部件像素高度 [12, 748] 对应设计高度 9.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "micro_antibody_shield_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/y_antibody.webp",
+      "role": "payload",
+      "sha256": "6599cab780484e8088d6bbd1e5e4cb84c894f9a13ade268971a5a4eb70c58f92",
+      "bytes": 266796
+    },
+    {
+      "path": "files/immune_shield.webp",
+      "role": "payload",
+      "sha256": "7aaa4a8573ee7ff3458b1ceab24790dbbdca6c6981e36def08be96330297bf30",
+      "bytes": 407980
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9eb3b4a831fbcf8e6eb6c06158bb7f8b8476eec96c46a9fec42ac3870d1222d5",
+      "bytes": 81399
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "866342bef98e2f631ced8f9cc5e3e1141dd76a0dbc2a18ba747c270fd404c16f",
+      "bytes": 3024
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2dc13749e35049b688ce5a62920247093eb3958d7e8abe5e8ef370b4ba806ba5",
+      "bytes": 512
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:micro_antibody_shield_papercut_v1@77a524d3b18ab02712f8",
+    "source_record_sha256": "0d3092e89b3f65f7230dffcdc8a1c13749eeda29f713e946907e148952f77b35",
+    "encodings": [
+      {
+        "path": "files/y_antibody.png",
+        "encoded_path": "files/y_antibody.webp",
+        "source_sha256": "88150092eb8e8b756ba4fa28772487ac0a685acab5be3be77acce605ec7118dc",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 697,
+        "height": 760,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/immune_shield.png",
+        "encoded_path": "files/immune_shield.webp",
+        "source_sha256": "ebc89a679eba5de4a0479ad97ec6e86ac767b0d99e3444c3f38648ea1bef3099",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 627,
+        "height": 760,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "41a85e39cb321e947da8"
+}

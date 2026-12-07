@@ -1,0 +1,242 @@
+{
+  "schema": "animation_element/v1",
+  "id": "sugary_drink_fried_snack_papercut_v1",
+  "title": "含糖吸管饮料杯与油炸小食警示对照分体剪纸包",
+  "kind": "transparent_subject",
+  "entry": "files/sugary_drink_cup.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle",
+    "sugary_drink_fried_snack_bundle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "高糖饮料杯与高油炸食警示对照小件分体包",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "gi_hepatobiliary",
+      "cardiovascular",
+      "pediatrics"
+    ],
+    "aliases": [
+      "高糖饮料杯与高油炸食警示对照小件分体包",
+      "含糖吸管饮料杯与油炸小食警示对照分体剪纸包",
+      "sugary_drink_fried_snack_papercut_v1"
+    ],
+    "objects": [
+      "含糖吸管饮料杯与油炸小食警示对照分体剪纸包"
+    ],
+    "topics": [
+      "高糖饮料杯与高油炸食警示对照小件分体包"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    359,
+    748
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      371,
+      760
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      359,
+      748
+    ],
+    "transparent_ratio": 0.4226,
+    "opaque_ratio": 0.5675,
+    "translucent_ratio": 0.009,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 362,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 高糖饮料杯与高油炸食警示对照小件分体包 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "sugary_drink_cup",
+    "bundle_part_id": "sugary_drink_cup",
+    "path": "files/sugary_drink_cup.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      359,
+      748
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "sugary_drink_cup",
+      "bundle_part_id": "sugary_drink_cup",
+      "path": "files/sugary_drink_cup.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        359,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "fried_snack_box",
+      "bundle_part_id": "fried_snack_box",
+      "path": "files/fried_snack_box.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        641,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 16.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "8d4b010c5a793ddf84f95c67a0590b91e2f1b02c184034ac5109e444e775e0a7",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "8d4b010c5a793ddf84f95c67a0590b91e2f1b02c184034ac5109e444e775e0a7",
+      "source_size": {
+        "width": 371,
+        "height": 760
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0158
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9842
+      },
+      "span_cm": 16.0,
+      "basis": "主部件像素高度 [12, 748] 对应设计高度 16.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "sugary_drink_fried_snack_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/sugary_drink_cup.webp",
+      "role": "payload",
+      "sha256": "8d4b010c5a793ddf84f95c67a0590b91e2f1b02c184034ac5109e444e775e0a7",
+      "bytes": 225726
+    },
+    {
+      "path": "files/fried_snack_box.webp",
+      "role": "payload",
+      "sha256": "4ce3de62a95924d8cb7b631437c8b89b89b206d1edfdd8880d23abb5786c7489",
+      "bytes": 509392
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b09525b65e059030b0acda6a39b03c417df4529e7f0ee7dc37e4342e94a66eae",
+      "bytes": 78620
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7c47efdecde238d3f4f8c69b056a37bf975ecd588d53f497050ef0378216f897",
+      "bytes": 2976
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:sugary_drink_fried_snack_papercut_v1@ca4ff8ba85b9827e4a96",
+    "source_record_sha256": "b8c6d7c53e23e0ef4e4d8d834dc34748707c6cb6f8afa87cfc5483dfae197d1d",
+    "encodings": [
+      {
+        "path": "files/sugary_drink_cup.png",
+        "encoded_path": "files/sugary_drink_cup.webp",
+        "source_sha256": "448739638aecf35695eaab7724707415dc6cd44043c44bd43b5c62cde55616df",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 371,
+        "height": 760,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/fried_snack_box.png",
+        "encoded_path": "files/fried_snack_box.webp",
+        "source_sha256": "c1224adc95229687a154d57e3ca2afb033271a1c1e7caedcc638ff4601ab5e35",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 653,
+        "height": 760,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0b100f07ece9e5165f0b"
+}

@@ -1,0 +1,169 @@
+{
+  "schema": "animation_element/v1",
+  "id": "micro_virus_particle_papercut_v1",
+  "title": "多层卡纸球冠病毒颗粒示意微件",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "micro_virus_particle"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "球冠刺突病毒颗粒剪纸微件（流感/HPV/呼吸道感染通用）",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "respiratory_allergy",
+      "obgyn_breast",
+      "pediatrics",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "球冠刺突病毒颗粒剪纸微件（流感/HPV/呼吸道感染通用）",
+      "多层卡纸球冠病毒颗粒示意微件",
+      "micro_virus_particle_papercut_v1"
+    ],
+    "objects": [
+      "多层卡纸球冠病毒颗粒示意微件"
+    ],
+    "topics": [
+      "球冠刺突病毒颗粒剪纸微件（流感/HPV/呼吸道感染通用）"
+    ],
+    "story_roles": [
+      "微观机制与症状符号"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    822,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      834,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      822,
+      848
+    ],
+    "transparent_ratio": 0.4392,
+    "opaque_ratio": 0.5511,
+    "translucent_ratio": 0.0088,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 球冠刺突病毒颗粒剪纸微件（流感/HPV/呼吸道感染通用） 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "micro_virus_particle_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      822,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5d5d2d4acacf8055bfca364b4676d362b4bb6706273d31eaedd68afe4505355a",
+      "bytes": 600842
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "491142b91609574ebbeffaeedea71f06d8a69bee283cf40f80aa4ce9e031a425",
+      "bytes": 77406
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4b6353be05eae8ca18a0fb71fa64a78a551520edd2fdfc0a6234e1bde250da8f",
+      "bytes": 1834
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c35cfc85aaec100251031d78ebee2e3ca6d8a176954bdebc70da9abf96083c7f",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:micro_virus_particle_papercut_v1@7d241d88c846055faba8",
+    "source_record_sha256": "21f79daea9320ca0a646e3a2d52b4fb2c8759eee4135d29ac1374bd43ba49495",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "31236edf1d8ce21ba07e561937505cf88e48183bd983e16d38a3206f59dc4ca4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 834,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8351221acfbb8d5c7d2a"
+}

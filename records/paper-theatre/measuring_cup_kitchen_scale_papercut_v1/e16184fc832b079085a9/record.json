@@ -1,0 +1,241 @@
+{
+  "schema": "animation_element/v1",
+  "id": "measuring_cup_kitchen_scale_papercut_v1",
+  "title": "液体刻度量杯与厨房食物秤分体剪纸包",
+  "kind": "transparent_subject",
+  "entry": "files/kitchen_food_scale.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle",
+    "measuring_cup_kitchen_scale_bundle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "刻度量杯与厨房电子食物秤分体包",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "primary_nutrition",
+      "renal_urology"
+    ],
+    "aliases": [
+      "刻度量杯与厨房电子食物秤分体包",
+      "液体刻度量杯与厨房食物秤分体剪纸包",
+      "measuring_cup_kitchen_scale_papercut_v1"
+    ],
+    "objects": [
+      "液体刻度量杯与厨房食物秤分体剪纸包"
+    ],
+    "topics": [
+      "刻度量杯与厨房电子食物秤分体包"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    748,
+    734
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      760,
+      746
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      748,
+      734
+    ],
+    "transparent_ratio": 0.0627,
+    "opaque_ratio": 0.9373,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 刻度量杯与厨房电子食物秤分体包 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "kitchen_food_scale",
+    "bundle_part_id": "kitchen_food_scale",
+    "path": "files/kitchen_food_scale.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      748,
+      734
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "kitchen_food_scale",
+      "bundle_part_id": "kitchen_food_scale",
+      "path": "files/kitchen_food_scale.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        734
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "graduated_measuring_cup",
+      "bundle_part_id": "graduated_measuring_cup",
+      "path": "files/graduated_measuring_cup.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        618
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 15.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "ad218dfb8a3634e34cde18b7fb9c55614f4152c3a16333a7900fe525dd023100",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "ad218dfb8a3634e34cde18b7fb9c55614f4152c3a16333a7900fe525dd023100",
+      "source_size": {
+        "width": 760,
+        "height": 746
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0161
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9839
+      },
+      "span_cm": 15.0,
+      "basis": "主部件像素高度 [12, 734] 对应设计高度 15.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "measuring_cup_kitchen_scale_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/kitchen_food_scale.webp",
+      "role": "payload",
+      "sha256": "ad218dfb8a3634e34cde18b7fb9c55614f4152c3a16333a7900fe525dd023100",
+      "bytes": 559092
+    },
+    {
+      "path": "files/graduated_measuring_cup.webp",
+      "role": "payload",
+      "sha256": "cc1d962771ec6edfc3412c773dd18843076e5a67cbc7829978dd77cba6c8b859",
+      "bytes": 348294
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0c4381c575687566192b3bcb734cdad58fa36362b29bb951d174b1ff2164e7c9",
+      "bytes": 97656
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "31dbbb26b74327d1b59cf92f4581ee3923e2f537cf35bcd05ddaf0ffb3839897",
+      "bytes": 2997
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:measuring_cup_kitchen_scale_papercut_v1@7a8611ba3044812b724c",
+    "source_record_sha256": "9731d090490ff526a72454573b8121a9c4d5798f2024fb76e4f7fdd758d4815b",
+    "encodings": [
+      {
+        "path": "files/kitchen_food_scale.png",
+        "encoded_path": "files/kitchen_food_scale.webp",
+        "source_sha256": "dba9c93ee18c681c6f91b99db034e7b38be956be5c1c4a080c5d35c3450321c4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 746,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/graduated_measuring_cup.png",
+        "encoded_path": "files/graduated_measuring_cup.webp",
+        "source_sha256": "d5c0fe1b6eaa1b40a164852684a543eef423fb658276d88f263593370d573138",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 630,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e16184fc832b079085a9"
+}

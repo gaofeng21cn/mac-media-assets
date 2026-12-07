@@ -1,0 +1,166 @@
+{
+  "schema": "animation_element/v1",
+  "id": "micro_neural_synapse_spark_papercut_v1",
+  "title": "神经元突触与神经递质传递立体剪纸微件",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology",
+    "micro_neural_synapse_spark"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "神经元突触间隙与递质星点剪纸微件（睡眠/焦虑/认知/疼痛传导）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "神经元突触间隙与递质星点剪纸微件（睡眠/焦虑/认知/疼痛传导）",
+      "神经元突触与神经递质传递立体剪纸微件",
+      "micro_neural_synapse_spark_papercut_v1"
+    ],
+    "objects": [
+      "神经元突触与神经递质传递立体剪纸微件"
+    ],
+    "topics": [
+      "神经元突触间隙与递质星点剪纸微件（睡眠/焦虑/认知/疼痛传导）"
+    ],
+    "story_roles": [
+      "微观机制与症状符号"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    556
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      568
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      556
+    ],
+    "transparent_ratio": 0.3155,
+    "opaque_ratio": 0.6786,
+    "translucent_ratio": 0.0051,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1631,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 神经元突触间隙与递质星点剪纸微件（睡眠/焦虑/认知/疼痛传导） 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "micro_neural_synapse_spark_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      556
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8369c88d890f48786b0b7b027216d8522786eb477070d2d1e2f82592ba77f77c",
+      "bytes": 373466
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5b073e6b41dce13a6c82b4078dc55a660ce4b8792642dab42971557bdf1a5079",
+      "bytes": 47103
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5484cf273b07a62e22ee479219b0b026e9351aa23619a28866054aa16c4c8346",
+      "bytes": 1808
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6b548f58c79eeaa06ad711e4a7b96a97b771e4c7fdc94a8cf1f14339b7189fb5",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:micro_neural_synapse_spark_papercut_v1@e09e422bef63dbd0ae5f",
+    "source_record_sha256": "99523ad1935a5174171b9e1034fe79f8da385b503ec0953228ec239c8ee4799e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "70b27748a70db7cf866bed1302c943a9f71902f33e8820ee75fdca40dd2fba05",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 568,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fe9080f245892db6a882"
+}

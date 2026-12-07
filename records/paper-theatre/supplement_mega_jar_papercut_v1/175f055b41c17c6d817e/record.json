@@ -1,0 +1,159 @@
+{
+  "schema": "animation_element/v1",
+  "id": "supplement_mega_jar_papercut_v1",
+  "title": "无字大号营养补剂塑料罐立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle",
+    "supplement_mega_jar"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "无品牌大号膳食补剂/保健品罐（营养补剂避坑对照道具）",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "primary_nutrition",
+      "endocrine_metabolic",
+      "gi_hepatobiliary",
+      "renal_urology"
+    ],
+    "aliases": [
+      "无品牌大号膳食补剂/保健品罐（营养补剂避坑对照道具）",
+      "无字大号营养补剂塑料罐立体剪纸",
+      "supplement_mega_jar_papercut_v1"
+    ],
+    "objects": [
+      "无字大号营养补剂塑料罐立体剪纸"
+    ],
+    "topics": [
+      "无品牌大号膳食补剂/保健品罐（营养补剂避坑对照道具）"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    554,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      554,
+      848
+    ],
+    "transparent_ratio": 0.0691,
+    "opaque_ratio": 0.9309,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 无品牌大号膳食补剂/保健品罐（营养补剂避坑对照道具） 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "supplement_mega_jar_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      554,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5f3149f3cca850d38f60bc471eb772d7fe6bc0d341ef41ef37debddb150939b5",
+      "bytes": 477818
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "feb84c4b5934d8df02b6b164edc5369fac3e4d770e796498a4069feb15a1e5c6",
+      "bytes": 49184
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "860b1248da66d8781cc6ac3f54660aae2421637acc199198ea30651667b592ba",
+      "bytes": 1823
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:supplement_mega_jar_papercut_v1@f42191e1147cc6dfb39b",
+    "source_record_sha256": "4d416f28a4885c798ccd5a773731a6c4ac51a0169d426df1e32b2b0ade927290",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7e203679cbe0b8d337c7c1d9e194f4aa6ce4176d758ca99776d205f27823f758",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "175f055b41c17c6d817e"
+}

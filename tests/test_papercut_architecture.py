@@ -24,8 +24,9 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
     def test_pack_pair_and_chinese_system_queries(self):
         coverage = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))['summary']
         self.assertEqual(coverage['total_slots'], 108)
-        self.assertEqual(coverage['covered_slots'] + coverage['pending_slots'], 108)
-        self.assertGreaterEqual(coverage['covered_slots'], 30)
+        self.assertEqual(coverage['covered_slots'], 108)
+        self.assertEqual(coverage['pending_slots'], 0)
+        self.assertEqual(coverage['active_papercut_assets'], 132)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
         studio = query(ROOT, pack='papercut-studio')

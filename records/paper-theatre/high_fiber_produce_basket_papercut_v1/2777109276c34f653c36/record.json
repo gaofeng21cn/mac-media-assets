@@ -1,0 +1,159 @@
+{
+  "schema": "animation_element/v1",
+  "id": "high_fiber_produce_basket_papercut_v1",
+  "title": "全谷物燕麦与高纤绿叶蔬果篮立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle",
+    "high_fiber_produce_basket"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "全谷物与高膳食纤维蔬果篮",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "oncology_screening",
+      "endocrine_metabolic",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "全谷物与高膳食纤维蔬果篮",
+      "全谷物燕麦与高纤绿叶蔬果篮立体剪纸",
+      "high_fiber_produce_basket_papercut_v1"
+    ],
+    "objects": [
+      "全谷物燕麦与高纤绿叶蔬果篮立体剪纸"
+    ],
+    "topics": [
+      "全谷物与高膳食纤维蔬果篮"
+    ],
+    "story_roles": [
+      "康复生活与防坑道具"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "日常健康管理"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    797
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      809
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      797
+    ],
+    "transparent_ratio": 0.3186,
+    "opaque_ratio": 0.6717,
+    "translucent_ratio": 0.0088,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 5,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 全谷物与高膳食纤维蔬果篮 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "high_fiber_produce_basket_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      797
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "086acc58e83d86811681649e8c988a26f0698817080714edfc3ccd06952e7ed3",
+      "bytes": 742802
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7bae559dde4724986dfd55149a493160f09fc8936865f7d2e1270bf900c32650",
+      "bytes": 90513
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ad654cd8da27ed6784fea11d0ffc59a0c9797e627ce17d40c8b86f9f5620faf4",
+      "bytes": 1802
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:high_fiber_produce_basket_papercut_v1@b4459976040652d5f257",
+    "source_record_sha256": "a6007328df7518eb22dcf2227431c9eb6031126b7867d159794822ec3408a2c4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8b8210cd39bdb2fcf1d2aa650e6ea66dc6cd817af07626660085f671cb7de730",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 809,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2777109276c34f653c36"
+}

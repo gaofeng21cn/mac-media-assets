@@ -1,0 +1,168 @@
+{
+  "schema": "animation_element/v1",
+  "id": "micro_hormone_messenger_papercut_v1",
+  "title": "内分泌激素信号信使立体剪纸微件",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology",
+    "micro_hormone_messenger"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "内分泌激素脉冲信使剪纸微件（垂体/甲状腺/性激素轴通用）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "obgyn_breast",
+      "pediatrics"
+    ],
+    "aliases": [
+      "内分泌激素脉冲信使剪纸微件（垂体/甲状腺/性激素轴通用）",
+      "内分泌激素信号信使立体剪纸微件",
+      "micro_hormone_messenger_papercut_v1"
+    ],
+    "objects": [
+      "内分泌激素信号信使立体剪纸微件"
+    ],
+    "topics": [
+      "内分泌激素脉冲信使剪纸微件（垂体/甲状腺/性激素轴通用）"
+    ],
+    "story_roles": [
+      "微观机制与症状符号"
+    ],
+    "actions": [
+      "舞台陈列",
+      "焦点弹出"
+    ],
+    "patient_tasks": [
+      "理解疾病机制"
+    ],
+    "audiences": [
+      "大众患者与家属"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    666
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      678
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      666
+    ],
+    "transparent_ratio": 0.4509,
+    "opaque_ratio": 0.5435,
+    "translucent_ratio": 0.0051,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1494,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于 内分泌激素脉冲信使剪纸微件（垂体/甲状腺/性激素轴通用） 相关医学科普场景的立体剪纸组件。",
+  "asset": {
+    "asset_id": "micro_hormone_messenger_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      666
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ea2adf39fc6c36fd5036b0272f87360dbc1ab727c8919e5e775a5addfa7718dd",
+      "bytes": 418554
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6c4c0dac085a9b71700a345bcfd6301524fd87be5a637c0f44f602815bbf653b",
+      "bytes": 72289
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7ae60bf591c567d4d55693d12d25cfa76add2eae95dc7965841dc260dca7f7b4",
+      "bytes": 1789
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3fa5b2dd8b3b200d3478e6e8357edd8547bbd42c2496d6295b928c3fd667d616",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:micro_hormone_messenger_papercut_v1@221992e43f3b32783d9e",
+    "source_record_sha256": "0a9c95b62bf0afdedb218101682efe564b3c1752d8d71c14e1e139c20ff0d1f2",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7fcdec46229b3f33642a8d93c15b65feb572007503574065335f07409dc1986a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 678,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e0794e62eb16f6ea23ae"
+}
