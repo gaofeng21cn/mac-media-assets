@@ -12,7 +12,7 @@ from optimize_media import POLICY, prepare_asset, rewrite
 def prepare(root, identifier, cache=None, *, offline=False, max_bytes=None):
     root = Path(root)
     # Always resolve withdrawal from the owner, including on an encoding cache hit.
-    rows = select(root, [identifier])
+    rows = select(root, [identifier], include_legacy=True)
     row = next((item for item in rows if item['id'] == identifier), None)
     if row is None:
         raise ValueError('需要精确素材版本 ID')

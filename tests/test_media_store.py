@@ -26,6 +26,46 @@ class StoreTests(unittest.TestCase):
         (self.root/'catalog').mkdir(parents=True)
         (self.root/'catalog/assets.jsonl').write_text('\n'.join(json.dumps(r) for r in self.rows))
 
+    def test_cli_legacy_opt_in_and_runtime_sample_selection(self):
+        for row, style in zip(self.rows, ['paper_collage', 'papercut_theatre']):
+            row['discovery'] = {'style': [style], 'category': 'anatomy', 'aliases': ['胃']}
+        legacy, papercut = self.rows
+        sample = b'three-background sample'
+        sample_path = 'payloads/second/samples/three-backgrounds.jpg'
+        (self.remote / sample_path).parent.mkdir()
+        (self.remote / sample_path).write_bytes(sample)
+        papercut['payload'].append({'role': 'sample', 'path': sample_path,
+                                    'bytes': len(sample), 'sha256': hashlib.sha256(sample).hexdigest()})
+        (self.root/'catalog/assets.jsonl').write_text('\n'.join(json.dumps(r) for r in self.rows))
+
+        def cli(*args):
+            result = subprocess.run(
+                [sys.executable, '-B', str(Path(store.__file__)), *args, '--root', str(self.root),
+                 '--cache', str(self.cache)], check=False, text=True, capture_output=True)
+            return result.returncode, json.loads(result.stdout)
+
+        for facet in [('--category', 'anatomy'), ('--query', '胃')]:
+            code, plan = cli('plan', *facet)
+            self.assertEqual(code, 0)
+            self.assertEqual(plan['asset_ids'], [papercut['id']])
+            self.assertEqual(plan['download_bytes'], len(self.body))
+            self.assertEqual(cli('plan', *facet, '--include-samples')[1]['download_bytes'],
+                             len(self.body) + len(sample))
+        self.assertEqual(cli('plan', '--style', 'paper_collage')[1]['asset_ids'], [legacy['id']])
+        code, blocked = cli('fetch', '--id', legacy['id'])
+        self.assertEqual(code, 2)
+        self.assertIn('--include-legacy', blocked['error'])
+        self.assertFalse(self.cache.exists())
+        self.assertEqual(cli('plan', '--id', legacy['id'], '--include-legacy')[1]['asset_ids'],
+                         [legacy['id']])
+        args = ('fetch', '--source-root', str(self.remote))
+        runtime = cli(*args, '--category', 'anatomy')[1]
+        self.assertNotIn(sample_path, runtime['resolved'])
+        self.assertNotIn(sample_path, cli(*args, '--id', papercut['id'], '--runtime-only')[1]['resolved'])
+        exact = cli(*args, '--id', papercut['id'])[1]
+        self.assertIn(sample_path, exact['resolved'])
+        self.assertNotEqual(runtime['snapshot'], exact['snapshot'])
+
     def test_plan_is_read_only_and_counts_shared_bytes_once(self):
         result=store.plan(self.root,self.rows,self.cache)
         self.assertEqual(result['download_bytes'],len(self.body))
@@ -99,7 +139,7 @@ class DistributionBudgetTests(unittest.TestCase):
         self.assertLess(sum((root/p).stat().st_size for p in paths),50*1024**2)
         spec=store.storage(root)
         self.assertTrue(spec['bundled_source_ids'])
-        for row in store.select(root,spec['bundled_source_ids']):
+        for row in store.select(root,spec['bundled_source_ids'],include_legacy=True):
             self.assertTrue(all(p['path'] in paths for p in row['payload']))
 
 

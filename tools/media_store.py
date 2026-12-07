@@ -99,25 +99,36 @@ def locate(root, item, cache=None, *, verify=True):
     return None
 
 
-def select(root=ROOT, identifiers=None, **facets):
-    from query_assets import query
+def select(root=ROOT, identifiers=None, *, include_legacy=False, **facets):
+    from query_assets import query, seq
+
+    allow_legacy = (include_legacy or facets.get('pack') == 'legacy-collage'
+                    or facets.get('style') == 'paper_collage')
+
+    def is_legacy(row):
+        return set(seq((row.get('discovery') or {}).get('style'))) == {'paper_collage'}
+
     if identifiers:
         rows = []
         for identifier in identifiers:
             found = query(root, asset_id=identifier)
             if not found:
                 raise ValueError('素材不存在或已撤回：' + identifier)
+            if not allow_legacy and any(is_legacy(row) for row in found):
+                raise ValueError(f'{identifier} 属于旧版 paper_collage，请改用 papercut_theatre 素材或显式添加 --include-legacy')
             rows.extend(found)
         return list({row['id']: row for row in rows}.values())
-    return query(root, **facets)
+    return [row for row in query(root, **facets) if allow_legacy or not is_legacy(row)]
 
 
-def plan(root, rows, cache=None):
+def plan(root, rows, cache=None, *, runtime_only=False):
     cache = cache_root(cache)
     seen, needed = {}, {}
     files = []
     for row in rows:
         for item in row.get('payload', []):
+            if runtime_only and item.get('role') == 'sample':
+                continue
             path = locate(root, item, cache)
             seen[item['sha256']] = item
             if path is None:
@@ -215,13 +226,14 @@ def cache_status(cache=None):
             'pinned_snapshots': sum(bool(read(p).get('pinned')) for p in snapshots)}
 
 
-def fetch(root, rows, cache=None, *, offline=False, source_root=None, pin=False, max_bytes=None):
+def fetch(root, rows, cache=None, *, offline=False, source_root=None, pin=False, max_bytes=None,
+          runtime_only=False):
     root, cache = Path(root).resolve(), cache_root(cache)
     # Re-read current exact-version decisions even for programmatic callers.
-    rows = select(root, [row['id'] for row in rows]) if rows else []
+    rows = select(root, [row['id'] for row in rows], include_legacy=True) if rows else []
     spec = storage(root)
     with locked(cache):
-        pending = plan(root, rows, cache)
+        pending = plan(root, rows, cache, runtime_only=runtime_only)
         limit = max_bytes if max_bytes is not None else spec.get('cache_limit_bytes', 2 * 1024**3)
         if cache_status(cache)['bytes'] + pending['download_bytes'] > limit:
             raise ValueError('共享缓存预算不足；可先预览 cache-prune 或提高 cache_limit_bytes')
@@ -263,7 +275,10 @@ def fetch(root, rows, cache=None, *, offline=False, source_root=None, pin=False,
                 found = target
             resolved[item['path']] = found
         # A complete, disposable relative-path view for HTML/motion previews.
-        snapshot_key = hashlib.sha256(json.dumps(sorted(pending['asset_ids'])).encode()).hexdigest()
+        snapshot_ids = sorted(pending['asset_ids'])
+        if runtime_only:
+            snapshot_ids.insert(0, 'runtime-only')
+        snapshot_key = hashlib.sha256(json.dumps(snapshot_ids).encode()).hexdigest()
         snapshot = cache / 'snapshots' / snapshot_key
         snapshot.mkdir(parents=True, exist_ok=True)
         for value, original in resolved.items():
@@ -371,6 +386,10 @@ def main():
     parser.add_argument('--system')
     parser.add_argument('--pair-group')
     parser.add_argument('--query')
+    parser.add_argument('--include-legacy', action='store_true')
+    samples = parser.add_mutually_exclusive_group()
+    samples.add_argument('--runtime-only', action='store_true', help='跳过开发审看样张')
+    samples.add_argument('--include-samples', action='store_true', help='批量下载时也包含开发审看样张')
     parser.add_argument('--source-root', type=Path)
     parser.add_argument('--offline', action='store_true')
     parser.add_argument('--pin', action='store_true')
@@ -388,12 +407,14 @@ def main():
         else:
             if args.command == 'fetch' and not (args.id or args.category or args.query or args.style or args.pack or args.system or args.pair_group):
                 parser.error('fetch 需要精确素材、分类或查询条件；不会默认下载全库')
-            rows = select(args.root, args.id, category=args.category, text=args.query,
+            rows = select(args.root, args.id, include_legacy=args.include_legacy,
+                          category=args.category, text=args.query,
                           style=args.style, pack=args.pack, system=args.system,
                           pair_group=args.pair_group)
-            result = plan(args.root, rows, args.cache) if args.command == 'plan' else fetch(
+            runtime_only = args.runtime_only or (not args.id and not args.include_samples)
+            result = plan(args.root, rows, args.cache, runtime_only=runtime_only) if args.command == 'plan' else fetch(
                 args.root, rows, args.cache, offline=args.offline, source_root=args.source_root,
-                pin=args.pin, max_bytes=args.max_bytes)
+                pin=args.pin, max_bytes=args.max_bytes, runtime_only=runtime_only)
         print(json.dumps(result, ensure_ascii=False, indent=2))
     except (OSError, ValueError, KeyError) as error:
         print(json.dumps({'status': 'diagnostic', 'error': str(error)}, ensure_ascii=False))

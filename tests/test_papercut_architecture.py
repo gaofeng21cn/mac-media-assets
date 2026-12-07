@@ -77,21 +77,25 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         ]
         from media_store import fetch as fetch_media, locate
         puppet_rows = [query(ROOT, asset_id=name)[0] for name in names]
-        fetch_media(ROOT, puppet_rows)
-        for name in names:
-            row = query(ROOT, asset_id=name)[0]
-            rig_part = next(p for p in row['payload'] if p['path'].endswith('/rig.json'))
-            rig_path = locate(ROOT, rig_part)
-            self.assertIsNotNone(rig_path)
-            rig = json.loads(rig_path.read_text(encoding='utf-8'))
-            self.assertEqual(set(rig['mouthVisemes']), {'closed', 'softOpen', 'midOpen'})
-            self.assertEqual(rig['parts']['head_talk_soft']['pivotX'], rig['parts']['head_neutral']['pivotX'])
-            self.assertEqual(rig['parts']['head_talk_soft']['pivotY'], rig['parts']['head_neutral']['pivotY'])
+        with tempfile.TemporaryDirectory() as cache:
+            fetch_media(ROOT, puppet_rows, cache)
+            for name in names:
+                row = query(ROOT, asset_id=name)[0]
+                rig_part = next(p for p in row['payload'] if p['path'].endswith('/rig.json'))
+                rig_path = locate(ROOT, rig_part, cache)
+                self.assertIsNotNone(rig_path)
+                rig = json.loads(rig_path.read_text(encoding='utf-8'))
+                self.assertEqual(set(rig['mouthVisemes']), {'closed', 'softOpen', 'midOpen'})
+                self.assertEqual(rig['parts']['head_talk_soft']['pivotX'], rig['parts']['head_neutral']['pivotX'])
+                self.assertEqual(rig['parts']['head_talk_soft']['pivotY'], rig['parts']['head_neutral']['pivotY'])
 
-    def test_all_available_assets_map_to_15_taxonomy_categories_and_explicit_styles(self):
+    def test_all_available_assets_map_to_standard_taxonomy_categories_and_explicit_styles(self):
         taxonomy = json.loads((ROOT / "collections/taxonomy.json").read_text(encoding="utf-8"))
         valid_categories = {c["id"] for c in taxonomy["categories"]}
-        self.assertEqual(len(valid_categories), 15)
+        self.assertEqual(len(valid_categories), 17)
+        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 14)
+        self.assertEqual([row['source_id'] for row in query(ROOT, category='triage_maps')],
+                         ['emergency_phone_card_papercut_v1'])
         self.assertEqual(len(taxonomy["medical_systems"]), 14)
 
         discovery = json.loads((ROOT / "collections/discovery.json").read_text(encoding="utf-8"))["assets"]
@@ -220,7 +224,7 @@ class PapercutPackAndVerifyTests(unittest.TestCase):
         im.save(path)
         return path
 
-    def test_papercut_profile_export_contains_the_registered_active_payload(self):
+    def test_papercut_profile_export_contains_the_registered_runtime_payload(self):
         from materialize_package import export
 
         raw_dir = self.base / 'export-raw'
@@ -252,7 +256,8 @@ class PapercutPackAndVerifyTests(unittest.TestCase):
         self.assertEqual(storage['profile'], 'papercut')
         exported_rows = [json.loads(line) for line in (destination / 'catalog/assets.jsonl').read_text().splitlines() if line.strip()]
         demo = next(row for row in exported_rows if row['source_id'] == 'demo_box_papercut_v1')
-        self.assertTrue(all((destination / item['path']).is_file() for item in demo['payload']))
+        for item in demo['payload']:
+            self.assertEqual((destination / item['path']).is_file(), item['role'] != 'sample')
         payloads = [path for path in (destination / 'payloads').rglob('*') if path.is_file()]
         self.assertTrue(payloads)
         self.assertFalse(any('paper-collage' in str(path) for path in payloads))
