@@ -1,0 +1,156 @@
+{
+  "schema": "animation_element/v1",
+  "id": "airway_narrow_papercut_v1",
+  "title": "哮喘发炎狭窄气道横截面｜立体多层剪纸图解（管腔约10.8%）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "airway",
+    "asthma",
+    "inflammation",
+    "narrow_lumen",
+    "medical_diagram"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "立体剪纸发炎狭窄气道横截面",
+    "aliases": [
+      "哮喘狭窄气道",
+      "支气管狭窄",
+      "发炎气道截面",
+      "airway_narrow_papercut"
+    ],
+    "objects": [
+      "多层立体硬卡纸发炎狭窄支气管横截面"
+    ],
+    "medical_systems": [
+      "呼吸"
+    ],
+    "topics": [
+      "asthma",
+      "airway_inflammation"
+    ],
+    "story_roles": [
+      "解释气道炎症与狭窄",
+      "舒张前后对照基准"
+    ],
+    "actions": [
+      "层叠揭示",
+      "双截面对比"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ],
+    "view": "cross_section_medical_diagram"
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "work/papercut-phase1-asthma03-20261207/scripts/pack_airway_papercut.py",
+    "evidence_receipt": "evidence/airway_pack_receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "content_bounds": [
+    32,
+    32,
+    736,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      32,
+      736,
+      736
+    ],
+    "transparent_ratio": 0.3421,
+    "stray_1_10": 2261,
+    "semi_bright_pixels": 2228
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_cross_section"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "outer_diameter≈699.1px, lumen_area=10.8%；配对 airway_wide_papercut_v1 使用；属医学示意横截面，不代表临床真实影像。",
+  "asset": {
+    "asset_id": "airway_narrow_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意横截面，不代表患者真实临床影像。",
+    "content_bounds": [
+      32,
+      32,
+      736,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "84edaf9b3dd89a73d95a2c8d5e835a23a07a261e246e758b0547140b7f19e26b",
+      "bytes": 444062
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ce9b2197b81e2c42ef2d4641cf940c58be03de95d27d430f150a60a9771f652f",
+      "bytes": 87818
+    },
+    {
+      "path": "evidence/airway_pack_receipt.json",
+      "role": "evidence",
+      "sha256": "910925218b2cd918d511aaa9d0c788af7efd9379f29b29f61ef46be84d023153",
+      "bytes": 433
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "44e0561d73015128edd0f90aff442d59a436d87e3c75a770d49fc3c3dd06875b",
+      "bytes": 1011
+    }
+  ],
+  "revision": "87ba0f5a2a16128b3d78",
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:airway_narrow_papercut_v1@aa7ccc3d1c23c0fc1e51",
+    "source_record_sha256": "4538babf3e8be0a51d7298116a39e3c9e60ac7af1bd6945c6adf8f39dd2d0631",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9eb3b6521ef47f27734ce268c3b7e48d89b2e61afe3e7fa4b9bd17ed70d90833",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  }
+}
