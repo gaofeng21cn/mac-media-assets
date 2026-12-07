@@ -401,6 +401,10 @@ def media_layout(root, items, directory):
     layers=[descriptor(index_bytes,'application/vnd.onepersonlab.mac-media-index.v1+json','objects.json')]
     for digest,item in sorted(items.items()):
         source=object_available(root,item)
+        if source is None:
+            local=contained(root,item['path'])
+            if local.is_file() and matches(local,item):
+                source=local
         if source is None:raise ValueError('发布来源对象缺失')
         target=blobs/digest
         if not target.exists():
@@ -437,8 +441,10 @@ def publish(root, framework):
         if before.returncode:
             if 'OCI artifact is not authenticated readable at ' not in before.stderr:
                 raise ValueError('OCI现状核对失败；未重试写入')
-            subprocess.run(['oras','cp','--from-oci-layout',str(Path(folder)/'layout')+':media',reference],
-                           capture_output=True,text=True,check=True,timeout=900)
+            pushed=subprocess.run(['oras','cp','--from-oci-layout',str(Path(folder)/'layout')+':media',reference],
+                                  capture_output=True,text=True,timeout=900)
+            if pushed.returncode:
+                raise ValueError('OCI媒体推送失败：'+(pushed.stderr.strip() or pushed.stdout.strip()))
             subprocess.run(verify,capture_output=True,text=True,check=True,timeout=120)
         # Public asset consumers use anonymous reads. The package is already the
         # existing public MAC capability; media tags are supplemental artifacts.

@@ -31,18 +31,23 @@ a{color:#ddc487}
     </select>
     <select id="shot" aria-label="预览镜头或素材"></select>
     <button id="play">播放动作</button>
+    <button id="pair-mode">叠影闪烁对比</button>
     <input id="time" type="range" min="0" max="6" step="0.01" value="0">
     <output id="clock">0.00</output>
     <button id="sound">试听声音：关</button>
     <output id="style-summary"></output>
   </nav>
-  <canvas id="stage" width="1280" height="720"></canvas>
+  <canvas id="stage" width="1280" height="720" role="img" aria-label="纸剧场动作、纸偶说话口型与器官对照预览">
+    画布显示纸偶站立、眨眼、挥手和说话口型，以及配对器官的正常与病理状态对照。
+  </canvas>
   <p id="notes"></p>
   <p>小样用于看原件、装配、接触与遮挡。支持切换 <code>papercut_theatre</code>（2.5 头身立体剪纸剧场）与 <code>paper_collage</code>（手绘水彩拼贴）独立核验，零串风混排。位置、比例、时长均可改；不预设台词、疾病结论或固定故事。<a href="audio.html">试听全库配乐与拟音</a> · <a href="../../docs/asset-coverage.md">查看覆盖与适用范围</a></p>
   <section id="gallery-section">
     <div id="gallery-header">
       <strong>按当前风格浏览可视素材（点击卡片载入上方舞台实看）</strong>
       <select id="category-filter" aria-label="标准分类筛选"><option value="">全部标准分类</option></select>
+      <select id="system-filter" aria-label="临床学科筛选"><option value="all">全部临床学科</option></select>
+      <select id="pack-filter" aria-label="分包筛选"></select>
     </div>
     <div id="gallery-grid"></div>
   </section>

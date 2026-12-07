@@ -79,5 +79,235 @@
     "mechanisms",
     "audiences"
   ],
-  "policy": "标签辅助检索和创作，不作为入库或 Stage 启动门；新类、新技法可自由增加。"
+  "policy": "标签辅助检索和创作，不作为入库或 Stage 启动门；新类、新技法可自由增加。",
+  "medical_systems": [
+    {
+      "id": "endocrine_metabolic",
+      "label": "内分泌与代谢",
+      "aliases": [
+        "内分泌",
+        "代谢",
+        "糖尿病",
+        "甲状腺",
+        "痛风",
+        "血脂",
+        "减重",
+        "垂体"
+      ]
+    },
+    {
+      "id": "cardiovascular",
+      "label": "心脑血管",
+      "aliases": [
+        "心血管",
+        "心脏",
+        "高血压",
+        "冠心病",
+        "房颤",
+        "脑卒中",
+        "血栓",
+        "静脉"
+      ]
+    },
+    {
+      "id": "respiratory_allergy",
+      "label": "呼吸与过敏",
+      "aliases": [
+        "呼吸",
+        "过敏",
+        "哮喘",
+        "鼻炎",
+        "慢阻肺",
+        "肺结节",
+        "流感"
+      ]
+    },
+    {
+      "id": "gi_hepatobiliary",
+      "label": "消化与肝胆胰",
+      "aliases": [
+        "消化",
+        "胃肠",
+        "肝脏",
+        "脂肪肝",
+        "乙肝",
+        "幽门螺杆菌",
+        "反流",
+        "便秘",
+        "胆结石",
+        "胰腺"
+      ]
+    },
+    {
+      "id": "obgyn_breast",
+      "label": "妇产、乳腺与盆底",
+      "aliases": [
+        "妇产",
+        "妇科",
+        "产科",
+        "乳腺",
+        "多囊",
+        "围绝经期",
+        "HPV",
+        "宫颈",
+        "痛经",
+        "备孕",
+        "盆底"
+      ]
+    },
+    {
+      "id": "pediatrics",
+      "label": "儿科与青少年生长",
+      "aliases": [
+        "儿科",
+        "儿童",
+        "生长发育",
+        "性早熟",
+        "婴幼儿",
+        "青少年"
+      ]
+    },
+    {
+      "id": "ortho_rheum",
+      "label": "骨科、风湿、康复与外伤",
+      "aliases": [
+        "骨科",
+        "风湿",
+        "康复",
+        "外伤",
+        "骨质疏松",
+        "关节炎",
+        "颈椎",
+        "腰椎",
+        "红斑狼疮",
+        "强直",
+        "急救"
+      ]
+    },
+    {
+      "id": "renal_urology",
+      "label": "肾脏、泌尿与肛肠",
+      "aliases": [
+        "肾脏",
+        "泌尿",
+        "肛肠",
+        "慢性肾病",
+        "肾结石",
+        "前列腺"
+      ]
+    },
+    {
+      "id": "neuro_sleep_mental",
+      "label": "神经、睡眠、心理与头痛",
+      "aliases": [
+        "神经",
+        "睡眠",
+        "心理",
+        "认知",
+        "焦虑",
+        "偏头痛",
+        "头痛"
+      ]
+    },
+    {
+      "id": "oncology_screening",
+      "label": "肿瘤与早筛",
+      "aliases": [
+        "肿瘤",
+        "癌症",
+        "筛查",
+        "肠癌",
+        "早筛"
+      ]
+    },
+    {
+      "id": "primary_nutrition",
+      "label": "全科、预防与营养补剂",
+      "aliases": [
+        "全科",
+        "预防",
+        "营养",
+        "补剂",
+        "保健品",
+        "体检",
+        "疫苗",
+        "家庭药箱"
+      ]
+    },
+    {
+      "id": "ent_eye_dental",
+      "label": "眼耳鼻喉与口腔",
+      "aliases": [
+        "眼科",
+        "耳鼻喉",
+        "五官",
+        "口腔",
+        "近视",
+        "牙齿"
+      ]
+    },
+    {
+      "id": "dermatology",
+      "label": "皮肤与屏障",
+      "aliases": [
+        "皮肤",
+        "湿疹",
+        "皮炎",
+        "护肤"
+      ]
+    },
+    {
+      "id": "hematology",
+      "label": "血液与免疫",
+      "aliases": [
+        "血液",
+        "贫血",
+        "缺铁",
+        "免疫"
+      ]
+    }
+  ],
+  "pack_tiers": {
+    "catalog": {
+      "label": "极速目录与程序组件包",
+      "styles": []
+    },
+    "papercut-core": {
+      "label": "立体剪纸核心基础包",
+      "styles": [
+        "papercut_theatre"
+      ]
+    },
+    "papercut-specialty": {
+      "label": "立体剪纸专科素材包",
+      "styles": [
+        "papercut_theatre"
+      ]
+    },
+    "papercut": {
+      "label": "立体剪纸百科全书包",
+      "styles": [
+        "papercut_theatre"
+      ]
+    },
+    "papercut-studio": {
+      "label": "立体剪纸视听创作全套包",
+      "styles": [
+        "papercut_theatre",
+        "shared_audio"
+      ]
+    },
+    "shared-audio": {
+      "label": "公共配乐与事件拟音包",
+      "styles": [
+        "shared_audio"
+      ]
+    },
+    "legacy-collage": {
+      "label": "老版手绘水彩拼贴归档包",
+      "styles": [
+        "paper_collage"
+      ]
+    }
+  }
 }

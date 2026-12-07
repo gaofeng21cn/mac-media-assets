@@ -1,0 +1,38 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_f02efd443b0df3933848",
+  "title": "atlas",
+  "kind": "image",
+  "entry": "files/payload.webp",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/puppet_elder_papercut_v1/e1aef0ff3e60bf58b9a1/files/atlas.webp",
+    "source_sha256": "f02efd443b0df39338487f17ef829a70a53983277dca43ec9a09e10cf04a7b48"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f02efd443b0df39338487f17ef829a70a53983277dca43ec9a09e10cf04a7b48",
+      "bytes": 1207460
+    }
+  ],
+  "content_bounds": [
+    16,
+    16,
+    1343,
+    1362
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "7a12b61fa13033439924"
+}

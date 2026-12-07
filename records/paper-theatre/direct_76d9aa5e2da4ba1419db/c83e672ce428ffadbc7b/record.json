@@ -1,0 +1,38 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_76d9aa5e2da4ba1419db",
+  "title": "atlas",
+  "kind": "image",
+  "entry": "files/payload.webp",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/puppet_pregnant_woman_papercut_v1/72a5140650ac3aa68b1a/files/atlas.webp",
+    "source_sha256": "76d9aa5e2da4ba1419db6341b52bf98bbac2a15da51b460db5010c34543467fd"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "76d9aa5e2da4ba1419db6341b52bf98bbac2a15da51b460db5010c34543467fd",
+      "bytes": 1152638
+    }
+  ],
+  "content_bounds": [
+    16,
+    16,
+    1301,
+    1420
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "c83e672ce428ffadbc7b"
+}

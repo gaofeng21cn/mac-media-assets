@@ -1,0 +1,38 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_f2fb43bb22f69fa02ed3",
+  "title": "atlas",
+  "kind": "image",
+  "entry": "files/payload.webp",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/puppet_clinician_generic_papercut_v1/40bb6912cde4db02e715/files/atlas.webp",
+    "source_sha256": "f2fb43bb22f69fa02ed3aa0da03c2cd3e96093b8a8cd5f340b0c053abb4e0fd8"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f2fb43bb22f69fa02ed3aa0da03c2cd3e96093b8a8cd5f340b0c053abb4e0fd8",
+      "bytes": 972190
+    }
+  ],
+  "content_bounds": [
+    16,
+    16,
+    1295,
+    1303
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "04d32e2c1b102ee5b0e6"
+}

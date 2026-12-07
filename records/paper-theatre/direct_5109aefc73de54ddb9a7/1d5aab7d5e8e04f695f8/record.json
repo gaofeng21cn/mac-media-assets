@@ -1,0 +1,38 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_5109aefc73de54ddb9a7",
+  "title": "three-backgrounds",
+  "kind": "image",
+  "entry": "files/payload.jpg",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/puppet_child_papercut_v1/7a284c60f0fec7e78444/samples/three-backgrounds.jpg",
+    "source_sha256": "5109aefc73de54ddb9a7b0640a83fe60092e4964cf052d22dac7c78e1bcb5c08"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.jpg",
+      "role": "payload",
+      "sha256": "5109aefc73de54ddb9a7b0640a83fe60092e4964cf052d22dac7c78e1bcb5c08",
+      "bytes": 75485
+    }
+  ],
+  "content_bounds": [
+    0,
+    0,
+    1020,
+    384
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "1d5aab7d5e8e04f695f8"
+}

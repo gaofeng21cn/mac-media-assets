@@ -77,8 +77,25 @@ def package_paths(root=ROOT, profile='catalog', rows=None):
         rows = all_catalog_rows(root)
     paths = {PACKAGE_MANIFEST, 'plugin.json', '.codex-plugin/plugin.json',
              '.agents/plugins/marketplace.json', 'catalog/assets.jsonl'}
-    paths.update(row['portable_record'] for row in rows)
-    paths.update(part['path'] for row in rows if profile == 'full' or row['source_id'] in bundled
+    from query_assets import load_curation, effective_row, select_versions, seq
+    discovery = read(root / 'collections/discovery.json').get('assets', {}) if (root / 'collections/discovery.json').is_file() else {}
+    curation = load_curation(root)
+    active_rows = [effective_row(row, curation) for row in select_versions(root, rows)]
+    papercut_ids = {row['id'] for row in active_rows
+        if 'papercut_theatre' in seq(discovery.get(row['source_id'], row.get('discovery', {})).get('style'))}
+    audio_ids = {row['id'] for row in active_rows
+        if 'shared_audio' in seq(discovery.get(row['source_id'], row.get('discovery', {})).get('style'))}
+    bundled_ids = {row['id'] for row in active_rows if row['source_id'] in bundled}
+    paths.update(row['portable_record'] for row in rows
+                 if profile in {'catalog', 'full'} or row['id'] in bundled_ids
+                 or row['id'] in papercut_ids
+                 or (profile == 'papercut-studio' and row['id'] in audio_ids))
+    paths.update(part['path'] for row in rows
+                 if profile == 'full'
+                 or (profile in {'papercut', 'papercut-studio'} and row['id'] in bundled_ids)
+                 or (profile in {'papercut', 'papercut-studio'} and row['id'] in papercut_ids)
+                 or (profile == 'papercut-studio' and row['id'] in audio_ids)
+                 or (profile == 'catalog' and row['source_id'] in bundled)
                  for part in row['payload'])
     evidence_refs = collection_docs_evidence_refs(root)
     icon = read(root / PACKAGE_MANIFEST)['identity'].get('icon')
@@ -139,13 +156,13 @@ def materialize(root=ROOT, check=False, profile='catalog'):
     if check:
         if manifest_path.is_file() and read(manifest_path).get('identity', {}).get('id') != 'mac-media-assets':
             return False
-        return profile != 'full' or (
+        return profile not in {'full', 'papercut', 'papercut-studio'} or (
             digest_path.is_file()
             and read(digest_path) == {'digest': content_digest(root, paths)}
         )
     manifest_path.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(root / PACKAGE_MANIFEST, manifest_path)
-    if profile == 'full':
+    if profile in {'full', 'papercut', 'papercut-studio'}:
         digest_path.write_text(json.dumps({'digest': content_digest(root, paths)}) + '\n', encoding='utf-8')
     return True
 
@@ -160,6 +177,15 @@ def export(root, destination, profile='catalog', cache=None):
     rows = all_catalog_rows(root)
     paths = package_paths(root, profile, rows)
     parts = {part['path']: part for row in rows for part in row['payload']}
+    selected_rows = [row for row in rows if row['portable_record'] in paths]
+    from media_store import fetch as fetch_media, locate
+    missing_rows = []
+    for row in selected_rows:
+        if any(part['path'] in paths and not (root / part['path']).is_file()
+               and locate(root, part, cache) is None for part in row['payload']):
+            missing_rows.append(row)
+    if missing_rows:
+        fetch_media(root, missing_rows, cache)
     for optional in ['README.md', 'README.en.md', 'LICENSE', 'NOTICE']:
         if (root/optional).is_file():
             paths.append(optional)
@@ -168,22 +194,21 @@ def export(root, destination, profile='catalog', cache=None):
         target.parent.mkdir(parents=True, exist_ok=True)
         source = contained(root, value)
         if not source.is_file():
-            from media_store import locate
             part = parts.get(value)
             source = locate(root, part, cache) if part else None
             if source is None:
                 raise ValueError('导出缺少已登记媒体：' + value)
         shutil.copy2(source, target)
-    if profile == 'full':
+    if profile in {'full', 'papercut', 'papercut-studio'}:
         spec = storage(destination)
-        spec['profile'] = 'full'
+        spec['profile'] = profile
         (destination/'catalog/media-storage.json').write_text(json.dumps(spec,ensure_ascii=False,indent=2)+'\n')
-        materialize(destination,profile='full')
-        if spec.get('offline_media_optimization') and not spec.get('delivery_policy'):
+        materialize(destination,profile=profile)
+        if profile == 'full' and spec.get('offline_media_optimization') and not spec.get('delivery_policy'):
             from optimize_media import optimize
             optimize(destination, cache=cache)
     else:
-        materialize(destination)
+        materialize(destination, profile=profile)
     actual=[p for p in destination.rglob('*') if p.is_file()]
     unique={(p.stat().st_dev,p.stat().st_ino):p for p in actual}
     return {'directory': str(destination), 'files': len(actual),
@@ -194,11 +219,11 @@ def export(root, destination, profile='catalog', cache=None):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--check', action='store_true')
-    parser.add_argument('--profile', choices=['catalog', 'full'], default='catalog')
+    parser.add_argument('--profile', choices=['catalog', 'papercut', 'papercut-studio', 'full'], default='catalog')
     parser.add_argument('--export', type=Path)
     args = parser.parse_args()
-    if args.profile == 'full' and not args.export:
-        parser.error('完整版使用 --profile full --export <新目录>')
+    if args.profile in {'full', 'papercut', 'papercut-studio'} and not args.export:
+        parser.error('离线素材包使用 --profile papercut|papercut-studio|full --export <新目录>')
     valid = materialize(check=args.check) if args.profile == 'catalog' else True
     result = {'status':'passed' if valid else 'stale', 'creative_approval':False, 'profile': args.profile}
     if args.export and valid:

@@ -1,0 +1,38 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_76971abdf7c601792bd0",
+  "title": "three-backgrounds",
+  "kind": "image",
+  "entry": "files/payload.jpg",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/puppet_clinician_generic_papercut_v1/40bb6912cde4db02e715/samples/three-backgrounds.jpg",
+    "source_sha256": "76971abdf7c601792bd02c5eace3ba90926478e7a65ac7c8c8f1814966eab9c3"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.jpg",
+      "role": "payload",
+      "sha256": "76971abdf7c601792bd02c5eace3ba90926478e7a65ac7c8c8f1814966eab9c3",
+      "bytes": 67739
+    }
+  ],
+  "content_bounds": [
+    0,
+    0,
+    1020,
+    384
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "cbfbb1cd8974e227d779"
+}

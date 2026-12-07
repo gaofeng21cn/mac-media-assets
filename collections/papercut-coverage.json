@@ -151,6 +151,188 @@
           "current_asset_ids": [
             "paper:nasal_spray_papercut_v1@d487d67f77c0f07c03ba"
           ]
+        },
+        {
+          "id": "blister_pack_pill_bundle",
+          "title": "铝塑泡罩药板与独立单粒药片分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "blister_pack_pill_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "primary_nutrition",
+            "cardiovascular",
+            "endocrine_metabolic",
+            "neuro_sleep_mental"
+          ]
+        },
+        {
+          "id": "weekly_pill_organizer",
+          "title": "七格慢病防漏服分装药盒",
+          "priority": "P0",
+          "target_source_ids": [
+            "weekly_pill_organizer_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "primary_nutrition",
+            "cardiovascular",
+            "endocrine_metabolic",
+            "neuro_sleep_mental"
+          ]
+        },
+        {
+          "id": "vaccine_syringe_patch_bundle",
+          "title": "预充式疫苗/生物制剂注射器与接种棉贴分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "vaccine_syringe_patch_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "primary_nutrition",
+            "pediatrics",
+            "obgyn_breast",
+            "respiratory_allergy"
+          ]
+        },
+        {
+          "id": "epinephrine_autoinjector_bundle",
+          "title": "肾上腺素急救自注射笔与安全帽分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "epinephrine_autoinjector_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "respiratory_allergy",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "inhaler_spacer_mask_bundle",
+          "title": "哮喘储雾罐与贴合面罩分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "inhaler_spacer_mask_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "respiratory_allergy",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "nebulizer_mask",
+          "title": "家用雾化面罩与药液杯",
+          "priority": "P1",
+          "target_source_ids": [
+            "nebulizer_mask_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "respiratory_allergy",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "topical_ointment_tube_bundle",
+          "title": "外用软膏药管与旋盖分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "topical_ointment_tube_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "dermatology",
+            "ortho_rheum",
+            "pediatrics",
+            "renal_urology"
+          ]
+        },
+        {
+          "id": "eye_ear_dropper",
+          "title": "滴眼液/滴鼻滴耳小瓶",
+          "priority": "P1",
+          "target_source_ids": [
+            "eye_ear_dropper_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ent_eye_dental",
+            "pediatrics",
+            "respiratory_allergy"
+          ]
+        },
+        {
+          "id": "wound_dressing_kit_bundle",
+          "title": "无菌纱布敷料贴与创可贴分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "wound_dressing_kit_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "ortho_rheum",
+            "dermatology",
+            "pediatrics",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "cold_hot_pack",
+          "title": "物理冷敷冰袋/热敷理疗袋",
+          "priority": "P1",
+          "target_source_ids": [
+            "cold_hot_pack_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ortho_rheum",
+            "pediatrics",
+            "neuro_sleep_mental"
+          ]
         }
       ]
     },
@@ -217,6 +399,224 @@
           ],
           "current_asset_ids": [
             "paper:lab_tube_rack_papercut_v1@d865b87422262c0a683c"
+          ]
+        },
+        {
+          "id": "pulse_oximeter",
+          "title": "指夹式脉搏血氧仪",
+          "priority": "P0",
+          "target_source_ids": [
+            "pulse_oximeter_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "respiratory_allergy",
+            "cardiovascular",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "stethoscope",
+          "title": "临床双头听诊器",
+          "priority": "P0",
+          "target_source_ids": [
+            "stethoscope_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "primary_nutrition",
+            "cardiovascular",
+            "respiratory_allergy",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "holter_ecg_patch",
+          "title": "动态心电监测贴片与记录盒",
+          "priority": "P1",
+          "target_source_ids": [
+            "holter_ecg_patch_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "cardiovascular"
+          ]
+        },
+        {
+          "id": "lancet_fingerstick_bundle",
+          "title": "指尖采血笔与血滴微件分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "lancet_fingerstick_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "endocrine_metabolic",
+            "obgyn_breast",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "ultrasound_probe",
+          "title": "医用超声检查探头",
+          "priority": "P0",
+          "target_source_ids": [
+            "ultrasound_probe_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "endocrine_metabolic",
+            "obgyn_breast",
+            "gi_hepatobiliary",
+            "renal_urology",
+            "cardiovascular"
+          ]
+        },
+        {
+          "id": "endoscope_biopsy_tip_bundle",
+          "title": "消化内镜弯曲镜头与活检圈套钳分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "endoscope_biopsy_tip_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "gi_hepatobiliary",
+            "oncology_screening"
+          ]
+        },
+        {
+          "id": "ct_mri_gantry",
+          "title": "CT/核磁环形影像检查机架与滑床",
+          "priority": "P1",
+          "target_source_ids": [
+            "ct_mri_gantry_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "oncology_screening",
+            "respiratory_allergy",
+            "neuro_sleep_mental",
+            "ortho_rheum",
+            "cardiovascular"
+          ]
+        },
+        {
+          "id": "body_scale_tape_bundle",
+          "title": "家用体重秤与腰围软尺分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "body_scale_tape_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "endocrine_metabolic",
+            "cardiovascular",
+            "pediatrics",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "stool_fit_tube_bundle",
+          "title": "便潜血 FIT 采样管与采样棒分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "stool_fit_tube_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "oncology_screening",
+            "gi_hepatobiliary"
+          ]
+        },
+        {
+          "id": "urine_specimen_cup",
+          "title": "尿液检验采样杯与试纸条",
+          "priority": "P1",
+          "target_source_ids": [
+            "urine_specimen_cup_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "renal_urology",
+            "endocrine_metabolic",
+            "obgyn_breast",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "allergen_test_tray",
+          "title": "过敏原检测点刺对照格板",
+          "priority": "P1",
+          "target_source_ids": [
+            "allergen_test_tray_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "respiratory_allergy",
+            "dermatology",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "peak_flow_meter",
+          "title": "哮喘呼气峰流速仪",
+          "priority": "P1",
+          "target_source_ids": [
+            "peak_flow_meter_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E1",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "respiratory_allergy",
+            "pediatrics"
           ]
         }
       ]
@@ -300,6 +700,351 @@
           "current_asset_ids": [
             "paper:magnifying_glass_papercut_v1@5ba7b4977c3ab2714b81"
           ]
+        },
+        {
+          "id": "supplement_mega_jar",
+          "title": "无品牌大号膳食补剂/保健品罐（营养补剂避坑对照道具）",
+          "priority": "P0",
+          "target_source_ids": [
+            "supplement_mega_jar_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "primary_nutrition",
+            "endocrine_metabolic",
+            "gi_hepatobiliary",
+            "renal_urology"
+          ]
+        },
+        {
+          "id": "salt_spoon_oil_jug_bundle",
+          "title": "定量限盐勺与刻度控油壶分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "salt_spoon_oil_jug_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular",
+            "endocrine_metabolic",
+            "renal_urology",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "measuring_cup_kitchen_scale_bundle",
+          "title": "刻度量杯与厨房电子食物秤分体包",
+          "priority": "P1",
+          "target_source_ids": [
+            "measuring_cup_kitchen_scale_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "endocrine_metabolic",
+            "primary_nutrition",
+            "renal_urology"
+          ]
+        },
+        {
+          "id": "water_tumbler_hydration",
+          "title": "日常足量饮水透明水杯",
+          "priority": "P0",
+          "target_source_ids": [
+            "water_tumbler_hydration_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "renal_urology",
+            "endocrine_metabolic",
+            "gi_hepatobiliary",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "high_fiber_produce_basket",
+          "title": "全谷物与高膳食纤维蔬果篮",
+          "priority": "P1",
+          "target_source_ids": [
+            "high_fiber_produce_basket_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "gi_hepatobiliary",
+            "oncology_screening",
+            "endocrine_metabolic",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "sugary_drink_fried_snack_bundle",
+          "title": "高糖饮料杯与高油炸食警示对照小件分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "sugary_drink_fried_snack_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "endocrine_metabolic",
+            "gi_hepatobiliary",
+            "cardiovascular",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "rehab_resistance_band",
+          "title": "居家运动康复弹力带",
+          "priority": "P0",
+          "target_source_ids": [
+            "rehab_resistance_band_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "ortho_rheum",
+            "obgyn_breast",
+            "endocrine_metabolic"
+          ]
+        },
+        {
+          "id": "light_dumbbell_pair",
+          "title": "抗阻增肌与防肌少症轻量小哑铃",
+          "priority": "P1",
+          "target_source_ids": [
+            "light_dumbbell_pair_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "endocrine_metabolic",
+            "ortho_rheum",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "ergonomic_cervical_pillow",
+          "title": "护颈承托曲线枕",
+          "priority": "P1",
+          "target_source_ids": [
+            "ergonomic_cervical_pillow_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ortho_rheum",
+            "neuro_sleep_mental",
+            "gi_hepatobiliary"
+          ]
+        },
+        {
+          "id": "sleep_mask_alarm_clock_bundle",
+          "title": "遮光睡眠眼罩与昼夜节律指针闹钟分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "sleep_mask_alarm_clock_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "neuro_sleep_mental",
+            "pediatrics",
+            "endocrine_metabolic"
+          ]
+        },
+        {
+          "id": "grab_bar_non_slip_mat_bundle",
+          "title": "居家卫浴防跌倒安全扶手与防滑垫分体包",
+          "priority": "P1",
+          "target_source_ids": [
+            "grab_bar_non_slip_mat_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ortho_rheum",
+            "neuro_sleep_mental",
+            "cardiovascular"
+          ]
+        },
+        {
+          "id": "walking_cane_quad",
+          "title": "四角稳固防滑助行手杖",
+          "priority": "P1",
+          "target_source_ids": [
+            "walking_cane_quad_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ortho_rheum",
+            "cardiovascular",
+            "neuro_sleep_mental"
+          ]
+        },
+        {
+          "id": "foldable_wheelchair_prop",
+          "title": "医用折叠轮椅侧视独立剪纸道具",
+          "priority": "P1",
+          "target_source_ids": [
+            "foldable_wheelchair_prop_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ortho_rheum",
+            "cardiovascular"
+          ]
+        },
+        {
+          "id": "medical_face_mask",
+          "title": "医用外科防护口罩",
+          "priority": "P0",
+          "target_source_ids": [
+            "medical_face_mask_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "respiratory_allergy",
+            "pediatrics",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "hand_sanitizer_pump",
+          "title": "按压式免洗洗手液消毒瓶",
+          "priority": "P1",
+          "target_source_ids": [
+            "hand_sanitizer_pump_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "pediatrics",
+            "gi_hepatobiliary",
+            "respiratory_allergy",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "sunscreen_uv_umbrella_bundle",
+          "title": "物理防晒遮阳伞与无字防晒霜软管分体包",
+          "priority": "P1",
+          "target_source_ids": [
+            "sunscreen_uv_umbrella_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "dermatology",
+            "ortho_rheum"
+          ]
+        },
+        {
+          "id": "toothbrush_floss_kit_bundle",
+          "title": "软毛保健牙刷与牙线盒分体包",
+          "priority": "P1",
+          "target_source_ids": [
+            "toothbrush_floss_kit_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ent_eye_dental",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "reading_desk_lamp_ruler",
+          "title": "护眼阅读台灯与一尺距离参照尺小件",
+          "priority": "P1",
+          "target_source_ids": [
+            "reading_desk_lamp_ruler_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ent_eye_dental",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "emergency_phone_card",
+          "title": "紧急呼救话筒与无字急救信息卡剪纸件",
+          "priority": "P0",
+          "target_source_ids": [
+            "emergency_phone_card_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular",
+            "respiratory_allergy",
+            "ortho_rheum",
+            "pediatrics"
+          ]
         }
       ]
     },
@@ -320,7 +1065,7 @@
             "puppet_adult_woman_papercut_v1"
           ],
           "current_asset_ids": [
-            "paper:puppet_adult_woman_papercut_v1@9f6ce90a30577fbaf2b3"
+            "paper:puppet_adult_woman_papercut_v1@44ffc49941088ea02785"
           ]
         },
         {
@@ -335,7 +1080,7 @@
             "puppet_adult_man_papercut_v1"
           ],
           "current_asset_ids": [
-            "paper:puppet_adult_man_papercut_v1@390b3499e46d7e795896"
+            "paper:puppet_adult_man_papercut_v1@de299467c0c2ee52df92"
           ]
         },
         {
@@ -350,7 +1095,7 @@
             "puppet_elder_papercut_v1"
           ],
           "current_asset_ids": [
-            "paper:puppet_elder_papercut_v1@e1aef0ff3e60bf58b9a1"
+            "paper:puppet_elder_papercut_v1@c79828aa22d37bed88af"
           ]
         },
         {
@@ -365,7 +1110,7 @@
             "puppet_child_papercut_v1"
           ],
           "current_asset_ids": [
-            "paper:puppet_child_papercut_v1@7a284c60f0fec7e78444"
+            "paper:puppet_child_papercut_v1@d24db0f3410d4683e441"
           ]
         },
         {
@@ -380,7 +1125,7 @@
             "puppet_pregnant_woman_papercut_v1"
           ],
           "current_asset_ids": [
-            "paper:puppet_pregnant_woman_papercut_v1@72a5140650ac3aa68b1a"
+            "paper:puppet_pregnant_woman_papercut_v1@cdc79f7f7e08e4e25ed1"
           ]
         },
         {
@@ -395,7 +1140,150 @@
             "puppet_clinician_generic_papercut_v1"
           ],
           "current_asset_ids": [
-            "paper:puppet_clinician_generic_papercut_v1@40bb6912cde4db02e715"
+            "paper:puppet_clinician_generic_papercut_v1@d8e172e6f3af3ed449db"
+          ]
+        },
+        {
+          "id": "puppet_toddler",
+          "title": "婴幼儿全身 2.5 头身独立比例纸偶骨架（含说话口型贴片）",
+          "priority": "P1",
+          "target_source_ids": [
+            "puppet_toddler_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "pediatrics",
+            "respiratory_allergy",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "puppet_teen_student",
+          "title": "青春期学生少年全身 2.5 头身独立比例纸偶骨架（含说话口型贴片）",
+          "priority": "P1",
+          "target_source_ids": [
+            "puppet_teen_student_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "pediatrics",
+            "ent_eye_dental",
+            "neuro_sleep_mental"
+          ]
+        },
+        {
+          "id": "puppet_elder_mobility_aid",
+          "title": "康复/行动受限长者全身 2.5 头身纸偶骨架（含说话口型贴片）",
+          "priority": "P1",
+          "target_source_ids": [
+            "puppet_elder_mobility_aid_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ortho_rheum",
+            "cardiovascular",
+            "neuro_sleep_mental"
+          ]
+        },
+        {
+          "id": "puppet_postpartum_mother",
+          "title": "产后与育儿期女性全身 2.5 头身纸偶骨架（含说话口型贴片）",
+          "priority": "P1",
+          "target_source_ids": [
+            "puppet_postpartum_mother_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "obgyn_breast",
+            "pediatrics",
+            "hematology"
+          ]
+        },
+        {
+          "id": "closeup_hand_fingerstick_bundle",
+          "title": "指尖侧面采血点与按压棉球特写交互手部分体包",
+          "priority": "P0",
+          "target_source_ids": [
+            "closeup_hand_fingerstick_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3A",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "endocrine_metabolic",
+            "obgyn_breast",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "closeup_hand_hemostasis_bundle",
+          "title": "前臂擦伤局部与直接按压止血手势分体包",
+          "priority": "P1",
+          "target_source_ids": [
+            "closeup_hand_hemostasis_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ortho_rheum",
+            "pediatrics",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "closeup_hand_device_grip_bundle",
+          "title": "通用双层夹持特写手（手掌底+拇指前景遮挡分体，可夹任意吸入器/注射笔）",
+          "priority": "P0",
+          "target_source_ids": [
+            "closeup_hand_device_grip_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3A",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "primary_nutrition",
+            "respiratory_allergy",
+            "endocrine_metabolic"
+          ]
+        },
+        {
+          "id": "posture_bp_seated_arm",
+          "title": "标准坐姿平放桌面与心脏同高测压手臂局部组件",
+          "priority": "P0",
+          "target_source_ids": [
+            "posture_bp_seated_arm_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3A",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular",
+            "obgyn_breast"
           ]
         }
       ]
@@ -566,40 +1454,570 @@
             "paper:bone_dense_papercut_v1@5937dacea5cf51269a62",
             "paper:bone_osteoporosis_papercut_v1@e7dc22d1ebd970ba0129"
           ]
+        },
+        {
+          "id": "heart_coronary_pair",
+          "title": "心脏与冠脉：正常红润供血 vs 冠脉狭窄心肌缺血（1:1 对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "heart_coronary_normal_papercut_v1",
+            "heart_coronary_ischemia_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2A",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular"
+          ]
+        },
+        {
+          "id": "brain_stroke_pair",
+          "title": "大脑与脑血管：正常灌注 vs 脑卒中血管阻塞缺血区（1:1 对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "brain_vessel_normal_papercut_v1",
+            "brain_vessel_stroke_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2A",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular",
+            "neuro_sleep_mental"
+          ]
+        },
+        {
+          "id": "leg_vein_valve_pair",
+          "title": "下肢静脉纵切：正常单向瓣膜闭合 vs 瓣膜反流曲张血栓（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "vein_valve_normal_papercut_v1",
+            "vein_valve_thrombosis_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "cardiovascular"
+          ]
+        },
+        {
+          "id": "lung_parenchyma_pair",
+          "title": "双肺与肺泡放大窗：正常弹性肺叶 vs 肺气肿扩张与孤立小结节（1:1 对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "lung_alveoli_normal_papercut_v1",
+            "lung_copd_nodule_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2A",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "respiratory_allergy",
+            "oncology_screening"
+          ]
+        },
+        {
+          "id": "colon_polyp_pair",
+          "title": "结直肠管腔切面：光滑健康肠黏膜 vs 隆起腺瘤性息肉（1:1 对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "colon_mucosa_normal_papercut_v1",
+            "colon_polyp_adenoma_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2A",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "gi_hepatobiliary",
+            "oncology_screening"
+          ]
+        },
+        {
+          "id": "biliary_pancreas_pair",
+          "title": "胆囊胆管与胰腺：胆胰管通畅 vs 胆结石嵌顿诱发胰腺水肿（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "gallbladder_pancreas_normal_papercut_v1",
+            "gallbladder_stone_pancreatitis_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "gi_hepatobiliary"
+          ]
+        },
+        {
+          "id": "gut_motility_pair",
+          "title": "全结肠走形：规律蠕动通畅 vs 痉挛狭窄与干结潴留（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "gut_lumen_normal_papercut_v1",
+            "gut_ibs_constipation_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "gi_hepatobiliary"
+          ]
+        },
+        {
+          "id": "prostate_bladder_pair",
+          "title": "膀胱与前列腺冠状切面：宽畅尿道出口 vs 前列腺增生挤压残余尿（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "prostate_normal_papercut_v1",
+            "prostate_bph_obstruction_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "renal_urology"
+          ]
+        },
+        {
+          "id": "breast_lobule_pair",
+          "title": "乳腺小叶与导管切面：正常腺体结构 vs 规则良性结节/囊肿示意（1:1 对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "breast_normal_papercut_v1",
+            "breast_nodule_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "obgyn_breast",
+            "oncology_screening"
+          ]
+        },
+        {
+          "id": "uterus_ovary_pair",
+          "title": "子宫卵巢与宫颈冠状面：单优势卵泡正常内膜 vs 多囊卵泡串珠与宫颈转化区（1:1 对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "uterus_ovary_normal_papercut_v1",
+            "uterus_pcos_cervix_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "obgyn_breast",
+            "endocrine_metabolic"
+          ]
+        },
+        {
+          "id": "pelvic_floor_pair",
+          "title": "女性盆腔矢状吊床：紧致盆底肌承托 vs 产后盆底松弛膀胱下移（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "pelvic_floor_firm_papercut_v1",
+            "pelvic_floor_prolapse_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "obgyn_breast",
+            "ortho_rheum"
+          ]
+        },
+        {
+          "id": "eyeball_refraction_pair",
+          "title": "眼球屈光矢状切面：正常眼轴精准落网膜 vs 近视眼轴拉长焦点前移（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "eyeball_normal_papercut_v1",
+            "eyeball_myopia_elongated_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ent_eye_dental",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "tooth_periodontal_pair",
+          "title": "磨牙与牙周切面：饱满粉红牙龈完整釉质 vs 龋洞侵及牙本质与牙周萎缩（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "tooth_healthy_papercut_v1",
+            "tooth_caries_periodontitis_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ent_eye_dental",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "skin_barrier_pair",
+          "title": "皮肤角质砖墙屏障切面：致密锁水砖墙 vs 脂质流失裂隙过敏发炎（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "skin_barrier_intact_papercut_v1",
+            "skin_barrier_inflamed_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "dermatology",
+            "respiratory_allergy",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "blood_rbc_anemia_pair",
+          "title": "微血管内红细胞对照：饱满双凹红细胞正常密度 vs 缺铁性小细胞低色素稀疏（1:1 对齐）",
+          "priority": "P1",
+          "target_source_ids": [
+            "blood_rbc_normal_papercut_v1",
+            "blood_rbc_iron_deficiency_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E2B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "hematology",
+            "obgyn_breast",
+            "pediatrics",
+            "primary_nutrition"
+          ]
+        }
+      ]
+    },
+    "mechanism_micro_symbols": {
+      "label": "mechanism_micro_symbols",
+      "category": "pathology",
+      "priority": "P0",
+      "slots": [
+        {
+          "id": "micro_virus_particle",
+          "title": "球冠刺突病毒颗粒剪纸微件（流感/HPV/呼吸道感染通用）",
+          "priority": "P0",
+          "target_source_ids": [
+            "micro_virus_particle_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "respiratory_allergy",
+            "obgyn_breast",
+            "pediatrics",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "micro_bacteria_hpylori",
+          "title": "螺旋鞭毛杆菌剪纸微件（幽门螺杆菌/细菌感染与抗生素鉴别通用）",
+          "priority": "P0",
+          "target_source_ids": [
+            "micro_bacteria_hpylori_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "gi_hepatobiliary",
+            "respiratory_allergy",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "micro_allergen_pollen_mite_bundle",
+          "title": "花粉刺球与尘螨过敏原分体剪纸微件包",
+          "priority": "P0",
+          "target_source_ids": [
+            "micro_allergen_pollen_mite_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "respiratory_allergy",
+            "dermatology",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "micro_uric_acid_crystals",
+          "title": "针状尿酸盐结晶簇剪纸微件（高尿酸与痛风沉积）",
+          "priority": "P1",
+          "target_source_ids": [
+            "micro_uric_acid_crystals_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "endocrine_metabolic",
+            "ortho_rheum",
+            "renal_urology"
+          ]
+        },
+        {
+          "id": "micro_insulin_key_glucose_bundle",
+          "title": "胰岛素钥匙与六边形葡萄糖颗粒分体微件包",
+          "priority": "P0",
+          "target_source_ids": [
+            "micro_insulin_key_glucose_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "endocrine_metabolic",
+            "obgyn_breast",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "micro_lipid_droplet_plaque_bundle",
+          "title": "低密度脂蛋白脂滴与血管壁脂质沉积微件包",
+          "priority": "P1",
+          "target_source_ids": [
+            "micro_lipid_droplet_plaque_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "endocrine_metabolic",
+            "cardiovascular",
+            "gi_hepatobiliary"
+          ]
+        },
+        {
+          "id": "micro_thrombus_platelet_bundle",
+          "title": "纤维蛋白血栓凝块与活化血小板分体微件包",
+          "priority": "P0",
+          "target_source_ids": [
+            "micro_thrombus_platelet_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular",
+            "hematology"
+          ]
+        },
+        {
+          "id": "micro_antibody_shield_bundle",
+          "title": "Y 型特异性抗体与免疫防护盾牌分体微件包",
+          "priority": "P0",
+          "target_source_ids": [
+            "micro_antibody_shield_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "primary_nutrition",
+            "hematology",
+            "respiratory_allergy",
+            "ortho_rheum"
+          ]
+        },
+        {
+          "id": "micro_hormone_messenger",
+          "title": "内分泌激素脉冲信使剪纸微件（垂体/甲状腺/性激素轴通用）",
+          "priority": "P1",
+          "target_source_ids": [
+            "micro_hormone_messenger_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "endocrine_metabolic",
+            "obgyn_breast",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "micro_pain_lightning_spasm",
+          "title": "珊瑚红锯齿痛感闪电与放射波纹贴片（头痛/痛经/神经痛/关节痛通用）",
+          "priority": "P0",
+          "target_source_ids": [
+            "micro_pain_lightning_spasm_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "neuro_sleep_mental",
+            "ortho_rheum",
+            "obgyn_breast"
+          ]
+        },
+        {
+          "id": "micro_calcium_vitamin_d_bundle",
+          "title": "矿化钙晶块与活性维生素D暖阳分体微件包",
+          "priority": "P1",
+          "target_source_ids": [
+            "micro_calcium_vitamin_d_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ortho_rheum",
+            "pediatrics",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "micro_iron_hemoglobin",
+          "title": "二价铁核心与血红蛋白携氧四聚环剪纸微件",
+          "priority": "P1",
+          "target_source_ids": [
+            "micro_iron_hemoglobin_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "hematology",
+            "primary_nutrition",
+            "obgyn_breast"
+          ]
+        },
+        {
+          "id": "micro_neural_synapse_spark",
+          "title": "神经元突触间隙与递质星点剪纸微件（睡眠/焦虑/认知/疼痛传导）",
+          "priority": "P1",
+          "target_source_ids": [
+            "micro_neural_synapse_spark_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "neuro_sleep_mental"
+          ]
+        },
+        {
+          "id": "micro_mucus_droplet_cluster",
+          "title": "气道浓稠黏液栓与分泌物叠纸团块",
+          "priority": "P1",
+          "target_source_ids": [
+            "micro_mucus_droplet_cluster_papercut_v1"
+          ],
+          "status": "planned",
+          "current_source_ids": [],
+          "current_asset_ids": [],
+          "wave": "E3B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "respiratory_allergy",
+            "ent_eye_dental"
+          ]
         }
       ]
     }
   },
   "summary": {
-    "total_slots": 30,
+    "total_slots": 108,
     "covered_slots": 30,
-    "pending_slots": 0,
+    "pending_slots": 78,
     "active_papercut_assets": 39,
     "by_group": {
       "care_props": {
-        "total_slots": 6,
+        "total_slots": 16,
         "covered_slots": 6,
-        "pending_slots": 0
+        "pending_slots": 10
       },
       "monitoring_devices": {
-        "total_slots": 4,
+        "total_slots": 16,
         "covered_slots": 4,
-        "pending_slots": 0
+        "pending_slots": 12
       },
       "lifestyle_and_documents": {
-        "total_slots": 5,
+        "total_slots": 24,
         "covered_slots": 5,
-        "pending_slots": 0
+        "pending_slots": 19
       },
       "public_puppet_rigs": {
-        "total_slots": 6,
+        "total_slots": 14,
         "covered_slots": 6,
-        "pending_slots": 0
+        "pending_slots": 8
       },
       "paired_organ_pathology": {
-        "total_slots": 9,
+        "total_slots": 24,
         "covered_slots": 9,
-        "pending_slots": 0
+        "pending_slots": 15
+      },
+      "mechanism_micro_symbols": {
+        "total_slots": 14,
+        "covered_slots": 0,
+        "pending_slots": 14
       }
     }
   }

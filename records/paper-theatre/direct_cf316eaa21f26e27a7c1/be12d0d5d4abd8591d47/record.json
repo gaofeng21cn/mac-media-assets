@@ -1,0 +1,38 @@
+{
+  "schema": "animation_element/v1",
+  "id": "direct_cf316eaa21f26e27a7c1",
+  "title": "assembly-check",
+  "kind": "image",
+  "entry": "files/payload.jpg",
+  "reuse_scope": {
+    "kind": "unclassified"
+  },
+  "source": {
+    "kind": "local_direct_write",
+    "observed_path": "payloads/paper-theatre/puppet_adult_man_papercut_v1/390b3499e46d7e795896/samples/assembly-check.jpg",
+    "source_sha256": "cf316eaa21f26e27a7c1c30b36284e6ebd82dd717a94291f5a69f9e645df428b"
+  },
+  "status": "pending_review",
+  "usage_notes": "用途待策展；文件格式、原始路径和字节来源已登记。",
+  "review": {
+    "static": "pending",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "files": [
+    {
+      "path": "files/payload.jpg",
+      "role": "payload",
+      "sha256": "cf316eaa21f26e27a7c1c30b36284e6ebd82dd717a94291f5a69f9e645df428b",
+      "bytes": 73267
+    }
+  ],
+  "content_bounds": [
+    0,
+    0,
+    1020,
+    840
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "revision": "be12d0d5d4abd8591d47"
+}

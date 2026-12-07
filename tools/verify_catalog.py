@@ -78,6 +78,36 @@ def main() -> int:
     if taxonomy_path.is_file():
         taxonomy_data = json.loads(taxonomy_path.read_text(encoding="utf-8"))
         valid_categories = {item["id"] for item in taxonomy_data.get("categories", [])}
+        valid_medical_systems = {item["id"] for item in taxonomy_data.get("medical_systems", [])}
+    else:
+        valid_medical_systems = set()
+
+    packs_path = root / "collections/packs.json"
+    if packs_path.is_file():
+        packs_data = json.loads(packs_path.read_text(encoding="utf-8"))
+        pack_items = packs_data.get("packs", [])
+        pack_ids = [item.get("id") for item in pack_items if isinstance(item, dict)]
+        pack_names = list(pack_ids)
+        for item in pack_items:
+            if isinstance(item, dict) and isinstance(item.get("aliases", []), list):
+                pack_names.extend(item.get("aliases", []))
+        valid_styles = {"papercut_theatre", "paper_collage", "shared_audio"}
+        malformed_pack = False
+        for item in pack_items:
+            if not isinstance(item, dict):
+                malformed_pack = True
+                continue
+            styles, aliases = item.get("styles", []), item.get("aliases", [])
+            if (not isinstance(item.get("id"), str) or not isinstance(item.get("label"), str)
+                    or not isinstance(styles, list) or not isinstance(aliases, list)
+                    or any(style not in valid_styles for style in styles)
+                    or any(not isinstance(alias, str) for alias in aliases)):
+                malformed_pack = True
+        if (packs_data.get("schema") != "mac_media_packs/v1" or malformed_pack
+                or len(pack_names) != len(set(pack_names))
+                or not {"catalog", "papercut-core", "papercut", "papercut-studio", "shared-audio", "legacy-collage"}.issubset(set(pack_ids))
+                or "specialty:<medical_system_id>" not in packs_data.get("dynamic_rules", {})):
+            package_errors.append("packs_definition_invalid")
 
     discovery_path = root / "collections/discovery.json"
     discovery_assets = {}
@@ -175,6 +205,14 @@ def main() -> int:
                         errors.append(f"missing_bundle_part:{rid}:{part.get('asset_id')}")
 
         if is_papercut and is_avail:
+            valid_pack_tiers = set(taxonomy_data.get("pack_tiers", {})) if taxonomy_path.is_file() else set()
+            if row_disc.get("pack_tier") not in valid_pack_tiers:
+                errors.append(f"papercut_pack_tier_invalid:{rid}")
+            systems = row_disc.get("medical_systems")
+            if not isinstance(systems, list) or not systems or any(item not in valid_medical_systems for item in systems):
+                errors.append(f"papercut_medical_systems_invalid:{rid}")
+            if row_disc.get("pair_group_id") and row_disc.get("state_role") not in {"normal", "relieved", "pathology"}:
+                errors.append(f"papercut_pair_state_role_invalid:{rid}")
             if "papercut_theatre" not in row_styles or "paper_collage" in row_styles:
                 errors.append(f"papercut_row_style_invalid:{rid}")
             if record is not None:
@@ -243,6 +281,12 @@ def main() -> int:
                                 }
                                 if not req_rig_keys.issubset(rig_json.keys()) or not isinstance(rig_json.get("sourceFacesRight"), bool):
                                     errors.append(f"papercut_rig_spec_invalid:{rid}")
+                                if rig_json.get("mouthVisemes") is None:
+                                    errors.append(f"papercut_rig_mouth_visemes_missing:{rid}")
+                                else:
+                                    mouth = rig_json.get("mouthVisemes") or {}
+                                    if any(mouth.get(key) not in rig_json.get("parts", {}) for key in ("closed", "softOpen", "midOpen")):
+                                        errors.append(f"papercut_rig_mouth_visemes_invalid:{rid}")
 
         for item in row.get("payload", []):
             payloads += 1

@@ -21,10 +21,76 @@ import pack_papercut_asset as packer
 
 
 class PapercutCatalogArchitectureTests(unittest.TestCase):
+    def test_pack_pair_and_chinese_system_queries(self):
+        coverage = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))['summary']
+        self.assertEqual(
+            (coverage['total_slots'], coverage['covered_slots'], coverage['pending_slots'], coverage['active_papercut_assets']),
+            (108, 30, 78, 39),
+        )
+        core = query(ROOT, pack='papercut')
+        self.assertEqual(len(core), 39)
+        studio = query(ROOT, pack='papercut-studio')
+        self.assertTrue(any('shared_audio' in r['discovery']['style'] for r in studio))
+        self.assertEqual(query(ROOT, pack='unknown-pack'), [])
+        pair = query(ROOT, pair_group='artery_plaque_pair')
+        self.assertEqual([r['discovery']['state_role'] for r in pair], ['normal', 'pathology'])
+        chinese = query(ROOT, system='高血压')
+        english = query(ROOT, system='cardiovascular')
+        self.assertTrue({r['id'] for r in chinese} <= {r['id'] for r in english})
+        specialty = query(ROOT, pack='specialty:高血压')
+        self.assertTrue(specialty)
+        self.assertTrue(all('papercut_theatre' in r['discovery']['style'] for r in specialty))
+        cli_pair = subprocess.run(
+            [sys.executable, str(ROOT / 'tools/query_assets.py'), '--pair-group', 'artery_plaque_pair', '--json'],
+            capture_output=True, text=True, check=True,
+        )
+        self.assertEqual([r['discovery']['state_role'] for r in json.loads(cli_pair.stdout)], ['normal', 'pathology'])
+        cli_system = subprocess.run(
+            [sys.executable, str(ROOT / 'tools/query_assets.py'), '--system', '高血压', '--json'],
+            capture_output=True, text=True, check=True,
+        )
+        self.assertTrue(json.loads(cli_system.stdout))
+
+    def test_new_papercut_profile_contains_only_papercut_payloads(self):
+        from materialize_package import package_paths
+        result = subprocess.run(
+            [sys.executable, str(ROOT / 'tools/materialize_package.py'), '--help'],
+            capture_output=True, text=True, check=True,
+        )
+        self.assertIn('papercut-studio', result.stdout)
+        spec = json.loads((ROOT / 'collections/packs.json').read_text(encoding='utf-8'))
+        self.assertIn('specialty:<medical_system_id>', spec['dynamic_rules'])
+        bundled = set(json.loads((ROOT / 'catalog/media-storage.json').read_text(encoding='utf-8'))['bundled_source_ids'])
+        paths = package_paths(ROOT, 'papercut')
+        rows = all_catalog_rows(ROOT)
+        bundled_payloads = {part['path'] for row in rows if row['source_id'] in bundled for part in row['payload']}
+        self.assertTrue(bundled_payloads.issubset(set(paths)))
+        self.assertFalse(any('/paper_collage/' in path for path in paths))
+
+    def test_all_current_puppet_rigs_have_mouth_visemes(self):
+        names = [
+            'puppet_adult_woman_papercut_v1', 'puppet_adult_man_papercut_v1',
+            'puppet_elder_papercut_v1', 'puppet_child_papercut_v1',
+            'puppet_pregnant_woman_papercut_v1', 'puppet_clinician_generic_papercut_v1',
+        ]
+        from media_store import fetch as fetch_media, locate
+        puppet_rows = [query(ROOT, asset_id=name)[0] for name in names]
+        fetch_media(ROOT, puppet_rows)
+        for name in names:
+            row = query(ROOT, asset_id=name)[0]
+            rig_part = next(p for p in row['payload'] if p['path'].endswith('/rig.json'))
+            rig_path = locate(ROOT, rig_part)
+            self.assertIsNotNone(rig_path)
+            rig = json.loads(rig_path.read_text(encoding='utf-8'))
+            self.assertEqual(set(rig['mouthVisemes']), {'closed', 'softOpen', 'midOpen'})
+            self.assertEqual(rig['parts']['head_talk_soft']['pivotX'], rig['parts']['head_neutral']['pivotX'])
+            self.assertEqual(rig['parts']['head_talk_soft']['pivotY'], rig['parts']['head_neutral']['pivotY'])
+
     def test_all_available_assets_map_to_15_taxonomy_categories_and_explicit_styles(self):
         taxonomy = json.loads((ROOT / "collections/taxonomy.json").read_text(encoding="utf-8"))
         valid_categories = {c["id"] for c in taxonomy["categories"]}
         self.assertEqual(len(valid_categories), 15)
+        self.assertEqual(len(taxonomy["medical_systems"]), 14)
 
         discovery = json.loads((ROOT / "collections/discovery.json").read_text(encoding="utf-8"))["assets"]
         for sid, meta in discovery.items():
@@ -67,26 +133,32 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
 
     def test_preview_engine_catalog_mjs_filters_styles_cleanly(self):
         script = """
-        import { STYLE_OPTIONS, filterRowsByStyle } from './tools/preview-engine/catalog.mjs';
+        import { STYLE_OPTIONS, PACK_OPTIONS, filterRowsByStyle, matchesSystem, matchesPack } from './tools/preview-engine/catalog.mjs';
         const sample = [
-          { id: 'paper:a@1', source_id: 'a', kind: 'transparent_subject', discovery: { style: ['papercut_theatre'] } },
+          { id: 'paper:a@1', source_id: 'a', kind: 'transparent_subject', discovery: { style: ['papercut_theatre'], pack_tier: 'papercut-core', medical_systems: ['cardiovascular'] } },
           { id: 'paper:b@1', source_id: 'b', kind: 'image', discovery: { style: ['paper_collage'] } },
           { id: 'paper:c@1', source_id: 'c', kind: 'audio', discovery: { style: ['shared_audio'] } },
         ];
         const out = {
           options: STYLE_OPTIONS.map(o => o.value),
+          packs: PACK_OPTIONS.map(o => o.value),
           papercut: filterRowsByStyle(sample, 'papercut_theatre').map(r => r.source_id),
           collage: filterRowsByStyle(sample, 'paper_collage').map(r => r.source_id),
           all: filterRowsByStyle(sample, 'all').map(r => r.source_id),
+          system: matchesSystem(sample[0], 'cardiovascular'),
+          pack: matchesPack(sample[0], 'papercut-core'),
         };
         console.log(JSON.stringify(out));
         """
         res = subprocess.run(["node", "--input-type=module", "-e", script], cwd=ROOT, capture_output=True, text=True, check=True)
         parsed = json.loads(res.stdout)
         self.assertEqual(parsed["options"], ["all", "papercut_theatre", "paper_collage"])
+        self.assertEqual(parsed["packs"], ["all", "papercut-core", "papercut", "legacy-collage"])
         self.assertEqual(parsed["papercut"], ["a"])
         self.assertEqual(parsed["collage"], ["b"])
         self.assertEqual(parsed["all"], ["a", "b", "c"])
+        self.assertTrue(parsed["system"])
+        self.assertTrue(parsed["pack"])
 
 
 class PapercutPackAndVerifyTests(unittest.TestCase):
@@ -146,6 +218,43 @@ class PapercutPackAndVerifyTests(unittest.TestCase):
         im.save(path)
         return path
 
+    def test_papercut_profile_export_contains_the_registered_active_payload(self):
+        from materialize_package import export
+
+        raw_dir = self.base / 'export-raw'
+        raw_dir.mkdir()
+        source = self._make_magenta_cardstock(raw_dir / 'export.png')
+        packer.register_packed_asset(
+            self.repo,
+            {
+                'id': 'demo_box_papercut_v1',
+                'title': '测试松绿药盒',
+                'mode': 'single',
+                'kind': 'transparent_subject',
+                'medical': False,
+                'source': str(source),
+                'medical_systems': ['primary_nutrition'],
+                'discovery': {'category': 'care', 'display_title': '测试松绿药盒'},
+            },
+            raw_dir,
+        )
+        package = json.loads((self.repo / 'opl-package.json').read_text(encoding='utf-8'))
+        icon = package['identity']['icon']
+        icon_path = self.repo / icon
+        icon_path.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(ROOT / icon, icon_path)
+
+        destination = self.base / 'papercut-export'
+        export(self.repo, destination, profile='papercut')
+        storage = json.loads((destination / 'catalog/media-storage.json').read_text(encoding='utf-8'))
+        self.assertEqual(storage['profile'], 'papercut')
+        exported_rows = [json.loads(line) for line in (destination / 'catalog/assets.jsonl').read_text().splitlines() if line.strip()]
+        demo = next(row for row in exported_rows if row['source_id'] == 'demo_box_papercut_v1')
+        self.assertTrue(all((destination / item['path']).is_file() for item in demo['payload']))
+        payloads = [path for path in (destination / 'payloads').rglob('*') if path.is_file()]
+        self.assertTrue(payloads)
+        self.assertFalse(any('paper-collage' in str(path) for path in payloads))
+
     def test_pack_single_bundle_and_rig_pass_strict_verify_catalog(self):
         raw_dir = self.base / "raw"
         raw_dir.mkdir()
@@ -170,6 +279,7 @@ class PapercutPackAndVerifyTests(unittest.TestCase):
                 "kind": "transparent_subject",
                 "medical": False,
                 "source": str(box_png),
+                "medical_systems": ["primary_nutrition"],
                 "discovery": {"category": "care", "display_title": "测试松绿药盒"},
             },
             raw_dir,
@@ -190,6 +300,7 @@ class PapercutPackAndVerifyTests(unittest.TestCase):
                     {"part_id": "bottle_cap", "label": "瓶盖", "source": str(cap_png), "medical": False},
                 ],
                 "discovery": {"category": "care", "display_title": "测试分体药瓶"},
+                "medical_systems": ["primary_nutrition"],
             },
             raw_dir,
         )
@@ -246,7 +357,10 @@ class PapercutPackAndVerifyTests(unittest.TestCase):
                 "point_card": "arm_near_forearm_open",
                 "remind": "arm_near_forearm_open",
             },
+            "mouthVisemes": {"closed": "head_neutral", "softOpen": "head_talk_soft", "midOpen": "head_talk_open"},
         }
+        for name in ("head_talk_soft", "head_talk_open"):
+            parts_spec[name] = dict(parts_spec["head_neutral"])
         rig_json.write_text(json.dumps(rig_spec, indent=2) + "\n", encoding="utf-8")
         packer.register_packed_asset(
             self.repo,
@@ -260,6 +374,7 @@ class PapercutPackAndVerifyTests(unittest.TestCase):
                 "nominal_height_cm": 165.0,
                 "head_height_ratio": 0.418,
                 "discovery": {"category": "characters", "display_title": "测试 2.5 头身纸偶"},
+                "medical_systems": ["primary_nutrition"],
             },
             raw_dir,
         )
