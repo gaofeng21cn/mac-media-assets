@@ -9,7 +9,7 @@ from media_store import ROOT, contained, fetch, select, storage
 from optimize_media import POLICY, prepare_asset, rewrite
 
 
-def prepare(root, identifier, cache=None, *, offline=False, max_bytes=None):
+def prepare(root, identifier, cache=None, *, offline=False, max_bytes=None, runtime_only=False):
     root = Path(root)
     # Always resolve withdrawal from the owner, including on an encoding cache hit.
     rows = select(root, [identifier], include_legacy=True)
@@ -20,9 +20,10 @@ def prepare(root, identifier, cache=None, *, offline=False, max_bytes=None):
         # A prebuilt installation is consumed directly, without a second encode.
         return {'status': 'already_prepared', 'row': row}
     resolved = {}
-    if any(not contained(root, part['path']).is_file() for part in row['payload']):
-        resolved = fetch(root, rows, cache, offline=offline, max_bytes=max_bytes)['resolved']
-    result = prepare_asset(root, row, cache, resolved)
+    required_parts = [p for p in row['payload'] if not runtime_only or p.get('role') != 'sample'] or row['payload']
+    if any(not contained(root, part['path']).is_file() for part in required_parts):
+        resolved = fetch(root, rows, cache, offline=offline, max_bytes=max_bytes, runtime_only=runtime_only)['resolved']
+    result = prepare_asset(root, row, cache, resolved, runtime_only=runtime_only)
     scale_path = root / 'collections/character-scale.json'
     scale = json.loads(scale_path.read_text()).get('assets', {}).get(identifier) if scale_path.is_file() else None
     if scale:
@@ -37,10 +38,12 @@ def main():
     parser.add_argument('--id', required=True)
     parser.add_argument('--cache', type=Path)
     parser.add_argument('--offline', action='store_true')
+    parser.add_argument('--runtime-only', action='store_true')
     parser.add_argument('--max-bytes', type=int)
     args = parser.parse_args()
     try:
-        result = prepare(args.root, args.id, args.cache, offline=args.offline, max_bytes=args.max_bytes)
+        result = prepare(args.root, args.id, args.cache, offline=args.offline,
+                         max_bytes=args.max_bytes, runtime_only=args.runtime_only)
     except (OSError, ValueError, subprocess.SubprocessError) as error:
         print(json.dumps({'status': 'diagnostic', 'reason': str(error)}, ensure_ascii=False))
         raise SystemExit(2)
