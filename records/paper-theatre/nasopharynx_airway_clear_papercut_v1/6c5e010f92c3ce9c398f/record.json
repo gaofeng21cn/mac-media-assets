@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "nasopharynx_airway_clear_papercut_v1",
+  "title": "鼻咽上气道矢状剖面：鼻腔与咽后壁通畅干爽",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "鼻咽上气道矢状剖面：鼻腔与咽后壁通畅干爽",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "respiratory_allergy",
+      "ent_eye_dental"
+    ],
+    "pair_group_id": "upper_airway_postnasal_drip_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    32,
+    736,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      32,
+      736,
+      736
+    ],
+    "transparent_ratio": 0.1597,
+    "opaque_ratio": 0.8403,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "nasopharynx_airway_clear_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      32,
+      736,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "67e102a000db241745e401a7e20746cd471d127e00029c7cda43536741890bba",
+      "bytes": 541472
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "43a0853110d0015a6870991c3f05d19ff9b2978fb98cdb253666854cedd2269b",
+      "bytes": 79523
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5c982de399e68a7a83e5fa4b68f5d574a8469e5c9500e711b8de7c0696e1d0f5",
+      "bytes": 2573
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d2e659a7275097a604af9de4e2c44922f295a85fbc9dd504af22dc1a6133979d",
+      "bytes": 705
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:nasopharynx_airway_clear_papercut_v1@d0ec71ed0ac45ad949ca",
+    "source_record_sha256": "d12811036c32afee9f44c80f314fcf6061758bb74f0c65fbbebec32ab72a3ea3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "caabe67ceedfa3e9df6ca1a65212097135d6983a9f8f7089bdb54492ae480e37",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6c5e010f92c3ce9c398f"
+}

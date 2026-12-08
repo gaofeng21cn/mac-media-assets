@@ -1,0 +1,139 @@
+{
+  "schema": "animation_element/v1",
+  "id": "psa_pretest_avoidance_shield_papercut_v1",
+  "title": "PSA抽血前防假阳性三避开警示圆盾",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "PSA抽血前防假阳性三避开警示圆盾",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology",
+      "oncology_screening",
+      "primary_nutrition"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    842
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      854
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      842
+    ],
+    "transparent_ratio": 0.2591,
+    "opaque_ratio": 0.7363,
+    "translucent_ratio": 0.0041,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "psa_pretest_avoidance_shield_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      842
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "273bd015a11a60de3d3b80572d046142f9c779f43ebafd0468fddf62054d27f7",
+      "bytes": 705246
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2f81f1a8dd249aa521f78217662e06ffca863d0aa918ef1d536a48c085cdf257",
+      "bytes": 80742
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "561f659d3a92cfae70f944065dbd6a455a3d32e93d55340ba8667f512514ac10",
+      "bytes": 1846
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6e9441c42ab88bf471db19d4b2087d4632e5dff1ea2d770096f89ce0c07e7271",
+      "bytes": 651
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:psa_pretest_avoidance_shield_papercut_v1@26fee1905afbefd44825",
+    "source_record_sha256": "cf22c6f19f6e69f6b45cf3c13540ad16b6219f322dad6a9ac07a86c620be5d2e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f64eaa4437cb2c45af0cc2366d69dd383fe8e44ae3bd118c977d19010bb00c03",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 854,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1b1c9fba53083ff1e7d8"
+}

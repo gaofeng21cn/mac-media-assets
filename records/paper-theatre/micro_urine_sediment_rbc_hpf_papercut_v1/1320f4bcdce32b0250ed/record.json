@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "micro_urine_sediment_rbc_hpf_papercut_v1",
+  "title": "尿沉渣显微镜高倍圆视野（≥3个双凹红细胞阳性对照窗）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "尿沉渣显微镜高倍圆视野（≥3个双凹红细胞阳性对照窗）",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "renal_urology",
+      "primary_nutrition",
+      "oncology_screening"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    842,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      854,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      842,
+      848
+    ],
+    "transparent_ratio": 0.2585,
+    "opaque_ratio": 0.7371,
+    "translucent_ratio": 0.0041,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "micro_urine_sediment_rbc_hpf_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      842,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8eb25fa03e7d7d80ac531db79855cf0e298222a4bd6090609dd5f2443a7d5842",
+      "bytes": 752852
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2833c549bb27cd4c311c6c084722066e1d0366b2b3dde281a4b7bfe1314c6b88",
+      "bytes": 67142
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b43c8772e9050d0b3e21bdd94c95113f6d3cb9fa063915ece6761a563ea4f2da",
+      "bytes": 1749
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "98c7a2d07817756c4878087c0f5e3b0f3ff9ca0a172b6130a04bf5d3015e996e",
+      "bytes": 595
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:micro_urine_sediment_rbc_hpf_papercut_v1@13578de9f07ce947ab88",
+    "source_record_sha256": "e135302be9cf0a47ce4f16526137e41f7a3c211a119ebf9ce262a09fa263fbc7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "850ef30f717e52efcbd6dbe17451029e707da3f2452ffbde871c690d9948c4b8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 854,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1320f4bcdce32b0250ed"
+}

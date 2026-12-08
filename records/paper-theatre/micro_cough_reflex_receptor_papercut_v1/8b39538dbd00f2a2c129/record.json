@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "micro_cough_reflex_receptor_papercut_v1",
+  "title": "气道迷走神经咳嗽感受器与高敏触发脉冲微件",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "气道迷走神经咳嗽感受器与高敏触发脉冲微件",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "neuro_sleep_mental",
+      "ent_eye_dental"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    720,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      732,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      720,
+      848
+    ],
+    "transparent_ratio": 0.293,
+    "opaque_ratio": 0.7006,
+    "translucent_ratio": 0.0057,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2830,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "micro_cough_reflex_receptor_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      720,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "657e906720bbd6939baee213891e2060b88e4c8d211ee2c468ed403015fcbf93",
+      "bytes": 672816
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7b4e0db0f800fb094e4b84e5f149794369def309c87c5d456e47b57f48f32991",
+      "bytes": 70677
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e06885e147a342c90c401a25d1ca3dceb6cbb0bbdb6ea6e426508ed608df9ead",
+      "bytes": 1717
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c7be2f12b65acde1b107b1bb045474e63f7f2b80c5ba11efbba2c158f4ff5722",
+      "bytes": 525
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:micro_cough_reflex_receptor_papercut_v1@a9886d28a6ae60ce8d2c",
+    "source_record_sha256": "8a0d8d3a2bead4d019eb9a41eddbbfaf2229f764420a991626d3598191914365",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9a0e62ce37d5fb0b9088a664576d23c1096fcc87797d83ccf24250869334d77c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 732,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8b39538dbd00f2a2c129"
+}

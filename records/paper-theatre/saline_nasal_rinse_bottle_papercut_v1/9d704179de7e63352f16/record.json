@@ -1,0 +1,222 @@
+{
+  "schema": "animation_element/v1",
+  "id": "saline_nasal_rinse_bottle_papercut_v1",
+  "title": "生理盐水挤压洗鼻壶与弧形洗鼻喷头分体包",
+  "kind": "transparent_subject",
+  "entry": "files/rinse_bottle_body.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "生理盐水挤压洗鼻壶与弧形洗鼻喷头分体包",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "respiratory_allergy",
+      "ent_eye_dental",
+      "pediatrics"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    399,
+    748
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      411,
+      760
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      399,
+      748
+    ],
+    "transparent_ratio": 0.2543,
+    "opaque_ratio": 0.7372,
+    "translucent_ratio": 0.0078,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2022,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "rinse_bottle_body",
+    "bundle_part_id": "rinse_bottle_body",
+    "path": "files/rinse_bottle_body.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      399,
+      748
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "rinse_bottle_body",
+      "bundle_part_id": "rinse_bottle_body",
+      "path": "files/rinse_bottle_body.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        399,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "rinse_nozzle_cap",
+      "bundle_part_id": "rinse_nozzle_cap",
+      "path": "files/rinse_nozzle_cap.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        626,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 18.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "829c9727b6c28c8c6e28c6a2309b7c82e582cb6f6f3373e0b0f93e4ba3f9d97f",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "829c9727b6c28c8c6e28c6a2309b7c82e582cb6f6f3373e0b0f93e4ba3f9d97f",
+      "source_size": {
+        "width": 411,
+        "height": 760
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0158
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9842
+      },
+      "span_cm": 18.0,
+      "basis": "主部件像素高度 [12, 748] 对应设计高度 18.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "saline_nasal_rinse_bottle_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/rinse_bottle_body.webp",
+      "role": "payload",
+      "sha256": "829c9727b6c28c8c6e28c6a2309b7c82e582cb6f6f3373e0b0f93e4ba3f9d97f",
+      "bytes": 312428
+    },
+    {
+      "path": "files/rinse_nozzle_cap.webp",
+      "role": "payload",
+      "sha256": "36048cb2772891a70af634ec63552467430b717f5a1fbf60a786eb695c41250b",
+      "bytes": 205052
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ac4234a24dd6ee05c7becce9199de26999d6066c93a244584591641b1aa8092c",
+      "bytes": 63897
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "aacfc011a45246b8fea4617242b12ae01c22175555939c44cc64a27b4f97231b",
+      "bytes": 553
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "30ef1f6ea6f9800634d2009dd175da90fb79b45bbb624c2b236b948e1db6b96f",
+      "bytes": 551
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:saline_nasal_rinse_bottle_papercut_v1@190ac809f8e7c3d89e81",
+    "source_record_sha256": "3cda835ef8113d6a2a70f5aa433808ec2484f65f3ef3021cef2bb6be7d4c6fce",
+    "encodings": [
+      {
+        "path": "files/rinse_bottle_body.png",
+        "encoded_path": "files/rinse_bottle_body.webp",
+        "source_sha256": "52382f4039394a0b696a18f210b01a89fff85cbcbf97e9e6e8ffbe7f0f52b5ae",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 411,
+        "height": 760,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/rinse_nozzle_cap.png",
+        "encoded_path": "files/rinse_nozzle_cap.webp",
+        "source_sha256": "d2aa088cc8758875399a5940c3b4bbb022d57b993abb4ecffdda8a8d3ccca97b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 638,
+        "height": 760,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9d704179de7e63352f16"
+}

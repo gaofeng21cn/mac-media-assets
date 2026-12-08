@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "chronic_cough_four_causes_triage_map_papercut_v1",
+  "title": "成人慢性咳嗽四大常见病因躯干定位板",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "成人慢性咳嗽四大常见病因躯干定位板",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "respiratory_allergy",
+      "ent_eye_dental",
+      "gi_hepatobiliary",
+      "cardiovascular"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    650,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      662,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      650,
+      848
+    ],
+    "transparent_ratio": 0.3581,
+    "opaque_ratio": 0.636,
+    "translucent_ratio": 0.0055,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2628,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "chronic_cough_four_causes_triage_map_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      650,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "76b4d5c97b97617a09310fab5349669f7c5ecd1d79834709074f6290997683ec",
+      "bytes": 443054
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3cb8294389b008633d853895ded6b078acdbbcee83a837e9f7212acb0501a8b8",
+      "bytes": 48150
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d85bf124c43b566f025f738c3bd43d778ae8bacace23639d6957d47f88788fe6",
+      "bytes": 2071
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e6c0e5bcefb610762940ae1b76ddf0be84a0db7898df448a679b8312c2fbad69",
+      "bytes": 700
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:chronic_cough_four_causes_triage_map_papercut_v1@975485cd7175f6838230",
+    "source_record_sha256": "7faea8ee86584e1a0a186d9a8ab3926b9670733d00d5256053065d1051a77f3f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8df4d4997f0540466c39af95d78098ca021ca7f7cbfb8d61107b9d5c271ace1a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 662,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "40075dac58063123ecfd"
+}
