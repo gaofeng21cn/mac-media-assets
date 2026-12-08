@@ -168,7 +168,7 @@ def encode_cached(item, source, movable=False, cache=None):
             return result, detail
 
 
-def prepare_asset(root, row, cache=None, resolved=None, *, validate_movable=True):
+def prepare_asset(root, row, cache=None, resolved=None, *, validate_movable=True, runtime_only=False):
     """Derive a revision without changing its source; used by intake, use and export."""
     root = Path(root)
     record_path = contained(root, row['portable_record'])
@@ -189,6 +189,11 @@ def prepare_asset(root, row, cache=None, resolved=None, *, validate_movable=True
             raise ValueError('缺少精确载荷映射：' + part['path'])
         payload = payloads[0]
         source = Path(resolved[payload['path']]) if payload['path'] in resolved else contained(root, payload['path'])
+        if (runtime_only and part.get('role') == 'sample' and not source.is_file()
+                and Path(part['path']).suffix.lower() not in ({'.png', '.wav'} | TEXT)):
+            mapping[part['path']] = part['path']
+            sources[part['path']] = None
+            continue
         if not matches(source, part):
             raise ValueError('素材源文件字节已变化：' + part['path'])
         # Hash-addressed downloads have no suffix. Give the encoder its real format.
@@ -220,6 +225,9 @@ def prepare_asset(root, row, cache=None, resolved=None, *, validate_movable=True
     for part in record['files']:
         source = sources[part['path']]
         target = mapping[part['path']]
+        if source is None:
+            files.append({'path': target, 'role': 'sample', 'sha256': part['sha256'], 'bytes': part['bytes']})
+            continue
         if Path(part['path']).suffix.lower() in TEXT and part.get('role') != 'evidence':
             body = source.read_text()
             if Path(part['path']).suffix.lower() == '.json':

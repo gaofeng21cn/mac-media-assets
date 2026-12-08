@@ -9,20 +9,20 @@
       "en-US": "Med Auto Cast Assets"
     },
     "summary": {
-      "zh-CN": "可复用的医学科普动画素材、纸剧场组件与声音资源库。",
-      "en-US": "Reusable medical education animation assets, paper-theatre components, and sound resources."
+      "zh-CN": "可复用的立体剪纸剧场医学科普动画素材与公共声音资源库。",
+      "en-US": "Reusable 2.5D papercut-theatre medical animation cutouts and shared sound resources."
     },
     "description": {
-      "zh-CN": "17 个标准分类，包含微观机制与症状符号、体表分区与急诊分诊卡。默认安装 catalog 轻量包，papercut 按需获取运行时素材，旧版拼贴默认下载 0 MB。使用工作台 precipitate 将新剪纸审核打包入库，也可选择离线完整版。",
-      "en-US": "17 categories including mechanisms and triage maps. The lightweight catalog installs by default and the papercut pack fetches runtime files on demand, with zero legacy collage bytes by default. Use the workbench precipitate command to pack new assets or choose the complete offline installation."
+      "zh-CN": "17 个标准分类，覆盖微观机制、解剖病理对照与急诊分诊卡。发版默认安装约 10 MB 轻量目录包，制作时按精确版本从 GHCR 自动按需抓取单件立体剪纸素材（旧版纸片元素仅作归档保留，默认不加载）；也可在软件中心一键加装约 144 MB「立体剪纸与音效离线加速包」，预置全部活跃剪纸无损原件与公共音效，免除联网抓取等待。",
+      "en-US": "17 categories spanning mechanisms, 1:1 pathology pairs, and triage maps. Installs a lightweight ~10 MB catalog core by default and fetches active 2.5D papercut cutouts on demand by exact SHA-256 from GHCR. Add the ~144 MB Papercut & Audio Offline Pack in Software Center to preload all active cutouts and shared audio stems for zero-wait production."
     },
     "publisher": "one-person-lab",
     "license": "Apache-2.0",
     "icon": "assets/branding/mac-media-assets-logo.png",
     "repository": "https://github.com/gaofeng21cn/mac-media-assets",
     "routing_summary": {
-      "zh-CN": "默认安装轻量索引与代码组件，按需获取素材；可在软件中心选择离线完整版。",
-      "en-US": "Install a small catalog and code components by default; fetch media as needed or choose the complete offline installation."
+      "zh-CN": "默认安装轻量目录包并按单件自动抓取立体剪纸素材；可在软件中心一键加装 144 MB 离线加速包。",
+      "en-US": "Installs a lightweight catalog core with on-demand single-asset fetching; add the 144 MB offline accelerator pack in Software Center."
     }
   },
   "permissions": {
@@ -77,7 +77,32 @@
   },
   "distribution": {
     "oci": "ghcr.io/gaofeng21cn/one-person-lab-packages/mac-media-assets",
-    "visibility": "public"
+    "visibility": "public",
+    "supplemental_profiles": [
+      {
+        "id": "papercut-studio",
+        "label": {
+          "zh-CN": "立体剪纸与音效离线加速包",
+          "en-US": "Papercut & Audio Offline Pack"
+        },
+        "summary": {
+          "zh-CN": "预置全部 160 件活跃立体剪纸剧场无损透明纸件与 26 条公共配乐拟音分轨，制作时零联网等待，显著提升成片效率。",
+          "en-US": "Preload all 160 active 2.5D papercut cutouts and 26 shared audio stems for zero-wait production."
+        },
+        "oci": "ghcr.io/gaofeng21cn/one-person-lab-packages/mac-media-assets",
+        "approximate_download_bytes": 144365247,
+        "approximate_unpacked_bytes": 151010000,
+        "handler": {
+          "kind": "cli",
+          "argv": [
+            "python3",
+            "./tools/offline_installation.py",
+            "--stdin"
+          ],
+          "transport": "stdin_json_stdout_json"
+        }
+      }
+    ]
   },
   "host_hints": {
     "codex": {
