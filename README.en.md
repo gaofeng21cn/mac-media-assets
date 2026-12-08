@@ -88,8 +88,8 @@ MAC discovers and imports assets as the project needs them. See [Med Auto Cast](
 Use `tools/query_assets.py` or the local preview pages (see [coverage and scope](docs/asset-coverage.md)) to inspect source files, provenance, and reuse scope. After downloading the library, discovery and previews work offline. You need Git, Python 3.11 or newer, and a modern browser.
 
 ```bash
-git clone --depth 1 https://github.com/gaofeng21cn/mac-media-assets.git
-cd mac-media-assets
+git clone --depth 1 https://github.com/gaofeng21cn/med-autocast-assets.git
+cd med-autocast-assets
 python3 tools/query_assets.py --query 肾脏 --limit 5
 python3 tools/query_assets.py --character-role 老年男性 --pose seated --limit 5
 ```

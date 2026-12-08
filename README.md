@@ -88,8 +88,8 @@ MAC 会按项目需要检索和取用素材。完整制作流程见 [Med Auto Ca
 也可以直接通过实时查询或本地预览页面查看原件位置、来源与使用范围（参考[覆盖与复用范围](docs/asset-coverage.md)）。下载全库后，查询和预览可离线进行；需要 Git、Python 3.11 或更新版本，以及现代浏览器。
 
 ```bash
-git clone --depth 1 https://github.com/gaofeng21cn/mac-media-assets.git
-cd mac-media-assets
+git clone --depth 1 https://github.com/gaofeng21cn/med-autocast-assets.git
+cd med-autocast-assets
 python3 tools/query_assets.py --query 肾脏 --limit 5
 python3 tools/query_assets.py --character-role 老年男性 --pose seated --limit 5
 python3 tools/query_assets.py --system 呼吸 --patient-task 理解身体功能
