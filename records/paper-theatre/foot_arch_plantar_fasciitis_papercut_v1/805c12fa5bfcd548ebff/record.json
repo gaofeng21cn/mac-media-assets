@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "foot_arch_plantar_fasciitis_papercut_v1",
+  "title": "侧面足弓与足底筋膜剖面：跟骨止点紧绷发炎",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "侧面足弓与足底筋膜剖面：跟骨止点紧绷发炎",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "pair_group_id": "plantar_fascia_heel_pair",
+    "state_role": "pathology",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    42,
+    736,
+    726
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      42,
+      736,
+      726
+    ],
+    "transparent_ratio": 0.1893,
+    "opaque_ratio": 0.8059,
+    "translucent_ratio": 0.0046,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1742,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "foot_arch_plantar_fasciitis_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      42,
+      736,
+      726
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0f1fb62a217f4516a6cc8dcf643c734efdaa641cf8b61fc15b38bdc519db1b55",
+      "bytes": 550228
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "82163a398fe48f295bf2f43ac474e23be0effc18ecac9a8489ef6e5f153c7572",
+      "bytes": 62698
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "06d3f2a07e890f091c5c2bdb4ab1e5fe1a13ace1e2ec99c83c005098f561a96e",
+      "bytes": 1699
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e3ff537171634d86b3565a96797789e37c95405f48df585e54c130e41d681d29",
+      "bytes": 533
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:foot_arch_plantar_fasciitis_papercut_v1@aa612c60b658edc2ddd4",
+    "source_record_sha256": "78a2a250dfe8526e562edbb100d5256c6d95fd2f30c3a6cacd5676a1e51534ca",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4cd58c6b7b784e0229c786e2d3af6d6c5cba01b8cd60789d46e610ee5169444e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "805c12fa5bfcd548ebff"
+}

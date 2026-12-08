@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "shoulder_rotator_cuff_tear_papercut_v1",
+  "title": "肩关节与冈上肌肩袖剖面：肩袖肌腱裂口撕裂",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "肩关节与冈上肌肩袖剖面：肩袖肌腱裂口撕裂",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "pair_group_id": "shoulder_rotator_cuff_pair",
+    "state_role": "pathology",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    32,
+    727,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      32,
+      727,
+      736
+    ],
+    "transparent_ratio": 0.191,
+    "opaque_ratio": 0.8043,
+    "translucent_ratio": 0.0046,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1876,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "shoulder_rotator_cuff_tear_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      32,
+      727,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "21ad3084f10e477d8b23e0edd905d3c83937539a2c5ebe7259f6d3704c95d745",
+      "bytes": 658652
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "da644d48212428c0722930bfe115cdfc8f18075fd8dbe41638ecabf552d489cc",
+      "bytes": 64677
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a4b4261c5f2f99973e53012042cf04c8c7d53b1f5175fd6bb6af4d510b3e038a",
+      "bytes": 1656
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2a00ee518eadcdf8e444929f0a274f81d5e6c578f04771446619cdbb48ad8003",
+      "bytes": 534
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:shoulder_rotator_cuff_tear_papercut_v1@42abe85e7217f11d5b1e",
+    "source_record_sha256": "453af7075a282d8534b006eedd7d775c7618228aef27c4886f0ba50d8d48f38f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a7811079d47a426847c06ec5782824979b88e48fa812dbb728c2a17af6cb6350",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fc1482c631a509291657"
+}

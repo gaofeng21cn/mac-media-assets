@@ -1,0 +1,139 @@
+{
+  "schema": "animation_element/v1",
+  "id": "wedge_elevation_pillow_papercut_v1",
+  "title": "15度斜坡抬高床头防反流楔形枕剪纸道具",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "15度斜坡抬高床头防反流楔形枕剪纸道具",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "obgyn_breast",
+      "gi_hepatobiliary",
+      "neuro_sleep_mental"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    517
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      529
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      517
+    ],
+    "transparent_ratio": 0.3973,
+    "opaque_ratio": 0.5966,
+    "translucent_ratio": 0.0056,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 482,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "wedge_elevation_pillow_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      517
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d2665b3dce7e61118b36e72404a8468a9e968a6bdcb6d8bd0c4a556084a10934",
+      "bytes": 376670
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8075eaa783e6158ecb7e3d8b176720b03faf181203f5dafad27a5aba7d4ffd75",
+      "bytes": 50611
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "bbddfb567963a12cc2fb7bb9f62559d655cece31672008c4fbb521d91a36b169",
+      "bytes": 1536
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "5774c521a6e157145eee6de5e0f73f568de0d147707e68e1be5a177b4b1ffca2",
+      "bytes": 435
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:wedge_elevation_pillow_papercut_v1@931465a5b4a376a52b3d",
+    "source_record_sha256": "d0315ffb526d5d51300eb86c32fe9b5173c12978a4a1fafbc15c94b57065a8e4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b055543cdc0042d02933c5fac473b85e6d9f528059dfc4de8c780c080d8a9787",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 529,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b588fbaae063fccd89f9"
+}

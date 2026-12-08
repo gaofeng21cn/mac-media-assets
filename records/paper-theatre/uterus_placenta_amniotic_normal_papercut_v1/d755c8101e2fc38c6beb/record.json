@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "uterus_placenta_amniotic_normal_papercut_v1",
+  "title": "孕中期子宫与胎盘羊水囊剖面：羊水充盈脐带通畅",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "孕中期子宫与胎盘羊水囊剖面：羊水充盈脐带通畅",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "obgyn_breast",
+      "renal_urology"
+    ],
+    "pair_group_id": "placenta_amniotic_nsaid_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    32,
+    736,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      32,
+      736,
+      736
+    ],
+    "transparent_ratio": 0.1597,
+    "opaque_ratio": 0.8403,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "uterus_placenta_amniotic_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      32,
+      736,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "37fb663f067a22ccefb066e9de46c22958c6265de6b4159bca045f78ee49b542",
+      "bytes": 508774
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5f11c192939ecab744183d8f2673a562ecec80d2decebf19657035e16c791ea0",
+      "bytes": 66365
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4bd843aa100a570f0e107eb07a8aeb7266bf2742a132b3fe189ca3d67209db40",
+      "bytes": 2073
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a19ad8ecebbfeb7c3fe02389e2b5c38367cada2e89ee32887c3aac87e444e1ee",
+      "bytes": 611
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:uterus_placenta_amniotic_normal_papercut_v1@8a687f203596c2009f21",
+    "source_record_sha256": "8f670b8414b23c9625b640f63c2e875f1b07c9c5a8f107709cdcd43e3b61a269",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "116e8eb889bf95a90988d3c680d26a2fa22f4620252ea00cc809c158c572405d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d755c8101e2fc38c6beb"
+}

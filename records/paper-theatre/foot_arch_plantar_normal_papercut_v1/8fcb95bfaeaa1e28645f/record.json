@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "foot_arch_plantar_normal_papercut_v1",
+  "title": "侧面足弓与足底筋膜剖面：弹性平滑筋膜",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "侧面足弓与足底筋膜剖面：弹性平滑筋膜",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "pair_group_id": "plantar_fascia_heel_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    41,
+    736,
+    726
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      41,
+      736,
+      726
+    ],
+    "transparent_ratio": 0.1887,
+    "opaque_ratio": 0.8066,
+    "translucent_ratio": 0.0046,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1813,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "foot_arch_plantar_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      41,
+      736,
+      726
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fe7eaa825cfaa669a09d319eed4938168e8fa6a2644647e81718fefa9230a408",
+      "bytes": 566030
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c64c325692d246147e2b3a3e44d1819ce0e06da440c4a7c62d02cfe5c06d7589",
+      "bytes": 59955
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0e8984ee03735f98453dc0a36451978e40ef4c1ceb89cb4398f65cd6128ceada",
+      "bytes": 1964
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f9996cf24437f1700ad2ecb07c64f6fe9f95f560c7f03dfc6dff82ddb77229fb",
+      "bytes": 534
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:foot_arch_plantar_normal_papercut_v1@854d549ea04a8b00aba6",
+    "source_record_sha256": "e29c56b89179cf2c552f21f28924010d028a7c5edc44a677f5e395f8b3afb0f9",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ad81e261a14682c1877cece9adf4400cbbe26e41f330b8f4802089d2f5f92776",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8fcb95bfaeaa1e28645f"
+}

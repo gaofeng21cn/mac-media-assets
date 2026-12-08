@@ -1,0 +1,137 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ultrasound_guided_injection_syringe_papercut_v1",
+  "title": "超声引导探头与精细定位注射器剪纸道具",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "超声引导探头与精细定位注射器剪纸道具",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    808
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      808
+    ],
+    "transparent_ratio": 0.6105,
+    "opaque_ratio": 0.383,
+    "translucent_ratio": 0.0059,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1208,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ultrasound_guided_injection_syringe_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      808
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e53d97eb4a005e06308462b4fdb1f3f79dceea46a0b4441395b95dc77d50300f",
+      "bytes": 440384
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0dc05526ba964621ece57fe43aa7f71eddfbaa1053f93d74f5fc95f4e969e754",
+      "bytes": 58389
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0e7e2d47ce441ed14546943c6db2e2bc22c74ed85d346f8bc41880ab2aea5d4f",
+      "bytes": 1659
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d973b97a41606d840f32bab55bd9d8c11af12fca6edd9ca8acc34eabc229064d",
+      "bytes": 464
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ultrasound_guided_injection_syringe_papercut_v1@ccb5377695c556573d1a",
+    "source_record_sha256": "9da8d451cd0b8a52c70cd52ea2d6c424f53b4f7c9a88d28a59fa58f6847716ac",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d7346844388ecdb3f2c1e0193dd057db588330b2136645f1ff992a855b281c2d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9e1e1b8f35c938906e40"
+}

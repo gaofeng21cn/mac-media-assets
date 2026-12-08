@@ -1,0 +1,138 @@
+{
+  "schema": "animation_element/v1",
+  "id": "rehab_three_step_staircase_papercut_v1",
+  "title": "无字肌骨康复三阶段渐进阶梯图板",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "无字肌骨康复三阶段渐进阶梯图板",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "ortho_rheum",
+      "primary_nutrition"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    613
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      613
+    ],
+    "transparent_ratio": 0.4298,
+    "opaque_ratio": 0.5635,
+    "translucent_ratio": 0.0062,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1543,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "rehab_three_step_staircase_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      613
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3d37a6a94ce0e225b4842a52e372cfd51a862e299ee194be147aa559282cf1f8",
+      "bytes": 389662
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4e7fd0743a8e97411cf86c3b1e4fa571748a898615bb5d161cb3ad4bffff0cfd",
+      "bytes": 40691
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8a060999021ad2279068c59df7472d3a607c4d5e83d9635a66d804ed60bb63a0",
+      "bytes": 1666
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "eba5199be20dfbcb1acd7939157ec61a51a5b0429782744959d26c6746c7f423",
+      "bytes": 464
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:rehab_three_step_staircase_papercut_v1@a6545fd4b9665a28a833",
+    "source_record_sha256": "c739932e1b9f3649e89248fda5f5822aa7e8d624a0a354d8079bd64b67b071ad",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9204b8c86c953d5df9f48af2af5b951f8ceb23bee3af7e1e4741380467734ef6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8736f91b1cf6a9478f8b"
+}
