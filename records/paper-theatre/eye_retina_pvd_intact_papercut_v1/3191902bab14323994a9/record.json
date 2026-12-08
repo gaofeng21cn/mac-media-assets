@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "eye_retina_pvd_intact_papercut_v1",
+  "title": "玻璃体后脱离与贴附视网膜",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "玻璃体后脱离与贴附视网膜",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "pair_group_id": "retina_detachment_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    859,
+    872
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      871,
+      884
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      859,
+      872
+    ],
+    "transparent_ratio": 0.054,
+    "opaque_ratio": 0.946,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "eye_retina_pvd_intact_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      859,
+      872
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e11160fc41babc6c5d6a529b0f4009992fb77174896a934e70f2c044c75f195e",
+      "bytes": 856534
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "104ec0881f24e41466075b9e9bd44b5e8184e8a6f45d87d36f14d5a1d7db3d4f",
+      "bytes": 57811
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5dfce34ea3a13c46de81af300eeca23ba21a2fa12ab72c950944bb3beb4bf024",
+      "bytes": 2176
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2947eafca123974ce1f82a7af0c441de63907eacb567a691f327403be0a7f778",
+      "bytes": 174
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:eye_retina_pvd_intact_papercut_v1@d2d31937fdbe0a361dad",
+    "source_record_sha256": "023aed396d00b0e2815a3245d0d4357833a45222f2500dd88fdb1f6c3f5425ea",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "090a53a3cbbcac2d84d497224532c15f5f9ae5f3210ddd9904964419beef32fe",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 871,
+        "height": 884,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3191902bab14323994a9"
+}

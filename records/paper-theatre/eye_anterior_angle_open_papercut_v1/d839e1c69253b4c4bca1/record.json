@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "eye_anterior_angle_open_papercut_v1",
+  "title": "眼前节开放房角",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "眼前节开放房角",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "pair_group_id": "eye_angle_glaucoma_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    866,
+    872
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      878,
+      884
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      866,
+      872
+    ],
+    "transparent_ratio": 0.0537,
+    "opaque_ratio": 0.9463,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "eye_anterior_angle_open_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      866,
+      872
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "40e687d26e9c662163e46a555d170a0b2b509cc2c067d4f6d56bfd9ca3faec1c",
+      "bytes": 857158
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d6a0f936d99e2be80b59c80e166c3f71594f3936dc517a1fe0ea20e4dbeaeec3",
+      "bytes": 65683
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a18f7b908e66d320c3eba14c100de7982de9e1f279e051f98cc07063fb5527f5",
+      "bytes": 2245
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "fe5bac4091a7be09a94ae6c666d0ff0ead3cbad034f679ac8d9250e526ee7422",
+      "bytes": 144
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:eye_anterior_angle_open_papercut_v1@e27cf45986daad2cea66",
+    "source_record_sha256": "a86c00b8d6ebdbb28634ec5e978a2888330de410f6426f710a9146d433ec3b59",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e6683a0bd34867d27beaf3e7e7ec98b0829fa4a8bada1431886d3f961c47b2c3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 878,
+        "height": 884,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d839e1c69253b4c4bca1"
+}

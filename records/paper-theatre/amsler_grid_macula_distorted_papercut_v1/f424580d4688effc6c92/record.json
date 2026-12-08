@@ -1,0 +1,224 @@
+{
+  "schema": "animation_element/v1",
+  "id": "amsler_grid_macula_distorted_papercut_v1",
+  "title": "阿姆斯勒方格双态",
+  "kind": "medical_cutout",
+  "entry": "files/amsler_grid_normal.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "阿姆斯勒方格双态",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    772,
+    760
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      784,
+      772
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      772,
+      760
+    ],
+    "transparent_ratio": 0.0607,
+    "opaque_ratio": 0.9393,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "amsler_grid_normal",
+    "bundle_part_id": "amsler_grid_normal",
+    "path": "files/amsler_grid_normal.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": true,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      772,
+      760
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "amsler_grid_normal",
+      "bundle_part_id": "amsler_grid_normal",
+      "path": "files/amsler_grid_normal.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": true,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        772,
+        760
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "amsler_grid_distorted",
+      "bundle_part_id": "amsler_grid_distorted",
+      "path": "files/amsler_grid_distorted.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": true,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        772,
+        760
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 16.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "e8f99373720fdd2dd405f5c684a4bee9b39d41758b013d7c6f4a013d3664ea7c",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "e8f99373720fdd2dd405f5c684a4bee9b39d41758b013d7c6f4a013d3664ea7c",
+      "source_size": {
+        "width": 784,
+        "height": 772
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0155
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9845
+      },
+      "span_cm": 16.0,
+      "basis": "主部件像素高度 [12, 760] 对应设计高度 16.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "amsler_grid_macula_distorted_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/amsler_grid_normal.webp",
+      "role": "payload",
+      "sha256": "e8f99373720fdd2dd405f5c684a4bee9b39d41758b013d7c6f4a013d3664ea7c",
+      "bytes": 499514
+    },
+    {
+      "path": "files/amsler_grid_distorted.webp",
+      "role": "payload",
+      "sha256": "ee59a763610d2c0d0400823e95e4d9f07042cfa3662189deef61eee550c675fc",
+      "bytes": 522882
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "cab3d311ede28c528f4dc288b6bae3692075cd491a83387d42fb5389ff8bbb75",
+      "bytes": 151303
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "189569f9ae5cab015347333a7ccfd2972e2689cf7725690f6e6300d2bcfdafc6",
+      "bytes": 673
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "53af88943a0008015370f31044f75476eb931bc97feaa5d2352f000b9fa40fc5",
+      "bytes": 189
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:amsler_grid_macula_distorted_papercut_v1@8c7ead6c5da29c80e599",
+    "source_record_sha256": "bafa5482c74f5dcf9e7b1836b7bd08d884520864bda123f9ce2eac8a572d3d69",
+    "encodings": [
+      {
+        "path": "files/amsler_grid_normal.png",
+        "encoded_path": "files/amsler_grid_normal.webp",
+        "source_sha256": "09f30fb3a690732009c6fc156270d166cc1ee772d5e37e416c777d891d1807dc",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 784,
+        "height": 772,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/amsler_grid_distorted.png",
+        "encoded_path": "files/amsler_grid_distorted.webp",
+        "source_sha256": "22581e06639130dc29c03f5073b5fb48684ccb347310cb5cf441cf2a2a414ee7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 784,
+        "height": 772,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f424580d4688effc6c92"
+}

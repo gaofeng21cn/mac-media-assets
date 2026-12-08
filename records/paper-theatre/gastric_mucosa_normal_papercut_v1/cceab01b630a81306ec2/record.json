@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gastric_mucosa_normal_papercut_v1",
+  "title": "健康胃黏膜剖面",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "健康胃黏膜剖面",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "gastric_mucosa_atrophy_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    852,
+    872
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      864,
+      884
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      852,
+      872
+    ],
+    "transparent_ratio": 0.0542,
+    "opaque_ratio": 0.9458,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gastric_mucosa_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      852,
+      872
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "51e386cb512e364f87a633f14426dcec7f86be93c1e352355087268d4ccd837a",
+      "bytes": 1134112
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "82f8161e0aa68c852d21490983a268d1247a3b7d67201c68a2fc34ef7dbe4851",
+      "bytes": 91154
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "fab4937b5505c55d8bd80c6c3bff9bfd8bc79399ee03ff435d68292d64918c6e",
+      "bytes": 1405
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "1056ae7f1892d31799bf2c870adb075cc8050834a679ce6700a44924f28e379f",
+      "bytes": 174
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gastric_mucosa_normal_papercut_v1@f767325eb912466a8a68",
+    "source_record_sha256": "ac02ed1b32bc80db5db547038365a0635706e1afd06528cad30b3713dddc4666",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f87cc65d210d8c23b434490c1d390fcb54483424f17569cb7c7ef221796449bf",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 864,
+        "height": 884,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "cceab01b630a81306ec2"
+}

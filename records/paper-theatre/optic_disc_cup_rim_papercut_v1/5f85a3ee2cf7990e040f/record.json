@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "optic_disc_cup_rim_papercut_v1",
+  "title": "眼底视盘、盘沿与视杯",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "眼底视盘、盘沿与视杯",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    846
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      858
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      846
+    ],
+    "transparent_ratio": 0.2578,
+    "opaque_ratio": 0.7377,
+    "translucent_ratio": 0.004,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "optic_disc_cup_rim_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      846
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "34c55b24b9d05bdc3e6ff93fb5dd4ebcb272385682d32450e000042bf30a22b8",
+      "bytes": 790544
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "78af704b936f78b155cd96523c48a767d68ab649d82af5d437ce1c57d22534ab",
+      "bytes": 68474
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7ab9f510b064e140dc47a46f76d2f5c7210b7c28ca287f6a3e4d4b7b874af099",
+      "bytes": 1610
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b51fc4b8117ab8fffb16d0e0b8b4caea91fcaf25b0868def8be77b872feba82b",
+      "bytes": 177
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:optic_disc_cup_rim_papercut_v1@7a372823e0c5a78c9597",
+    "source_record_sha256": "d7b3b01305ce48c6b73655473042c5a644fad85785530ad2ed3f44ad7dfa9f2f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6c499fecd81e17f4515e9a69d416fa4d4e516e0675a3bb37ca7ec8e10b54607a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 858,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5f85a3ee2cf7990e040f"
+}

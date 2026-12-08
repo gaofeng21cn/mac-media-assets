@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gastric_polyp_fundic_benign_papercut_v1",
+  "title": "胃底腺息肉剖面",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "胃底腺息肉剖面",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "gastric_polyp_types_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    857,
+    872
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      869,
+      884
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      857,
+      872
+    ],
+    "transparent_ratio": 0.054,
+    "opaque_ratio": 0.946,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gastric_polyp_fundic_benign_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      857,
+      872
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "10ac42d60383d813b5095b2d938b1e22f3caf4e2721ab94db938c22721fb4687",
+      "bytes": 955316
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d30eca1854918ac27df6ded42120171494ae549e152c612e8e8a9d97336c7eda",
+      "bytes": 65254
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5b797838dfaccc54dce7ea78e1cc15b244b8092ce0c47a6102b5bfd17dbe5973",
+      "bytes": 1865
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "913ecad1afb17fbaf96ff81c7bf1af21168923c774f43da848900f93909a9380",
+      "bytes": 144
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gastric_polyp_fundic_benign_papercut_v1@61a13bddbfe7f5b63722",
+    "source_record_sha256": "ba263495f70c0fd5dae8c09553fa47ef9932d9656e797dfbf8c3bb4dfa88e891",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8d6a995eef8a4fc4e5d48b7b5f9c826d51700c5f1b7e226c9651c3e0d468a926",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 869,
+        "height": 884,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "13c08622c9bf9c8b92c2"
+}

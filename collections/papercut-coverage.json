@@ -499,6 +499,66 @@
           "current_asset_ids": [
             "paper:ultrasound_guided_injection_syringe_papercut_v1@9e1e1b8f35c938906e40"
           ]
+        },
+        {
+          "id": "gastric_biopsy_zone_bottles",
+          "title": "胃分区活检标本瓶",
+          "priority": "P0",
+          "wave": "N13",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "gi_hepatobiliary"
+          ],
+          "target_source_ids": [
+            "gastric_biopsy_zone_bottles_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gastric_biopsy_zone_bottles_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:gastric_biopsy_zone_bottles_papercut_v1@b5fe02d7e2aaafb7b7bb"
+          ]
+        },
+        {
+          "id": "gastroscope_flexible_tube",
+          "title": "软式胃镜",
+          "priority": "P0",
+          "wave": "N13",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "gi_hepatobiliary"
+          ],
+          "target_source_ids": [
+            "gastroscope_flexible_tube_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gastroscope_flexible_tube_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:gastroscope_flexible_tube_papercut_v1@f9d1b6f4ee71f29ee72f"
+          ]
+        },
+        {
+          "id": "eye_drop_punctal_occlusion",
+          "title": "滴眼液与鼻侧内眼角按压",
+          "priority": "P0",
+          "wave": "N13",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "ent_eye_dental"
+          ],
+          "target_source_ids": [
+            "eye_drop_punctal_occlusion_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "eye_drop_punctal_occlusion_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:eye_drop_punctal_occlusion_papercut_v1@10d65712ebb34464435d"
+          ]
         }
       ]
     },
@@ -894,6 +954,66 @@
           ],
           "current_asset_ids": [
             "paper:pregnancy_edema_pitting_ankle_papercut_v1@f3c6a36135a680fe86b4"
+          ]
+        },
+        {
+          "id": "optic_disc_cup_rim",
+          "title": "眼底视盘、盘沿与视杯",
+          "priority": "P0",
+          "wave": "N13",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ent_eye_dental"
+          ],
+          "target_source_ids": [
+            "optic_disc_cup_rim_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "optic_disc_cup_rim_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:optic_disc_cup_rim_papercut_v1@5f85a3ee2cf7990e040f"
+          ]
+        },
+        {
+          "id": "amsler_grid_macula_distorted",
+          "title": "阿姆斯勒方格双态",
+          "priority": "P0",
+          "wave": "N13",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "ent_eye_dental"
+          ],
+          "target_source_ids": [
+            "amsler_grid_macula_distorted_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "amsler_grid_macula_distorted_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:amsler_grid_macula_distorted_papercut_v1@f424580d4688effc6c92"
+          ]
+        },
+        {
+          "id": "tonometer_slit_lamp",
+          "title": "裂隙灯与压平眼压计",
+          "priority": "P0",
+          "wave": "N13",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ent_eye_dental"
+          ],
+          "target_source_ids": [
+            "tonometer_slit_lamp_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "tonometer_slit_lamp_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:tonometer_slit_lamp_papercut_v1@8047b003c6c4b58b6c7c"
           ]
         }
       ]
@@ -2518,6 +2638,98 @@
             "paper:foot_arch_plantar_normal_papercut_v1@8fcb95bfaeaa1e28645f",
             "paper:foot_arch_plantar_fasciitis_papercut_v1@805c12fa5bfcd548ebff"
           ]
+        },
+        {
+          "id": "gastric_mucosa_atrophy_pair",
+          "title": "健康胃黏膜剖面 / 胃黏膜萎缩伴肠化生剖面",
+          "priority": "P0",
+          "wave": "N13",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "gi_hepatobiliary"
+          ],
+          "target_source_ids": [
+            "gastric_mucosa_normal_papercut_v1",
+            "gastric_mucosa_atrophic_im_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gastric_mucosa_normal_papercut_v1",
+            "gastric_mucosa_atrophic_im_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:gastric_mucosa_normal_papercut_v1@cceab01b630a81306ec2",
+            "paper:gastric_mucosa_atrophic_im_papercut_v1@09c674881370eef1a339"
+          ]
+        },
+        {
+          "id": "gastric_polyp_types_pair",
+          "title": "胃底腺息肉剖面 / 胃腺瘤性息肉剖面",
+          "priority": "P0",
+          "wave": "N13",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "gi_hepatobiliary"
+          ],
+          "target_source_ids": [
+            "gastric_polyp_fundic_benign_papercut_v1",
+            "gastric_polyp_adenoma_lesion_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gastric_polyp_fundic_benign_papercut_v1",
+            "gastric_polyp_adenoma_lesion_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:gastric_polyp_fundic_benign_papercut_v1@13c08622c9bf9c8b92c2",
+            "paper:gastric_polyp_adenoma_lesion_papercut_v1@685a89dc5ecef2bc94f5"
+          ]
+        },
+        {
+          "id": "eye_angle_glaucoma_pair",
+          "title": "眼前节开放房角 / 眼前节关闭房角",
+          "priority": "P0",
+          "wave": "N13",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "ent_eye_dental"
+          ],
+          "target_source_ids": [
+            "eye_anterior_angle_open_papercut_v1",
+            "eye_anterior_angle_closed_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "eye_anterior_angle_open_papercut_v1",
+            "eye_anterior_angle_closed_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:eye_anterior_angle_open_papercut_v1@d839e1c69253b4c4bca1",
+            "paper:eye_anterior_angle_closed_papercut_v1@eb6f7df265e3331ff0b4"
+          ]
+        },
+        {
+          "id": "retina_detachment_pair",
+          "title": "玻璃体后脱离与贴附视网膜 / 视网膜马蹄形裂孔伴局部脱离",
+          "priority": "P0",
+          "wave": "N13",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ent_eye_dental"
+          ],
+          "target_source_ids": [
+            "eye_retina_pvd_intact_papercut_v1",
+            "eye_retina_tear_detachment_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "eye_retina_pvd_intact_papercut_v1",
+            "eye_retina_tear_detachment_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:eye_retina_pvd_intact_papercut_v1@3191902bab14323994a9",
+            "paper:eye_retina_tear_detachment_papercut_v1@f9d60b9626336b5d208c"
+          ]
         }
       ]
     },
@@ -3043,19 +3255,19 @@
     }
   },
   "summary": {
-    "total_slots": 140,
-    "covered_slots": 140,
+    "total_slots": 150,
+    "covered_slots": 150,
     "pending_slots": 0,
-    "active_papercut_assets": 174,
+    "active_papercut_assets": 188,
     "by_group": {
       "care_props": {
-        "total_slots": 22,
-        "covered_slots": 22,
+        "total_slots": 25,
+        "covered_slots": 25,
         "pending_slots": 0
       },
       "monitoring_devices": {
-        "total_slots": 19,
-        "covered_slots": 19,
+        "total_slots": 22,
+        "covered_slots": 22,
         "pending_slots": 0
       },
       "lifestyle_and_documents": {
@@ -3069,8 +3281,8 @@
         "pending_slots": 0
       },
       "paired_organ_pathology": {
-        "total_slots": 34,
-        "covered_slots": 34,
+        "total_slots": 38,
+        "covered_slots": 38,
         "pending_slots": 0
       },
       "mechanism_micro_symbols": {

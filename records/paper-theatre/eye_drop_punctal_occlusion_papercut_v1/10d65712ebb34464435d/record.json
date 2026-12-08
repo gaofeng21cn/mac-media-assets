@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "eye_drop_punctal_occlusion_papercut_v1",
+  "title": "滴眼液与鼻侧内眼角按压",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "滴眼液与鼻侧内眼角按压",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    854,
+    872
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      866,
+      884
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      854,
+      872
+    ],
+    "transparent_ratio": 0.0541,
+    "opaque_ratio": 0.9459,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "eye_drop_punctal_occlusion_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      854,
+      872
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8a3e8ba2de6b6c11c261e9bf43364df1729c04fd96a51430da45dadc52960810",
+      "bytes": 818588
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3e7ad81d6d6d20176cbfaf3bc8f6ba544fe669a2e96d44f0f62152231e4327e4",
+      "bytes": 69213
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "617b5b8ee4b9d776b85a5fe402fbae28797831e8af43d0344852139692e2cc25",
+      "bytes": 1908
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c13beca0c7a12ede610a94593d92e7960d1be09bb23fae80488be83637f01464",
+      "bytes": 174
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:eye_drop_punctal_occlusion_papercut_v1@fd9cbc15a50ea7b6d6a7",
+    "source_record_sha256": "9806b0c77dceaf7b3e2f5b722407b6984a84e356b7de72885a539a23ee8397b7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5ca93d19d9509e5162f4b06eccf7d5a90a537aaf692aa93bd34f9e125fdd40fa",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 866,
+        "height": 884,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "10d65712ebb34464435d"
+}
