@@ -1,0 +1,139 @@
+{
+  "schema": "animation_element/v1",
+  "id": "bathroom_shower_stool_nightlight_papercut_v1",
+  "title": "适老化防滑淋浴坐凳与暖光感应小夜灯",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "适老化防滑淋浴坐凳与暖光感应小夜灯",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "neuro_sleep_mental",
+      "primary_nutrition"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    695,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      707,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      695,
+      848
+    ],
+    "transparent_ratio": 0.6654,
+    "opaque_ratio": 0.3244,
+    "translucent_ratio": 0.0097,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1290,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "bathroom_shower_stool_nightlight_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      695,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2805f6d0e3942e022946f24d61c0a11e629ac1df066607a1d72a0a10f6dd4598",
+      "bytes": 285924
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9e8d705fc6e7fce110172f94dfb1c0f2fc9a7cae7eeb11b92ed28fa6a973d1d9",
+      "bytes": 43327
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4c759c7578f1ae65e17ed001dd01ffc2f3b2c45f6afcaf8a1bbfa8ba391d80ef",
+      "bytes": 2185
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7a7226c199648d2353800fbe48c27e94e698512d2fa35a3c3ef0118e0244fb7d",
+      "bytes": 360
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:bathroom_shower_stool_nightlight_papercut_v1@d35f2ffcbc69c466d3a7",
+    "source_record_sha256": "1527ce9a1647cafebb7e8e65f5bb6eb3701afc8911b638922165c8395f6ea608",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "38c0dc0d11322d5f27acd544d372c85de89442966d14322b085287e7cb38ebde",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 707,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "35e1626b64f9c3656886"
+}

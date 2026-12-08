@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "stomach_ulcer_perforation_papercut_v1",
+  "title": "胃窦与十二指肠壁：深溃疡全层穿孔酸液外漏",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "胃窦与十二指肠壁：深溃疡全层穿孔酸液外漏",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "peptic_ulcer_perforation_pair",
+    "state_role": "pathology",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    37,
+    32,
+    731,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      37,
+      32,
+      731,
+      736
+    ],
+    "transparent_ratio": 0.1765,
+    "opaque_ratio": 0.8187,
+    "translucent_ratio": 0.0047,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 274,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "stomach_ulcer_perforation_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      37,
+      32,
+      731,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fa8587fa03339a151874bcd9158e0a67ab5b58ee99b2f030cbdaac2d2f72bc57",
+      "bytes": 574568
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "37805b7cd6974b619a2e4fc845a6bb4ee3730b59a7718ef1caa17ce35002cac4",
+      "bytes": 73049
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e975f6b42efa75304d05ad00ce152f6880e9d9faec22341b248a4d681c3cf790",
+      "bytes": 2869
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "66a58134acef914c37f8d267809221f593dd2e4d820933b6181fc21e90ad4849",
+      "bytes": 487
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:stomach_ulcer_perforation_papercut_v1@e03238d3b350618bc556",
+    "source_record_sha256": "4ba06873b9a12330542b92e0222631aa82da17a6c2d8294d27b0f76c9c28a063",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5a10d98f9bd8b14c0a22e9fac63925d01d71d0f03f11eb9df439cf6092eaa63a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "27f6d93a40cc7f1bec34"
+}

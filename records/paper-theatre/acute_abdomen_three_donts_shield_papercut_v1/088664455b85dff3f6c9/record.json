@@ -1,0 +1,139 @@
+{
+  "schema": "animation_element/v1",
+  "id": "acute_abdomen_three_donts_shield_papercut_v1",
+  "title": "急腹症院前三不做警示圆盾",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "急腹症院前三不做警示圆盾",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "ortho_rheum",
+      "primary_nutrition"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    843,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      855,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      843,
+      848
+    ],
+    "transparent_ratio": 0.2583,
+    "opaque_ratio": 0.737,
+    "translucent_ratio": 0.0043,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "acute_abdomen_three_donts_shield_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      843,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "11d8a1c7278e2e0ab1a20b0072690f0bfda6db4843b47c27d6daa48c4f931c07",
+      "bytes": 736554
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ab6c510da49728cd4c259321989c96c8ed03efb4a5059c2948789ae29d7a7656",
+      "bytes": 69462
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "96feae700449b4aec28a3144622c767b40cd69127970f24c9e043d1b54649167",
+      "bytes": 2141
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "55d6baf6c6110bd59f9e2236b32763ac3601b76ad6af419e2a7a00a8da3bbfb1",
+      "bytes": 345
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:acute_abdomen_three_donts_shield_papercut_v1@ad813ce678ec3cbe02cb",
+    "source_record_sha256": "072e14cb26ae47d7dd7800e322e3ff2cf79a08fc2d2620bb4ab380d75fef5846",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ccf13fa391354b16e0c3b5398adcd33f77a3523fb2fd8bba94b6225f3ac6dd55",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 855,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "088664455b85dff3f6c9"
+}

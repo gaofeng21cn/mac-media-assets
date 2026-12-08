@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "appendix_cecum_normal_papercut_v1",
+  "title": "盲肠与阑尾剖面：管腔通畅健康阑尾",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "盲肠与阑尾剖面：管腔通畅健康阑尾",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "pediatrics"
+    ],
+    "pair_group_id": "appendix_inflammation_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    35,
+    32,
+    732,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      35,
+      32,
+      732,
+      736
+    ],
+    "transparent_ratio": 0.172,
+    "opaque_ratio": 0.8231,
+    "translucent_ratio": 0.0048,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1491,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "appendix_cecum_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      35,
+      32,
+      732,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0b71980aa2fa5692221b5cde1445efdc024a130af9d91a987a42452e6bd55eeb",
+      "bytes": 594018
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a3fc5d22e3b828d3d9b44a2b725e564343990a8fb5f9856507bd2b374afeffbe",
+      "bytes": 63484
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b749ed3b67b54a59818c8204bb2f82abae797459ffb0af35b4590f3f8b88abd5",
+      "bytes": 3208
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d051700b6031fe2389ed786fadcbcf993b1b225f01ea1737855a63b13de226b9",
+      "bytes": 475
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:appendix_cecum_normal_papercut_v1@2e0750e2c3fac42108c6",
+    "source_record_sha256": "51e06e4c52cc24ed3ceac98e380f71a1a2818377fe95d2bb014b03ca91a900a9",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "81eb1a84dc0d5cd301fcaab5b610a90c4c9fdad9546910366ceab3d7afbc9068",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "932441675cf9a38f6a68"
+}

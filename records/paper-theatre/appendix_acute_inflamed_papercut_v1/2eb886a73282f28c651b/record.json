@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "appendix_acute_inflamed_papercut_v1",
+  "title": "盲肠与阑尾剖面：粪石嵌顿急性化脓性阑尾炎",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "盲肠与阑尾剖面：粪石嵌顿急性化脓性阑尾炎",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "pediatrics"
+    ],
+    "pair_group_id": "appendix_inflammation_pair",
+    "state_role": "pathology",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    35,
+    32,
+    732,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      35,
+      32,
+      732,
+      736
+    ],
+    "transparent_ratio": 0.1718,
+    "opaque_ratio": 0.8235,
+    "translucent_ratio": 0.0047,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 891,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "appendix_acute_inflamed_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      35,
+      32,
+      732,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c0b23883527d98a87dab2b7a4f0db4b06c673b98ce8e80fb1fb19ffcde452978",
+      "bytes": 587842
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "18cbdc492c3a5fb6842c46391de94cbc13df3284dd74aba94c35a30605c97e34",
+      "bytes": 65700
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "aebe92ef33c7a2e31483473ccff379f910d8544cb8ee4884010f9217a288bea6",
+      "bytes": 2838
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "099b8f40413ef1ff4ff01d773b21f10a7dfffbc1438961d46461ed079afc7a8a",
+      "bytes": 487
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:appendix_acute_inflamed_papercut_v1@9b2cdad3ae78c8c97c53",
+    "source_record_sha256": "117b15b6ccf00c9b84ca289be0572dc629bd1b7409dbd9a431049509839d5e77",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "debef79223855e110bf59ac339fa42961dbb0d16f2c9e1b22f3cf61f52d446d2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2eb886a73282f28c651b"
+}
