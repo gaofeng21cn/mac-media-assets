@@ -1,0 +1,137 @@
+{
+  "schema": "animation_element/v1",
+  "id": "spirometer_feno_mouthpiece_papercut_v1",
+  "title": "肺功能与呼出气一氧化氮咬嘴吹气检测仪",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "肺功能与呼出气一氧化氮咬嘴吹气检测仪",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    720
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      732
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      720
+    ],
+    "transparent_ratio": 0.5552,
+    "opaque_ratio": 0.4379,
+    "translucent_ratio": 0.0062,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 537,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "spirometer_feno_mouthpiece_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      720
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2b716d3a982a853a4d8338115dd2146b701e880141bc47886570bb1991ce2dee",
+      "bytes": 372740
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "554b1c056f80dd043e644d8a48d523cf19d4263674d65842824ce3a53d02a44e",
+      "bytes": 58758
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c80bea329bef759dea4cd7d0be39ae8b4a52e1ba6cb01d6acd25131dd9074feb",
+      "bytes": 1904
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a597375eff630a0722649358abfb3d3ab2905b411f744a10c5b9c9a7f81187df",
+      "bytes": 570
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:spirometer_feno_mouthpiece_papercut_v1@a9ddcc41c754c7e52d21",
+    "source_record_sha256": "115efebefb2173b7015ca8b2eca536dfe86b15f5f17c41d6b02b948c0eddd233",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "03a49ff6fca4a1a0f14dcfba0b6c5516c684872c19bf733d9ac1f0ba7e273ef4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 732,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2ad3f875f8279cffd744"
+}

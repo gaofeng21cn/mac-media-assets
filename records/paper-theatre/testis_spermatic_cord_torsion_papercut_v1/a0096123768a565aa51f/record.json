@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "testis_spermatic_cord_torsion_papercut_v1",
+  "title": "精索血管束与睾丸内部示意剖面：精索螺旋扭转血流阻断急症",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "精索血管束与睾丸内部示意剖面：精索螺旋扭转血流阻断急症",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology",
+      "pediatrics"
+    ],
+    "pair_group_id": "testicular_cord_torsion_pair",
+    "state_role": "pathology",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    32,
+    727,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      32,
+      727,
+      736
+    ],
+    "transparent_ratio": 0.1882,
+    "opaque_ratio": 0.8071,
+    "translucent_ratio": 0.0046,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1369,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "testis_spermatic_cord_torsion_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      32,
+      727,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "26cee2a630483edb7c3d917fc8405f8892c45e2e3525c10f756a38c0221d74c7",
+      "bytes": 516894
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "864331354a5683bc0ec00aac6410b1134c86acd9aee424d3cd71679b27b0de6e",
+      "bytes": 61555
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7ce457027dc0fdbe532aa3dffc232c6c74247bdf70f35f37d78e0cd6402325c5",
+      "bytes": 1802
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "8a0a44b11afd7439ecd61a8c34e18d8a8ff4d416e50f577509c116827a0f4dea",
+      "bytes": 663
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:testis_spermatic_cord_torsion_papercut_v1@62676d788c6b279b79e6",
+    "source_record_sha256": "cb302387a1d23303fd39dfc465e5389c7161db9afa4db0f8c68a9ede512e68e2",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "da69eb08a8fbba3a27aaa03dcf014bf95a5198e74b99be0023e91c5bf71aff6f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a0096123768a565aa51f"
+}

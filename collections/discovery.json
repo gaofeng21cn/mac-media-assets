@@ -23388,6 +23388,234 @@
       "style": [
         "papercut_theatre"
       ]
+    },
+    "nasopharynx_airway_clear_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "鼻咽上气道矢状剖面：鼻腔与咽后壁通畅干爽",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "respiratory_allergy",
+        "ent_eye_dental"
+      ],
+      "pair_group_id": "upper_airway_postnasal_drip_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "nasopharynx_postnasal_drip_papercut_v1": {
+      "category": "pathology",
+      "display_title": "鼻咽上气道矢状剖面：鼻后滴漏分泌物沿咽后壁倒流刺激",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "respiratory_allergy",
+        "ent_eye_dental"
+      ],
+      "pair_group_id": "upper_airway_postnasal_drip_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "spirometer_feno_mouthpiece_papercut_v1": {
+      "category": "procedures",
+      "display_title": "肺功能与呼出气一氧化氮咬嘴吹气检测仪",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "respiratory_allergy"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "saline_nasal_rinse_bottle_papercut_v1": {
+      "category": "care",
+      "display_title": "生理盐水挤压洗鼻壶与弧形洗鼻喷头分体包",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "respiratory_allergy",
+        "ent_eye_dental",
+        "pediatrics"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "micro_cough_reflex_receptor_papercut_v1": {
+      "category": "mechanism",
+      "display_title": "气道迷走神经咳嗽感受器与高敏触发脉冲微件",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "respiratory_allergy",
+        "neuro_sleep_mental",
+        "ent_eye_dental"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "chronic_cough_four_causes_triage_map_papercut_v1": {
+      "category": "triage_maps",
+      "display_title": "成人慢性咳嗽四大常见病因躯干定位板",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "respiratory_allergy",
+        "ent_eye_dental",
+        "gi_hepatobiliary",
+        "cardiovascular"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "testis_spermatic_cord_normal_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "精索血管束与睾丸内部示意剖面：精索平直血流通畅",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "renal_urology",
+        "pediatrics"
+      ],
+      "pair_group_id": "testicular_cord_torsion_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "testis_spermatic_cord_torsion_papercut_v1": {
+      "category": "pathology",
+      "display_title": "精索血管束与睾丸内部示意剖面：精索螺旋扭转血流阻断急症",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "renal_urology",
+        "pediatrics"
+      ],
+      "pair_group_id": "testicular_cord_torsion_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "bladder_mucosa_normal_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "膀胱冠状切面：光滑完整尿路上皮与清亮尿液",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "renal_urology",
+        "oncology_screening"
+      ],
+      "pair_group_id": "bladder_urothelium_hematuria_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "bladder_hematuria_lesion_papercut_v1": {
+      "category": "pathology",
+      "display_title": "膀胱冠状切面：尿路上皮局灶隆起病灶与间歇血尿警示",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "renal_urology",
+        "oncology_screening"
+      ],
+      "pair_group_id": "bladder_urothelium_hematuria_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "micro_urine_sediment_rbc_hpf_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "尿沉渣显微镜高倍圆视野（≥3个双凹红细胞阳性对照窗）",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "renal_urology",
+        "primary_nutrition",
+        "oncology_screening"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "warm_sitz_bath_basin_papercut_v1": {
+      "category": "care",
+      "display_title": "温水坐浴护理盆与柔暖热气剪纸道具",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "renal_urology",
+        "obgyn_breast"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "voiding_diary_graduated_pitcher_papercut_v1": {
+      "category": "documents",
+      "display_title": "无字刻度记尿量壶与三天排尿记录板分体包",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "renal_urology",
+        "obgyn_breast",
+        "primary_nutrition"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "psa_pretest_avoidance_shield_papercut_v1": {
+      "category": "triage_maps",
+      "display_title": "PSA抽血前防假阳性三避开警示圆盾",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "renal_urology",
+        "oncology_screening",
+        "primary_nutrition"
+      ],
+      "medium": [
+        "cutout"
+      ]
     }
   },
   "policy": "人工策展的发现层；不改原资产版本，不替代当前镜头审查，不限制新创。"

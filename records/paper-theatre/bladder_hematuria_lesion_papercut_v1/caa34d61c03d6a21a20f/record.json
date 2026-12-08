@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "bladder_hematuria_lesion_papercut_v1",
+  "title": "膀胱冠状切面：尿路上皮局灶隆起病灶与间歇血尿警示",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "膀胱冠状切面：尿路上皮局灶隆起病灶与间歇血尿警示",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology",
+      "oncology_screening"
+    ],
+    "pair_group_id": "bladder_urothelium_hematuria_pair",
+    "state_role": "pathology",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    38,
+    736,
+    729
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      38,
+      736,
+      729
+    ],
+    "transparent_ratio": 0.1929,
+    "opaque_ratio": 0.8024,
+    "translucent_ratio": 0.0046,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1736,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "bladder_hematuria_lesion_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      38,
+      736,
+      729
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7a52f38dc3bb5893c00abd10055ac6ee9c018f7da0097ec4dc8cd9524710e5af",
+      "bytes": 537022
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5e2c22cef037c047d63ed7eec4e4703696a72243d8ae7bae141bdf2c3f17a4f2",
+      "bytes": 69996
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "43f71ef9763e841d88d230eb65d46f9800bda18aa6d1c1bb759aa5ebfba676c4",
+      "bytes": 1796
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0fe8c2fdbee6877ff34bf6989e0657039fcedf1f3293abee922f26f59027aed4",
+      "bytes": 688
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:bladder_hematuria_lesion_papercut_v1@2490b57199fb8d5e34ff",
+    "source_record_sha256": "2b0f6a5b992601e64ada591d7b05d913b43aeb7957065a5620d00514456365fc",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "19f004028227a1880d1a19ac59d7804377eba6605bf67ac039f09ffde3b8d6e9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "caa34d61c03d6a21a20f"
+}

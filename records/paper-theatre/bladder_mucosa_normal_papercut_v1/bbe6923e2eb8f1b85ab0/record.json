@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "bladder_mucosa_normal_papercut_v1",
+  "title": "膀胱冠状切面：光滑完整尿路上皮与清亮尿液",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "膀胱冠状切面：光滑完整尿路上皮与清亮尿液",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "renal_urology",
+      "oncology_screening"
+    ],
+    "pair_group_id": "bladder_urothelium_hematuria_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    32,
+    38,
+    736,
+    729
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      32,
+      38,
+      736,
+      729
+    ],
+    "transparent_ratio": 0.1936,
+    "opaque_ratio": 0.8017,
+    "translucent_ratio": 0.0046,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1791,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "bladder_mucosa_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      32,
+      38,
+      736,
+      729
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2265f8c919040a82a6f25691fa728d9ab31ba3c32ff062e9dbdbe30943358109",
+      "bytes": 540236
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "89d3f2e9a6d7fd577ed44f97f05c0797ccc8250a728707b2942f24475cb918a6",
+      "bytes": 65184
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8a35380f2d7096684a1b6e39352255c1fcb0ff16916ddc28c30e97ba8a6e7079",
+      "bytes": 2086
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0573634328e81689a52bb33130e72605c7a00dd22a503b662d526e53aac0b794",
+      "bytes": 592
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:bladder_mucosa_normal_papercut_v1@6c205a084ec41ff9fba7",
+    "source_record_sha256": "6c408fa0beb763bf50841969ecce6f2d3db6eece73dee1e206f321d2184d7790",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1b8e5a0cff82b4f564cce6340986338b911e14d192fd568acdcfacc5acc4d59f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "bbe6923e2eb8f1b85ab0"
+}

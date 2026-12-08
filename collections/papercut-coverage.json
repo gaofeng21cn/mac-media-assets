@@ -373,6 +373,49 @@
             "pediatrics",
             "neuro_sleep_mental"
           ]
+        },
+        {
+          "id": "saline_nasal_rinse_bottle_bundle",
+          "title": "生理盐水挤压洗鼻壶与弧形洗鼻喷头分体包",
+          "priority": "P0",
+          "wave": "N11",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "respiratory_allergy",
+            "ent_eye_dental",
+            "pediatrics"
+          ],
+          "target_source_ids": [
+            "saline_nasal_rinse_bottle_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "saline_nasal_rinse_bottle_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:saline_nasal_rinse_bottle_papercut_v1@9d704179de7e63352f16"
+          ]
+        },
+        {
+          "id": "warm_sitz_bath_basin",
+          "title": "温水坐浴护理盆与柔暖热气剪纸道具",
+          "priority": "P1",
+          "wave": "N11",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "renal_urology",
+            "obgyn_breast"
+          ],
+          "target_source_ids": [
+            "warm_sitz_bath_basin_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "warm_sitz_bath_basin_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:warm_sitz_bath_basin_papercut_v1@5ff8c83f25f40585520c"
+          ]
         }
       ]
     },
@@ -705,6 +748,48 @@
           "medical_systems": [
             "respiratory_allergy",
             "pediatrics"
+          ]
+        },
+        {
+          "id": "spirometer_feno_mouthpiece",
+          "title": "肺功能与呼出气一氧化氮咬嘴吹气检测仪",
+          "priority": "P0",
+          "wave": "N11",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "respiratory_allergy"
+          ],
+          "target_source_ids": [
+            "spirometer_feno_mouthpiece_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "spirometer_feno_mouthpiece_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:spirometer_feno_mouthpiece_papercut_v1@2ad3f875f8279cffd744"
+          ]
+        },
+        {
+          "id": "micro_urine_sediment_rbc_hpf",
+          "title": "尿沉渣显微镜高倍圆视野（≥3个双凹红细胞阳性对照窗）",
+          "priority": "P0",
+          "wave": "N11",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "renal_urology",
+            "primary_nutrition",
+            "oncology_screening"
+          ],
+          "target_source_ids": [
+            "micro_urine_sediment_rbc_hpf_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "micro_urine_sediment_rbc_hpf_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:micro_urine_sediment_rbc_hpf_papercut_v1@1320f4bcdce32b0250ed"
           ]
         }
       ]
@@ -1250,6 +1335,28 @@
           ],
           "current_asset_ids": [
             "paper:brown_bag_medication_review_papercut_v1@c323f1fdb557225dc204"
+          ]
+        },
+        {
+          "id": "voiding_diary_graduated_pitcher_bundle",
+          "title": "无字刻度记尿量壶与三天排尿记录板分体包",
+          "priority": "P0",
+          "wave": "N11",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "renal_urology",
+            "obgyn_breast",
+            "primary_nutrition"
+          ],
+          "target_source_ids": [
+            "voiding_diary_graduated_pitcher_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "voiding_diary_graduated_pitcher_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:voiding_diary_graduated_pitcher_papercut_v1@573354cd90609570307a"
           ]
         }
       ]
@@ -2143,6 +2250,78 @@
             "paper:fallopian_ovary_normal_papercut_v1@ce12a4b89b9f513100e2",
             "paper:fallopian_ectopic_torsion_papercut_v1@ca87b43c9e41605d4287"
           ]
+        },
+        {
+          "id": "upper_airway_postnasal_drip_pair",
+          "title": "鼻咽上气道矢状剖面：通畅干爽黏膜 vs 鼻后滴漏分泌物刺激咽喉（1:1 外径对齐）",
+          "priority": "P0",
+          "wave": "N11",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "respiratory_allergy",
+            "ent_eye_dental"
+          ],
+          "target_source_ids": [
+            "nasopharynx_airway_clear_papercut_v1",
+            "nasopharynx_postnasal_drip_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "nasopharynx_airway_clear_papercut_v1",
+            "nasopharynx_postnasal_drip_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:nasopharynx_airway_clear_papercut_v1@6c5e010f92c3ce9c398f",
+            "paper:nasopharynx_postnasal_drip_papercut_v1@f4b8a2da4bf7d7bf8e2a"
+          ]
+        },
+        {
+          "id": "testicular_cord_torsion_pair",
+          "title": "精索血管束与睾丸内部示意剖面：血流通畅 vs 精索扭转缺血急症（1:1 外径对齐）",
+          "priority": "P0",
+          "wave": "N11",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "renal_urology",
+            "pediatrics"
+          ],
+          "target_source_ids": [
+            "testis_spermatic_cord_normal_papercut_v1",
+            "testis_spermatic_cord_torsion_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "testis_spermatic_cord_normal_papercut_v1",
+            "testis_spermatic_cord_torsion_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:testis_spermatic_cord_normal_papercut_v1@30c5dd54c021d66ff586",
+            "paper:testis_spermatic_cord_torsion_papercut_v1@a0096123768a565aa51f"
+          ]
+        },
+        {
+          "id": "bladder_urothelium_hematuria_pair",
+          "title": "膀胱冠状切面：光滑完整尿路上皮黏膜 vs 局灶隆起病灶伴无痛血尿（1:1 外径对齐）",
+          "priority": "P0",
+          "wave": "N11",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "renal_urology",
+            "oncology_screening"
+          ],
+          "target_source_ids": [
+            "bladder_mucosa_normal_papercut_v1",
+            "bladder_hematuria_lesion_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "bladder_mucosa_normal_papercut_v1",
+            "bladder_hematuria_lesion_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:bladder_mucosa_normal_papercut_v1@bbe6923e2eb8f1b85ab0",
+            "paper:bladder_hematuria_lesion_papercut_v1@caa34d61c03d6a21a20f"
+          ]
         }
       ]
     },
@@ -2479,6 +2658,28 @@
           "current_asset_ids": [
             "paper:micro_polypharmacy_cascade_domino_papercut_v1@cf8b1f2691dba2b3d906"
           ]
+        },
+        {
+          "id": "micro_cough_reflex_receptor",
+          "title": "气道迷走神经咳嗽感受器与传入神经脉冲微件",
+          "priority": "P1",
+          "wave": "N11",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "respiratory_allergy",
+            "neuro_sleep_mental",
+            "ent_eye_dental"
+          ],
+          "target_source_ids": [
+            "micro_cough_reflex_receptor_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "micro_cough_reflex_receptor_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:micro_cough_reflex_receptor_papercut_v1@8b39538dbd00f2a2c129"
+          ]
         }
       ]
     },
@@ -2554,29 +2755,74 @@
           "current_asset_ids": [
             "paper:acute_abdomen_three_donts_shield_papercut_v1@088664455b85dff3f6c9"
           ]
+        },
+        {
+          "id": "chronic_cough_four_causes_triage_map",
+          "title": "成人慢性咳嗽四大常见病因解剖定位板（鼻咽/支气管/食管胃/药盒）",
+          "priority": "P0",
+          "wave": "N11",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "respiratory_allergy",
+            "ent_eye_dental",
+            "gi_hepatobiliary",
+            "cardiovascular"
+          ],
+          "target_source_ids": [
+            "chronic_cough_four_causes_triage_map_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "chronic_cough_four_causes_triage_map_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:chronic_cough_four_causes_triage_map_papercut_v1@40075dac58063123ecfd"
+          ]
+        },
+        {
+          "id": "psa_pretest_avoidance_shield",
+          "title": "PSA抽血前防假阳性三避开警示圆盾（禁长途骑行/近期导尿器械/急性发炎）",
+          "priority": "P1",
+          "wave": "N11",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "renal_urology",
+            "oncology_screening",
+            "primary_nutrition"
+          ],
+          "target_source_ids": [
+            "psa_pretest_avoidance_shield_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "psa_pretest_avoidance_shield_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:psa_pretest_avoidance_shield_papercut_v1@1b1c9fba53083ff1e7d8"
+          ]
         }
       ]
     }
   },
   "summary": {
-    "total_slots": 118,
-    "covered_slots": 118,
+    "total_slots": 129,
+    "covered_slots": 129,
     "pending_slots": 0,
-    "active_papercut_assets": 146,
+    "active_papercut_assets": 160,
     "by_group": {
       "care_props": {
-        "total_slots": 16,
-        "covered_slots": 16,
+        "total_slots": 18,
+        "covered_slots": 18,
         "pending_slots": 0
       },
       "monitoring_devices": {
-        "total_slots": 16,
-        "covered_slots": 16,
+        "total_slots": 18,
+        "covered_slots": 18,
         "pending_slots": 0
       },
       "lifestyle_and_documents": {
-        "total_slots": 26,
-        "covered_slots": 26,
+        "total_slots": 27,
+        "covered_slots": 27,
         "pending_slots": 0
       },
       "public_puppet_rigs": {
@@ -2585,18 +2831,18 @@
         "pending_slots": 0
       },
       "paired_organ_pathology": {
-        "total_slots": 28,
-        "covered_slots": 28,
+        "total_slots": 31,
+        "covered_slots": 31,
         "pending_slots": 0
       },
       "mechanism_micro_symbols": {
-        "total_slots": 15,
-        "covered_slots": 15,
+        "total_slots": 16,
+        "covered_slots": 16,
         "pending_slots": 0
       },
       "triage_and_emergency_maps": {
-        "total_slots": 3,
-        "covered_slots": 3,
+        "total_slots": 5,
+        "covered_slots": 5,
         "pending_slots": 0
       }
     }
