@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "tonometer_slit_lamp_papercut_v1",
+  "title": "裂隙灯与压平眼压计",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "裂隙灯与压平眼压计",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    778,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      790,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      778,
+      848
+    ],
+    "transparent_ratio": 0.5069,
+    "opaque_ratio": 0.4801,
+    "translucent_ratio": 0.012,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1413,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "tonometer_slit_lamp_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      778,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "28a05fc2094a731568fbd603b0ff435291f2bff2454f90a97d8c86ca3762e334",
+      "bytes": 503680
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "846e6dbb9310f93303dba027572f83d4b6b7369817c8ee185e07c497106524f1",
+      "bytes": 68561
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d89e1b699ccd4fcab65b2e289b2ddecdd749149e3e4763ff24b5f601ecd2e990",
+      "bytes": 1791
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "dc68cf02f5fdeb64b76b2752b0640d22689c610f1a59af0d88bd61ea9b160758",
+      "bytes": 174
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:tonometer_slit_lamp_papercut_v1@20f6032d8f4af89b1436",
+    "source_record_sha256": "e4e1a7b64be895d541ac2ceda5f49ba4e0b54713ae0c3eb4aa60f734d2381d6e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6b60a1b3cd972720b6040001c6f7fed835a0881a7ec3bc92a07eae16be8fe96b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 790,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8047b003c6c4b58b6c7c"
+}

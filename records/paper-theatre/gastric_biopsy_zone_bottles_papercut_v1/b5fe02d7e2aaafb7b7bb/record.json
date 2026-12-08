@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gastric_biopsy_zone_bottles_papercut_v1",
+  "title": "胃分区活检标本瓶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "胃分区活检标本瓶",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    762,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      774,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      762,
+      848
+    ],
+    "transparent_ratio": 0.4058,
+    "opaque_ratio": 0.5881,
+    "translucent_ratio": 0.0056,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gastric_biopsy_zone_bottles_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      762,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a6ebcd529846f55df07d3ef4effaa3d0eac3722d562c4461d861f1f819944bcf",
+      "bytes": 547614
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4a7d99a65b2fbcd80192d4d09dbd3b0adfa73b158b22b5e9d56fa256900df3ef",
+      "bytes": 50650
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "429ca5f2ad7897262e0dd46d265a0a6a2e81bb17da1acdc79eab65fe95a4bd63",
+      "bytes": 1632
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "37c74642e5a96a6cb3aa43fe83abba5b567fabc2f92b99a2a87c798555198bc5",
+      "bytes": 189
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gastric_biopsy_zone_bottles_papercut_v1@6663e0988ec175c075d9",
+    "source_record_sha256": "603ed24c2b4a3806afced9f9347b024a66c3e78abf1bfaaa6037f986f40af906",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a36924d93a6d388799ccea5305eec481265d84d4093cc76f8b19c1864daf1ed2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 774,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b5fe02d7e2aaafb7b7bb"
+}

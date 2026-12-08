@@ -23834,6 +23834,218 @@
       "medium": [
         "cutout"
       ]
+    },
+    "gastric_mucosa_normal_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "健康胃黏膜剖面",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "pair_group_id": "gastric_mucosa_atrophy_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "gastric_mucosa_atrophic_im_papercut_v1": {
+      "category": "pathology",
+      "display_title": "胃黏膜萎缩伴肠化生剖面",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "pair_group_id": "gastric_mucosa_atrophy_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "gastric_polyp_fundic_benign_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "胃底腺息肉剖面",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "pair_group_id": "gastric_polyp_types_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "gastric_polyp_adenoma_lesion_papercut_v1": {
+      "category": "pathology",
+      "display_title": "胃腺瘤性息肉剖面",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "pair_group_id": "gastric_polyp_types_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "gastric_biopsy_zone_bottles_papercut_v1": {
+      "category": "procedures",
+      "display_title": "胃分区活检标本瓶",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "gastroscope_flexible_tube_papercut_v1": {
+      "category": "procedures",
+      "display_title": "软式胃镜",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "eye_anterior_angle_open_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "眼前节开放房角",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "pair_group_id": "eye_angle_glaucoma_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "eye_anterior_angle_closed_papercut_v1": {
+      "category": "pathology",
+      "display_title": "眼前节关闭房角",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "pair_group_id": "eye_angle_glaucoma_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "eye_retina_pvd_intact_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "玻璃体后脱离与贴附视网膜",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "pair_group_id": "retina_detachment_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "eye_retina_tear_detachment_papercut_v1": {
+      "category": "pathology",
+      "display_title": "视网膜马蹄形裂孔伴局部脱离",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "pair_group_id": "retina_detachment_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "optic_disc_cup_rim_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "眼底视盘、盘沿与视杯",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "amsler_grid_macula_distorted_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "阿姆斯勒方格双态",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "eye_drop_punctal_occlusion_papercut_v1": {
+      "category": "care",
+      "display_title": "滴眼液与鼻侧内眼角按压",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "tonometer_slit_lamp_papercut_v1": {
+      "category": "procedures",
+      "display_title": "裂隙灯与压平眼压计",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "medium": [
+        "cutout"
+      ]
     }
   },
   "policy": "人工策展的发现层；不改原资产版本，不替代当前镜头审查，不限制新创。"
