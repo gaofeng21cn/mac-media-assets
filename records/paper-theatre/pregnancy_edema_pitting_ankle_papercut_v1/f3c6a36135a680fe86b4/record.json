@@ -1,0 +1,142 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pregnancy_edema_pitting_ankle_papercut_v1",
+  "title": "孕期生理性双踝轻肿 vs 病理性单腿红肿对照图板",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "孕期生理性双踝轻肿 vs 病理性单腿红肿对照图板",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "cardiovascular"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    669
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      681
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      669
+    ],
+    "transparent_ratio": 0.0622,
+    "opaque_ratio": 0.9378,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pregnancy_edema_pitting_ankle_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      669
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "dadc4b99780d776bbbcc866d82de514960f8978defc98c0f6510e7b508fbaf53",
+      "bytes": 562614
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2e1e24ef65b8d4ce572e92f190273fa6542e7040f33366ecfa1f89d6cff76d4c",
+      "bytes": 62245
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d51572b6d5fc7898ee8684d89b95e0508856be028c0861e9ffded8f9dfcfe272",
+      "bytes": 1780
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ac6f6bfc4f7ebf442059aaf00427e0fbb2a5bb885681ea4a48a5d6671ceea898",
+      "bytes": 564
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pregnancy_edema_pitting_ankle_papercut_v1@706657b7fd3767369a5b",
+    "source_record_sha256": "71fd3997ac7f518b6b683ede7a401ab3d547ac74ec0d1aa5326a9ccc02d9eab1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c3c5ed6ae40dd4c738d5ad643734eff05fff42363d04b0d10f3cffa4bb948206",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 681,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f3c6a36135a680fe86b4"
+}

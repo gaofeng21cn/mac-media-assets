@@ -1,0 +1,138 @@
+{
+  "schema": "animation_element/v1",
+  "id": "thumb_wrist_spica_splint_papercut_v1",
+  "title": "拇指腕部固定制动支具剪纸道具",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "拇指腕部固定制动支具剪纸道具",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "obgyn_breast"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    576,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      588,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      576,
+      848
+    ],
+    "transparent_ratio": 0.3678,
+    "opaque_ratio": 0.6252,
+    "translucent_ratio": 0.0062,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 638,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "thumb_wrist_spica_splint_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      576,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2d95d7f8d8d177186123a9ad1679376328b5ffa7ab94c4c2d630c0f6e9e37b9a",
+      "bytes": 445924
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "11fbc3f87402a8161d4efa77854214d7f0ac92d8cbdeb37cd24adf8746e88f0a",
+      "bytes": 51663
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "fe6970b588fb64e2caa125fb0595815e8e94462faa6d96f8bf75d95ed44fcde7",
+      "bytes": 1490
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e5732121f0f8e38087ddfe6eab9fc8b3809daa27fdfb4bd12b460f6beef55574",
+      "bytes": 421
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:thumb_wrist_spica_splint_papercut_v1@3277ed2eae67818b4b1c",
+    "source_record_sha256": "d7b33bc1eddf09b90a922f875355a50d13f93bce183ecbcad6a3365c35a55290",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7f809732fd8a21d39b2e52cdf8f84b4b4b6cfb3f0ce7bb65eda067dd9493de49",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 588,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9083db5e34a53c7ee100"
+}

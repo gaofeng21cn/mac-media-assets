@@ -1,0 +1,220 @@
+{
+  "schema": "animation_element/v1",
+  "id": "arch_support_insole_night_splint_papercut_v1",
+  "title": "足弓支撑鞋垫与夜间拉伸夹板分体包",
+  "kind": "transparent_subject",
+  "entry": "files/arch_support_insole.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "足弓支撑鞋垫与夜间拉伸夹板分体包",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    748,
+    441
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      760,
+      453
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      748,
+      441
+    ],
+    "transparent_ratio": 0.5361,
+    "opaque_ratio": 0.4577,
+    "translucent_ratio": 0.0057,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 821,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "arch_support_insole",
+    "bundle_part_id": "arch_support_insole",
+    "path": "files/arch_support_insole.webp",
+    "role": "part",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "content_bounds": [
+      12,
+      12,
+      748,
+      441
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+    "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+  },
+  "asset_bundle": [
+    {
+      "asset_id": "arch_support_insole",
+      "bundle_part_id": "arch_support_insole",
+      "path": "files/arch_support_insole.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        748,
+        441
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    },
+    {
+      "asset_id": "ankle_night_splint",
+      "bundle_part_id": "ankle_night_splint",
+      "path": "files/ankle_night_splint.webp",
+      "role": "part",
+      "visual_layer": "prop",
+      "medical": false,
+      "requires_alpha": true,
+      "content_bounds": [
+        12,
+        12,
+        513,
+        748
+      ],
+      "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+      "must_not_imply": "通用可拆分立体剪纸部件，不代表具体医疗器械型号或处方。"
+    }
+  ],
+  "human_scale": {
+    "nominal_height_cm": 24.0,
+    "height_status": "authored_prop_scale_reference",
+    "scale_family": "papercut_prop_bundle",
+    "pose": "prop_bundle",
+    "subject": "prop_bundle",
+    "source_sha256": "9230694f31d0956ba76a8a2b156fa6d5472ce1fd1275a8dfc92702fdf2d86226",
+    "calibration": {
+      "status": "calibrated",
+      "source_sha256": "9230694f31d0956ba76a8a2b156fa6d5472ce1fd1275a8dfc92702fdf2d86226",
+      "source_size": {
+        "width": 760,
+        "height": 453
+      },
+      "from": {
+        "x": 0.5,
+        "y": 0.0265
+      },
+      "to": {
+        "x": 0.5,
+        "y": 0.9735
+      },
+      "span_cm": 24.0,
+      "basis": "主部件像素高度 [12, 441] 对应设计高度 24.0cm，子部件按同画布比例协同缩放。"
+    },
+    "source_id": "arch_support_insole_night_splint_papercut_v1"
+  },
+  "files": [
+    {
+      "path": "files/arch_support_insole.webp",
+      "role": "payload",
+      "sha256": "9230694f31d0956ba76a8a2b156fa6d5472ce1fd1275a8dfc92702fdf2d86226",
+      "bytes": 222810
+    },
+    {
+      "path": "files/ankle_night_splint.webp",
+      "role": "payload",
+      "sha256": "dc48156aeedf55c3de4b61b8bc34e838ccf17dbb6a8b3ce4ca5d8c673b89b220",
+      "bytes": 243838
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "96c69d47079a274ea4ac60cbba40373987eb2c3a1fee5c166ea9f573ee28e2c7",
+      "bytes": 75357
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7cf49bc964618fb31060cbbda24d9528dc3341c8218d5b06fea4ff44650e6772",
+      "bytes": 559
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9289e7bda199db18eef7c65cc0da592f1685ffd3618f6820a8f7e6de0e7de07e",
+      "bytes": 482
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:arch_support_insole_night_splint_papercut_v1@4a3d59b07c51ea301814",
+    "source_record_sha256": "cba979a5e9e8706bb4d5383f740d8f977ab4e91c45d7f5ed7b73eee9bfafeaac",
+    "encodings": [
+      {
+        "path": "files/arch_support_insole.png",
+        "encoded_path": "files/arch_support_insole.webp",
+        "source_sha256": "245d77bd722187e35d4876ef6b3592312a0353abf5120d837455e06dcf730793",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 760,
+        "height": 453,
+        "alpha_min": 0
+      },
+      {
+        "path": "files/ankle_night_splint.png",
+        "encoded_path": "files/ankle_night_splint.webp",
+        "source_sha256": "76e76643e3feca648281a5b34621c17907ae11681801f87912b03f63a3d7e9d9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 525,
+        "height": 760,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2dc5ebf07b8db8d3c4df"
+}

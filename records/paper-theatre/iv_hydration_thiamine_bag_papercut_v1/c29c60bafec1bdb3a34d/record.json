@@ -1,0 +1,139 @@
+{
+  "schema": "animation_element/v1",
+  "id": "iv_hydration_thiamine_bag_papercut_v1",
+  "title": "静脉补液吊袋与先补维生素B1胶囊剪纸道具",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "静脉补液吊袋与先补维生素B1胶囊剪纸道具",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "obgyn_breast",
+      "primary_nutrition",
+      "gi_hepatobiliary"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    549,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      561,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      549,
+      848
+    ],
+    "transparent_ratio": 0.7104,
+    "opaque_ratio": 0.2785,
+    "translucent_ratio": 0.0105,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 733,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "iv_hydration_thiamine_bag_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      549,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "26c1e0d2ea486a9092c6a000342f9b858f7551c76b4f42cb32a43a5881e9367d",
+      "bytes": 193670
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "aa45b3953bc49e61e257663f80bb5ce6ccc77992ff5443a50e096ef2b8c1a662",
+      "bytes": 38602
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ad9d469068c667ad121533c05d37aaf719582332b4642249dccf3cc4d215e6be",
+      "bytes": 1549
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "92e7b404b2f0ab61d7c8ddc5122773d9a68942c52562a369902bf4c1028764b4",
+      "bytes": 479
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:iv_hydration_thiamine_bag_papercut_v1@f501254650c6374a9dbc",
+    "source_record_sha256": "82dd4e12f5b39aa5bc9eb68009cd26f891b7d934a17e7c56130b9e3d5eb2a97b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "36105fb4a16205560e6e4d8c93fd3064be5bb09e9db1ec35b296f2fa610b7540",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 561,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c29c60bafec1bdb3a34d"
+}
