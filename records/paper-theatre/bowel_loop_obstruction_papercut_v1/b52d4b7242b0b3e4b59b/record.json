@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "bowel_loop_obstruction_papercut_v1",
+  "title": "小肠肠袢剖面：粘连束带卡压急性肠梗阻",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "小肠肠袢剖面：粘连束带卡压急性肠梗阻",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "small_bowel_obstruction_pair",
+    "state_role": "pathology",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    42,
+    32,
+    725,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      42,
+      32,
+      725,
+      736
+    ],
+    "transparent_ratio": 0.1899,
+    "opaque_ratio": 0.8055,
+    "translucent_ratio": 0.0045,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1009,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "bowel_loop_obstruction_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      42,
+      32,
+      725,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a7558911c561078771506e78b2f1c2fc345745991593bf5309156f4f2caca858",
+      "bytes": 631986
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "894ed124f33fcf0d146b16c3ec455bf72b3685e738b9dbe66c31a4c5fea9d82f",
+      "bytes": 74832
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0246309b29a51c3a39e54dd4a8a62d02a7b8db9bfa8a1ccf12076d54d92b5828",
+      "bytes": 3656
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9fbc970bc50102c3837c6ef4d883431d78a4693546cb6241b9ee20155ee5b6b2",
+      "bytes": 481
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:bowel_loop_obstruction_papercut_v1@5428e2a48e75c0caafdc",
+    "source_record_sha256": "92512215ac357744286ff0765fee066f66741ac4b47d3acdfc48ae14808463e4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "34fe37eadb3b815da52a54bc40480f01ab555c4e0754fc90f883729be5b89566",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b52d4b7242b0b3e4b59b"
+}

@@ -23159,6 +23159,235 @@
       "medium": [
         "cutout"
       ]
+    },
+    "abdomen_five_zone_triage_map_papercut_v1": {
+      "category": "triage_maps",
+      "display_title": "急腹症五高危分区躯干定位板",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "obgyn_breast",
+        "renal_urology",
+        "primary_nutrition"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "pack_tier": "papercut-core",
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "acute_abdomen_three_donts_shield_papercut_v1": {
+      "category": "triage_maps",
+      "display_title": "急腹症院前三不做警示圆盾",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "ortho_rheum",
+        "primary_nutrition"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "pack_tier": "papercut-core",
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "appendix_acute_inflamed_papercut_v1": {
+      "category": "pathology",
+      "display_title": "盲肠与阑尾剖面：粪石嵌顿急性化脓性阑尾炎",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "pediatrics"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "pack_tier": "papercut-specialty",
+      "pair_group_id": "appendix_inflammation_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "appendix_cecum_normal_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "盲肠与阑尾剖面：管腔通畅健康阑尾",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "pediatrics"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "pack_tier": "papercut-specialty",
+      "pair_group_id": "appendix_inflammation_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "bathroom_shower_stool_nightlight_papercut_v1": {
+      "category": "lifestyle",
+      "display_title": "适老化防滑淋浴坐凳与暖光感应小夜灯",
+      "medical_systems": [
+        "ortho_rheum",
+        "neuro_sleep_mental",
+        "primary_nutrition"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "pack_tier": "papercut-specialty",
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "bowel_loop_obstruction_papercut_v1": {
+      "category": "pathology",
+      "display_title": "小肠肠袢剖面：粘连束带卡压急性肠梗阻",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "pack_tier": "papercut-specialty",
+      "pair_group_id": "small_bowel_obstruction_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "bowel_loop_patent_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "小肠肠袢剖面：柔顺通畅正常蠕动",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "pack_tier": "papercut-specialty",
+      "pair_group_id": "small_bowel_obstruction_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "brown_bag_medication_review_papercut_v1": {
+      "category": "care",
+      "display_title": "拎药袋复诊原盒药袋组件",
+      "medical_systems": [
+        "primary_nutrition",
+        "cardiovascular",
+        "endocrine_metabolic",
+        "neuro_sleep_mental"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "pack_tier": "papercut-core",
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "closed_heel_nonslip_shoes_papercut_v1": {
+      "category": "lifestyle",
+      "display_title": "老年防跌倒包跟魔术贴防滑室内鞋",
+      "medical_systems": [
+        "ortho_rheum",
+        "neuro_sleep_mental",
+        "primary_nutrition"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "pack_tier": "papercut-specialty",
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "fallopian_ectopic_torsion_papercut_v1": {
+      "category": "pathology",
+      "display_title": "子宫单侧附件剖面：输卵管异位着床膨大与急症出血警示",
+      "medical_systems": [
+        "obgyn_breast"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "pack_tier": "papercut-specialty",
+      "pair_group_id": "tubal_ectopic_pregnancy_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "fallopian_ovary_normal_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "子宫单侧附件剖面：通畅输卵管与正常卵巢",
+      "medical_systems": [
+        "obgyn_breast"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "pack_tier": "papercut-specialty",
+      "pair_group_id": "tubal_ectopic_pregnancy_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "micro_polypharmacy_cascade_domino_papercut_v1": {
+      "category": "mechanism",
+      "display_title": "处方瀑布多米诺连锁药牌微件",
+      "medical_systems": [
+        "primary_nutrition",
+        "neuro_sleep_mental",
+        "cardiovascular",
+        "endocrine_metabolic"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "pack_tier": "papercut-core",
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "stomach_duodenum_intact_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "胃窦与十二指肠壁：完整厚黏膜保护层",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "pack_tier": "papercut-specialty",
+      "pair_group_id": "peptic_ulcer_perforation_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "stomach_ulcer_perforation_papercut_v1": {
+      "category": "pathology",
+      "display_title": "胃窦与十二指肠壁：深溃疡全层穿孔酸液外漏",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "medium": [
+        "cutout"
+      ],
+      "pack_tier": "papercut-specialty",
+      "pair_group_id": "peptic_ulcer_perforation_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ]
     }
   },
   "policy": "人工策展的发现层；不改原资产版本，不替代当前镜头审查，不限制新创。"

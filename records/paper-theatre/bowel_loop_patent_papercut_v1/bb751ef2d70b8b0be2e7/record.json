@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "bowel_loop_patent_papercut_v1",
+  "title": "小肠肠袢剖面：柔顺通畅正常蠕动",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "小肠肠袢剖面：柔顺通畅正常蠕动",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "small_bowel_obstruction_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    44,
+    32,
+    724,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      44,
+      32,
+      724,
+      736
+    ],
+    "transparent_ratio": 0.1945,
+    "opaque_ratio": 0.8009,
+    "translucent_ratio": 0.0046,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2020,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "bowel_loop_patent_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      44,
+      32,
+      724,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a243c1a06e9cfd094d521a0bc2c570871278300a9231612b46eb3085d05026a1",
+      "bytes": 595854
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "08c1799f69cb5b0b840417f3dbcd39875d54740a0a9abb948fc113ce95bbc369",
+      "bytes": 69587
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "71b5b7dc5bf0b3fcd97f5c44f661099d7c4d14a0f601f592b7afd83e0796e8d5",
+      "bytes": 3019
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "35d2988c5b1e69dfb1ad44d6926670436ba41eafd2498fee386f5b92913f8a55",
+      "bytes": 472
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:bowel_loop_patent_papercut_v1@41db6c54722235230249",
+    "source_record_sha256": "a9ff52c54c1bffded6c55af07b48f9592f51565ad701e855fd8000f97a6251ff",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d2eecb292748be0bca7861a617d45f330f078ba1a9ab1fdef2b88ad947b004e8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "bb751ef2d70b8b0be2e7"
+}

@@ -1,0 +1,139 @@
+{
+  "schema": "animation_element/v1",
+  "id": "closed_heel_nonslip_shoes_papercut_v1",
+  "title": "老年防跌倒包跟魔术贴防滑室内鞋",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "老年防跌倒包跟魔术贴防滑室内鞋",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "neuro_sleep_mental",
+      "primary_nutrition"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    481
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      493
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      481
+    ],
+    "transparent_ratio": 0.3664,
+    "opaque_ratio": 0.6264,
+    "translucent_ratio": 0.0065,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 586,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "closed_heel_nonslip_shoes_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      481
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "aa3c805449e6047e7647daa7d08a9cdcce29be0d2da33060df4c48f4b0b92f98",
+      "bytes": 413906
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "233a0d5168a9ea5b8b288d33bbc829ae80d4ed7cb3aad200c821f7b93c98b54d",
+      "bytes": 54255
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6b903267a95c11a38e93f9c64ce6c1cec12b1495674bacda7ebe6ebc11379a70",
+      "bytes": 2132
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9c682df002679864af5e85b880107cf73d478d03317e11b426ce16170233c370",
+      "bytes": 354
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:closed_heel_nonslip_shoes_papercut_v1@f7248c1c27a549c10365",
+    "source_record_sha256": "5c2c7f007ebe0de937c241504845297bdcafc1f0b8169759de2acefcaa731058",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "34aeabeca5a766fb2aecf7ec2e6fc4cc9a2676cf05e3bb7e82683cdc6b5cd874",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 493,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f65539c08df600adebe2"
+}

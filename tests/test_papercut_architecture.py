@@ -23,10 +23,10 @@ import pack_papercut_asset as packer
 class PapercutCatalogArchitectureTests(unittest.TestCase):
     def test_pack_pair_and_chinese_system_queries(self):
         coverage = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))['summary']
-        self.assertEqual(coverage['total_slots'], 108)
-        self.assertEqual(coverage['covered_slots'], 108)
+        self.assertEqual(coverage['total_slots'], 118)
+        self.assertEqual(coverage['covered_slots'], 118)
         self.assertEqual(coverage['pending_slots'], 0)
-        self.assertEqual(coverage['active_papercut_assets'], 132)
+        self.assertEqual(coverage['active_papercut_assets'], 146)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
         studio = query(ROOT, pack='papercut-studio')
@@ -93,9 +93,9 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         taxonomy = json.loads((ROOT / "collections/taxonomy.json").read_text(encoding="utf-8"))
         valid_categories = {c["id"] for c in taxonomy["categories"]}
         self.assertEqual(len(valid_categories), 17)
-        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 14)
+        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 15)
         self.assertEqual([row['source_id'] for row in query(ROOT, category='triage_maps')],
-                         ['emergency_phone_card_papercut_v1'])
+                         ['abdomen_five_zone_triage_map_papercut_v1', 'acute_abdomen_three_donts_shield_papercut_v1', 'emergency_phone_card_papercut_v1'])
         self.assertEqual(len(taxonomy["medical_systems"]), 14)
 
         discovery = json.loads((ROOT / "collections/discovery.json").read_text(encoding="utf-8"))["assets"]

@@ -1186,6 +1186,71 @@
             "ent_eye_dental",
             "pediatrics"
           ]
+        },
+        {
+          "id": "bathroom_shower_stool_nightlight",
+          "title": "浴室淋浴凳与夜灯防跌倒组合",
+          "priority": "P0",
+          "target_source_ids": [
+            "bathroom_shower_stool_nightlight_papercut_v1"
+          ],
+          "status": "covered",
+          "wave": "N10",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ortho_rheum",
+            "primary_nutrition"
+          ],
+          "current_source_ids": [
+            "bathroom_shower_stool_nightlight_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:bathroom_shower_stool_nightlight_papercut_v1@35e1626b64f9c3656886"
+          ]
+        },
+        {
+          "id": "closed_heel_nonslip_shoes",
+          "title": "包跟防滑鞋适老化步行组件",
+          "priority": "P0",
+          "target_source_ids": [
+            "closed_heel_nonslip_shoes_papercut_v1"
+          ],
+          "status": "covered",
+          "wave": "N10",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ortho_rheum",
+            "primary_nutrition"
+          ],
+          "current_source_ids": [
+            "closed_heel_nonslip_shoes_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:closed_heel_nonslip_shoes_papercut_v1@f65539c08df600adebe2"
+          ]
+        },
+        {
+          "id": "brown_bag_medication_review",
+          "title": "棕袋药物核对复盘组合",
+          "priority": "P0",
+          "target_source_ids": [
+            "brown_bag_medication_review_papercut_v1"
+          ],
+          "status": "covered",
+          "wave": "N10",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "primary_nutrition",
+            "cardiovascular",
+            "endocrine_metabolic",
+            "neuro_sleep_mental"
+          ],
+          "current_source_ids": [
+            "brown_bag_medication_review_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:brown_bag_medication_review_papercut_v1@c323f1fdb557225dc204"
+          ]
         }
       ]
     },
@@ -1985,6 +2050,99 @@
             "pediatrics",
             "primary_nutrition"
           ]
+        },
+        {
+          "id": "appendix_inflammation_pair",
+          "title": "盲肠与阑尾剖面：健康 vs 粪石嵌顿急性化脓性阑尾炎（1:1 对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "appendix_cecum_normal_papercut_v1",
+            "appendix_acute_inflamed_papercut_v1"
+          ],
+          "status": "covered",
+          "wave": "N10",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "gi_hepatobiliary",
+            "pediatrics"
+          ],
+          "current_source_ids": [
+            "appendix_cecum_normal_papercut_v1",
+            "appendix_acute_inflamed_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:appendix_cecum_normal_papercut_v1@932441675cf9a38f6a68",
+            "paper:appendix_acute_inflamed_papercut_v1@2eb886a73282f28c651b"
+          ]
+        },
+        {
+          "id": "small_bowel_obstruction_pair",
+          "title": "小肠肠袢剖面：通畅 vs 粘连束带卡压急性肠梗阻（1:1 对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "bowel_loop_patent_papercut_v1",
+            "bowel_loop_obstruction_papercut_v1"
+          ],
+          "status": "covered",
+          "wave": "N10",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "gi_hepatobiliary"
+          ],
+          "current_source_ids": [
+            "bowel_loop_patent_papercut_v1",
+            "bowel_loop_obstruction_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:bowel_loop_patent_papercut_v1@bb751ef2d70b8b0be2e7",
+            "paper:bowel_loop_obstruction_papercut_v1@b52d4b7242b0b3e4b59b"
+          ]
+        },
+        {
+          "id": "peptic_ulcer_perforation_pair",
+          "title": "胃窦与十二指肠壁：完整黏膜 vs 消化性溃疡穿孔（1:1 对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "stomach_duodenum_intact_papercut_v1",
+            "stomach_ulcer_perforation_papercut_v1"
+          ],
+          "status": "covered",
+          "wave": "N10",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "gi_hepatobiliary"
+          ],
+          "current_source_ids": [
+            "stomach_duodenum_intact_papercut_v1",
+            "stomach_ulcer_perforation_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:stomach_duodenum_intact_papercut_v1@6fb4364759a8848c73dd",
+            "paper:stomach_ulcer_perforation_papercut_v1@27f6d93a40cc7f1bec34"
+          ]
+        },
+        {
+          "id": "tubal_ectopic_pregnancy_pair",
+          "title": "输卵管与卵巢：正常 vs 异位妊娠扭转急症（1:1 对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "fallopian_ovary_normal_papercut_v1",
+            "fallopian_ectopic_torsion_papercut_v1"
+          ],
+          "status": "covered",
+          "wave": "N10",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "obgyn_breast"
+          ],
+          "current_source_ids": [
+            "fallopian_ovary_normal_papercut_v1",
+            "fallopian_ectopic_torsion_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:fallopian_ovary_normal_papercut_v1@ce12a4b89b9f513100e2",
+            "paper:fallopian_ectopic_torsion_papercut_v1@ca87b43c9e41605d4287"
+          ]
         }
       ]
     },
@@ -2298,6 +2456,29 @@
             "respiratory_allergy",
             "ent_eye_dental"
           ]
+        },
+        {
+          "id": "micro_polypharmacy_cascade_domino",
+          "title": "多重用药级联相互作用多米诺机制符号",
+          "priority": "P0",
+          "target_source_ids": [
+            "micro_polypharmacy_cascade_domino_papercut_v1"
+          ],
+          "status": "covered",
+          "wave": "N10",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "primary_nutrition",
+            "cardiovascular",
+            "endocrine_metabolic",
+            "neuro_sleep_mental"
+          ],
+          "current_source_ids": [
+            "micro_polypharmacy_cascade_domino_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:micro_polypharmacy_cascade_domino_papercut_v1@cf8b1f2691dba2b3d906"
+          ]
         }
       ]
     },
@@ -2328,15 +2509,60 @@
             "ortho_rheum",
             "pediatrics"
           ]
+        },
+        {
+          "id": "abdomen_five_zone_triage_map",
+          "title": "急腹症五高危分区躯干定位板",
+          "priority": "P0",
+          "target_source_ids": [
+            "abdomen_five_zone_triage_map_papercut_v1"
+          ],
+          "status": "covered",
+          "wave": "N10",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "gi_hepatobiliary",
+            "obgyn_breast",
+            "renal_urology",
+            "primary_nutrition"
+          ],
+          "current_source_ids": [
+            "abdomen_five_zone_triage_map_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:abdomen_five_zone_triage_map_papercut_v1@c9d7ab77ee1082853285"
+          ]
+        },
+        {
+          "id": "acute_abdomen_three_donts_shield",
+          "title": "急腹症院前三不做警示圆盾",
+          "priority": "P0",
+          "target_source_ids": [
+            "acute_abdomen_three_donts_shield_papercut_v1"
+          ],
+          "status": "covered",
+          "wave": "N10",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "gi_hepatobiliary",
+            "ortho_rheum",
+            "primary_nutrition"
+          ],
+          "current_source_ids": [
+            "acute_abdomen_three_donts_shield_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:acute_abdomen_three_donts_shield_papercut_v1@088664455b85dff3f6c9"
+          ]
         }
       ]
     }
   },
   "summary": {
-    "total_slots": 108,
-    "covered_slots": 108,
+    "total_slots": 118,
+    "covered_slots": 118,
     "pending_slots": 0,
-    "active_papercut_assets": 132,
+    "active_papercut_assets": 146,
     "by_group": {
       "care_props": {
         "total_slots": 16,
@@ -2349,8 +2575,8 @@
         "pending_slots": 0
       },
       "lifestyle_and_documents": {
-        "total_slots": 23,
-        "covered_slots": 23,
+        "total_slots": 26,
+        "covered_slots": 26,
         "pending_slots": 0
       },
       "public_puppet_rigs": {
@@ -2359,18 +2585,18 @@
         "pending_slots": 0
       },
       "paired_organ_pathology": {
-        "total_slots": 24,
-        "covered_slots": 24,
+        "total_slots": 28,
+        "covered_slots": 28,
         "pending_slots": 0
       },
       "mechanism_micro_symbols": {
-        "total_slots": 14,
-        "covered_slots": 14,
+        "total_slots": 15,
+        "covered_slots": 15,
         "pending_slots": 0
       },
       "triage_and_emergency_maps": {
-        "total_slots": 1,
-        "covered_slots": 1,
+        "total_slots": 3,
+        "covered_slots": 3,
         "pending_slots": 0
       }
     }

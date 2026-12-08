@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "stomach_duodenum_intact_papercut_v1",
+  "title": "胃窦与十二指肠壁：完整厚黏膜保护层",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "胃窦与十二指肠壁：完整厚黏膜保护层",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "peptic_ulcer_perforation_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    37,
+    32,
+    731,
+    736
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      768,
+      768
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      37,
+      32,
+      731,
+      736
+    ],
+    "transparent_ratio": 0.1761,
+    "opaque_ratio": 0.8192,
+    "translucent_ratio": 0.0047,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1111,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "stomach_duodenum_intact_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      37,
+      32,
+      731,
+      736
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a87678af5a464904ec5615f321fc09c649891696d59b28cce3892cc16a5e64ed",
+      "bytes": 592220
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "034bd89bdc717027358a8a5eb8523861043b6b411f8364a0d6479ba5ea3f33cb",
+      "bytes": 69957
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "fefdf229d326c59bfc98300de22eb49e7265e987177cf3ee70eca2ad0616eb33",
+      "bytes": 3083
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "31fb15e80cbfc59c5110c49eb1c07192291bf9632daf94b8b728a4ba71002b7b",
+      "bytes": 478
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:stomach_duodenum_intact_papercut_v1@82182af3757a99b30ee4",
+    "source_record_sha256": "4041b50467d8cbaa70ad19592267a0cbef660dc50b8459f002b014584c4f5fc2",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "89f3ed014c60a9d2a9cbcdde44a3d15e8cc75cc4e0b37cf1e68ae5d0228a705c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 768,
+        "height": 768,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6fb4364759a8848c73dd"
+}
