@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "oral_mucosa_aphthous_ulcer_shield_papercut_v1",
+  "title": "口腔黏膜复发性阿弗他溃疡与温和凝胶保护贴立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "口腔黏膜复发性阿弗他溃疡与温和凝胶保护贴立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    836,
+    825
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      848,
+      837
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      836,
+      825
+    ],
+    "transparent_ratio": 0.2625,
+    "opaque_ratio": 0.7298,
+    "translucent_ratio": 0.0078,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1154,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "展示圆形浅表黄白假膜红晕溃疡与柔润保护膜，用于口腔溃疡护创止痛与维 C 片贴敷酸灼伤辟谣。",
+  "asset": {
+    "asset_id": "oral_mucosa_aphthous_ulcer_shield_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      836,
+      825
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "88e8ac7fa4c131cab0a3fa39f2a170065b5b79ad0d0c76d6dd34465c4b619600",
+      "bytes": 894156
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7798b4606f61ca4f75902249d4283d8e13cca92e8445b6057a37cca905add49f",
+      "bytes": 76291
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ff90920ae131763091c19c074738901d368d6c20dfc63896ae78c029f8fc7880",
+      "bytes": 561
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "23374e7682eda37b423b76c09ce4d001fb226a25903822688534282611c4e0a2",
+      "bytes": 571
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:oral_mucosa_aphthous_ulcer_shield_papercut_v1@2ba6e9703580eb924d0c",
+    "source_record_sha256": "1ef447ecfdc7086a9d6fa44df19b1b8166f0d569a6ca747d0a1fc15e754bd3ab",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fe18f0870b53f5663538866d4f6aef21eae663e3c56ccfccec999ecadab5ad8a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 848,
+        "height": 837,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "98a07420ce5628764aa1"
+}

@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "heart_mitral_valve_closed_normal_papercut_v1",
+  "title": "正常四腔心收缩期瓣膜严密闭合立体剪纸剖面",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "正常四腔心收缩期瓣膜严密闭合立体剪纸剖面",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "mitral_regurgitation_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    624,
+    840
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      636,
+      852
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      624,
+      840
+    ],
+    "transparent_ratio": 0.2918,
+    "opaque_ratio": 0.6968,
+    "translucent_ratio": 0.0114,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 817,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 heart_mitral_valve_regurgitation_papercut_v1 构成 1:1 外轮廓对齐病理对（Alpha IoU 1.0），用于心脏彩超瓣膜闭合与反流对比。",
+  "asset": {
+    "asset_id": "heart_mitral_valve_closed_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      624,
+      840
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1952e139aaad43c60955e2e904e80d280667af6e39bf377e3898e990599f00f9",
+      "bytes": 490662
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "cbd44ad33c7b2644e92fb40089d9dbefa666a4c435b5c29742b468012bada0dd",
+      "bytes": 73997
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7e8ce93cfac124448c491c2e35a2e5fd2deb37090ca36eb1833c1afbec6e7964",
+      "bytes": 559
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "571e609ce8f0e7d0d16534c37dc956e13a913d881c82f7d0d25afe5507bcbe37",
+      "bytes": 584
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:heart_mitral_valve_closed_normal_papercut_v1@a670509b9e497aa33ea0",
+    "source_record_sha256": "1dcf6a005d81e7ff562349340aa6b5ea12db0155d8dd85bbdd4e3e403d1acc92",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fa876fd91b8e1d7d7b1fee02fc74ad578a34966e66f09910362aeccae9c12b17",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 636,
+        "height": 852,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "67c1f2a3d20453843750"
+}

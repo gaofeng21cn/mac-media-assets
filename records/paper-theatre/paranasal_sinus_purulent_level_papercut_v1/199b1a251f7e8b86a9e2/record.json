@@ -1,0 +1,142 @@
+{
+  "schema": "animation_element/v1",
+  "id": "paranasal_sinus_purulent_level_papercut_v1",
+  "title": "额窦与上颌窦黏膜闭塞伴脓液平面冠状立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "额窦与上颌窦黏膜闭塞伴脓液平面冠状立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "respiratory_allergy"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    798,
+    839
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      810,
+      851
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      798,
+      839
+    ],
+    "transparent_ratio": 0.2504,
+    "opaque_ratio": 0.7423,
+    "translucent_ratio": 0.0072,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 985,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "展示鼻窦口黏膜肿胀狭窄与双侧上颌窦积脓液平，用于急慢性鼻窦炎与鼻腔冲洗科普。",
+  "asset": {
+    "asset_id": "paranasal_sinus_purulent_level_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      798,
+      839
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "94c85884df037fe2df8996f542029a57da7e90524d3fbc2f8ca43c98d2b01254",
+      "bytes": 688008
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b97008b3b094e2f505f9c5ac7019530715710b7dbcb56f6dbe1042a4b8d1b59b",
+      "bytes": 83177
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e63cee221a8ddd5ea43d4e4a8629b7052a355444e36e6becb59c07afe368de66",
+      "bytes": 557
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ab9221bacd6541d15b8b82462df00819f65cc2c59700f4c072de359dcaaa79ce",
+      "bytes": 547
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:paranasal_sinus_purulent_level_papercut_v1@16397807400610f3c139",
+    "source_record_sha256": "df02c94657697bb099637f20f537dba241c97ab796b302e8e6052577b0a79563",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5e330329e5e0c1a0b2495ecd95229f6ba7a7295e936901aca1018453eb46339d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 810,
+        "height": 851,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "199b1a251f7e8b86a9e2"
+}

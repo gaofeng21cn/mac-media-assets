@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "heart_lvh_thick_wall_bnp_papercut_v1",
+  "title": "左心室向心性室壁肥厚与张力波纹环立体剪纸横断面",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "左心室向心性室壁肥厚与张力波纹环立体剪纸横断面",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    826,
+    818
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      838,
+      830
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      826,
+      818
+    ],
+    "transparent_ratio": 0.4303,
+    "opaque_ratio": 0.5529,
+    "translucent_ratio": 0.0168,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 989,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "展示高血压长期压力负荷致左室壁向心性增厚、心室腔缩小及心肌张力升高释放利钠肽机制。",
+  "asset": {
+    "asset_id": "heart_lvh_thick_wall_bnp_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      826,
+      818
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ab54806f74a7b3e577fb68fc74989e5a6d21d5eced118d1fcd348e85281f94f7",
+      "bytes": 548398
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "428edf4b0febddccbdf404a4a0328dd4618ba12c48d3635b85d7828473ef11b6",
+      "bytes": 86744
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ad360004b8750beb6d2f428f8bbaf876f69707a5f54ed1408cb3eb4d1cae20b1",
+      "bytes": 551
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a4023839ef9c6ddc9774c9ad623ff4eaee2a8a1d221cc5288c1f9c20b4c86df8",
+      "bytes": 562
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:heart_lvh_thick_wall_bnp_papercut_v1@4e322004ac1ae65b6961",
+    "source_record_sha256": "0a7d6ed627dd5b00519daf081cb4b64fee6ef55fbe6ae8542e6402828499f6f4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "032b9a04de6e33b99a1fb79331aea6a3fced001c620c4b4a76a1964bd110af7f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 838,
+        "height": 830,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "cacabef9f54c5246fb0b"
+}

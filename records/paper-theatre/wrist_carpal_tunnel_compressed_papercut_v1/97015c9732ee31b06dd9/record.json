@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "wrist_carpal_tunnel_compressed_papercut_v1",
+  "title": "腕管综合征正中神经受压伴拇食中三指半麻木立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "腕管综合征正中神经受压伴拇食中三指半麻木立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "ortho_rheum"
+    ],
+    "pair_group_id": "carpal_tunnel_median_nerve_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    611,
+    840
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      623,
+      852
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      611,
+      840
+    ],
+    "transparent_ratio": 0.4641,
+    "opaque_ratio": 0.522,
+    "translucent_ratio": 0.0139,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2217,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 wrist_carpal_tunnel_normal_papercut_v1 构成 1:1 外轮廓对齐病理对（Alpha IoU 1.0），用于腕管综合征与颈椎病手指麻木边界鉴别。",
+  "asset": {
+    "asset_id": "wrist_carpal_tunnel_compressed_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      611,
+      840
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d043fe58a7a411f6bcc74f6a874210f9d8478cafb8f6c9a6f35de2a81b7b340b",
+      "bytes": 447996
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "930de9ecb1508d8da63583d147e350f5b83eb138790ca9a2582271dd36674492",
+      "bytes": 70565
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e8f8f36dc9714ae7666ff40e1a854a2f7abcc8c529df263ce7d8f173f25e0bc8",
+      "bytes": 557
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "fb91b5dc14455cf6d857df98d39cd4505cddf0f3cafe7815c57bd5d7bf582a1b",
+      "bytes": 602
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:wrist_carpal_tunnel_compressed_papercut_v1@14049cf260f4e427180c",
+    "source_record_sha256": "e575375edc110e607585787846df23a081a1a7304a84fc3c17fef0a01a649d60",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f91998603d76b548989cc42113e67ab511b3f49952ca1574efda586b526497b3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 623,
+        "height": 852,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "97015c9732ee31b06dd9"
+}
