@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ecg_pvc_strip_ectopic_papercut_v1",
+  "title": "室性早搏与代偿间歇心电图纸带",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "室性早搏与代偿间歇心电图纸带",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "ecg_rhythm_strip_pair",
+    "state_role": "pathology",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    882,
+    357
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      894,
+      369
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      882,
+      357
+    ],
+    "transparent_ratio": 0.0917,
+    "opaque_ratio": 0.9008,
+    "translucent_ratio": 0.0074,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1215,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ecg_pvc_strip_ectopic_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      882,
+      357
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "64be681fce0e24117f71179e47680e84bce60193760c1d85d41ddb7e3528b44e",
+      "bytes": 369290
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0c58cd7d6f306a3be9c5772ff693e85987cb9f3a4953dff99a1fdfc5c983239f",
+      "bytes": 47060
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "03cb2e88494dc2663e694e2e533b3d2e4596969e4238237cbea3b6c66a845037",
+      "bytes": 648
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f07fd82cda0b1e4957d7da494c2a09a2803c8965fb0a1c44613265aae5e72968",
+      "bytes": 197
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ecg_pvc_strip_ectopic_papercut_v1@f1bc48f44206df3050ca",
+    "source_record_sha256": "a2cf87bca2f0ebaa31a0aec31e54ee6607732de7f9050d38e556e5e275af6edd",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4eb3adb2a692acd061140571aa572d73d78a5b59591df1a0e75e620da5d06997",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 894,
+        "height": 369,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "36c2e4110055a66fb8ee"
+}

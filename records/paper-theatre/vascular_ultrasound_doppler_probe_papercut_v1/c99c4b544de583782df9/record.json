@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "vascular_ultrasound_doppler_probe_papercut_v1",
+  "title": "血管多普勒超声高频线阵探头",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "血管多普勒超声高频线阵探头",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    882,
+    875
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      894,
+      887
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      882,
+      875
+    ],
+    "transparent_ratio": 0.4797,
+    "opaque_ratio": 0.5141,
+    "translucent_ratio": 0.0056,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 856,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "vascular_ultrasound_doppler_probe_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      882,
+      875
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "aebb8ce8ae2f88e14c232eaac1e01c63294c2c1d56b1b2182c8b1ee52c64dc57",
+      "bytes": 577786
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1f98d30801dc4e89d04ca1001508a8e307e35afca5da9eb2fd84fbf15f1301b1",
+      "bytes": 58042
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7bd9a56104466521a729836b3a419f688de304b67c31e8b5454a52f6c323669c",
+      "bytes": 560
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c202e06be1e95c1ae2a14ce273ccc1d5183f3b2e25d96f8995ed71f4e4cb63b0",
+      "bytes": 206
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:vascular_ultrasound_doppler_probe_papercut_v1@41ea75409e3b41f8b104",
+    "source_record_sha256": "3cde781d068088f19a1bfc57aab528d7295053c7a97bed3c8243a568a1f41d48",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6b9aae448d5ed1fcb31d6c59900faf22192e5c17297abda3461b8ec52ce3c629",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 894,
+        "height": 887,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c99c4b544de583782df9"
+}

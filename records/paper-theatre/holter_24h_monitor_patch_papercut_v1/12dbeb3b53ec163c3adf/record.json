@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "holter_24h_monitor_patch_papercut_v1",
+  "title": "24小时动态心电图记录仪与贴片",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "24小时动态心电图记录仪与贴片",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    882,
+    667
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      894,
+      679
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      882,
+      667
+    ],
+    "transparent_ratio": 0.6186,
+    "opaque_ratio": 0.3676,
+    "translucent_ratio": 0.0126,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2279,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "holter_24h_monitor_patch_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      882,
+      667
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0ef65c92c0f567b81e9b7865a5abef706db6612e0c4b3802fc49831b40a947da",
+      "bytes": 276060
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "068e3bca2e6e35830b8c7bfd6521ed11712c18836a4091ae3ba56f2e806166eb",
+      "bytes": 43431
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e40a5ea03d382a2b9c78dadb74765cf5836567e82da7d28d0e48797bfa32707e",
+      "bytes": 552
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c1816502e6d0cc897eb044d6f5b81e19d04defb0a2367b4907396c7557fd8c21",
+      "bytes": 190
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:holter_24h_monitor_patch_papercut_v1@070f28eb48e72142f11a",
+    "source_record_sha256": "81055f4195f2fd4f5fe8b00f7c1ac96db49100cdb167ba685e68f2235f5f0be3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9f268ee6fc6238a6709e300c8faa9a0716454ed71b6f92f2c0a872161d3f0905",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 894,
+        "height": 679,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "12dbeb3b53ec163c3adf"
+}

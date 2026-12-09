@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "carotid_lumen_mild_stenosis_papercut_v1",
+  "title": "颈动脉横断面轻度内膜增厚",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "颈动脉横断面轻度内膜增厚",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "carotid_stenosis_flow_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    822,
+    882
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      834,
+      894
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      822,
+      882
+    ],
+    "transparent_ratio": 0.2526,
+    "opaque_ratio": 0.7416,
+    "translucent_ratio": 0.0051,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 595,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "carotid_lumen_mild_stenosis_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      822,
+      882
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e83c9295d054aa7539b47874ec07469fd1e53decba53ab54c885ef17c5e4b4bd",
+      "bytes": 811460
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7a5a9fdbe3dc2360c9dd6643be8ee8ca1f05277af916eafd74af838ddf77d25f",
+      "bytes": 64200
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "77275dafa9b8569b4c7202dbba30edcfb89ed796f9f2f3f5a6e88d9b0505cbec",
+      "bytes": 658
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "14c33de1eef0199475990831691eb47f72638ae81a7ef59a11061a2b1a60950e",
+      "bytes": 176
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:carotid_lumen_mild_stenosis_papercut_v1@33c99be216c130f621ee",
+    "source_record_sha256": "070f37592c82c151751f8ca2e5e079b6192dae35b0b978bad91045d8e1a921f4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "159c67bde1345917cb7c62303f9086f2559613f85dc8640e9384bf91006b8971",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 834,
+        "height": 894,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d0e9c36cd63578eb7833"
+}

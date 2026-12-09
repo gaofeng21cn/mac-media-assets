@@ -23,10 +23,10 @@ import pack_papercut_asset as packer
 class PapercutCatalogArchitectureTests(unittest.TestCase):
     def test_pack_pair_and_chinese_system_queries(self):
         coverage = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))['summary']
-        self.assertEqual(coverage['total_slots'], 150)
-        self.assertEqual(coverage['covered_slots'], 150)
+        self.assertEqual(coverage['total_slots'], 160)
+        self.assertEqual(coverage['covered_slots'], 160)
         self.assertEqual(coverage['pending_slots'], 0)
-        self.assertEqual(coverage['active_papercut_assets'], 188)
+        self.assertEqual(coverage['active_papercut_assets'], 202)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
         studio = query(ROOT, pack='papercut-studio')
@@ -103,6 +103,8 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
                 'emergency_phone_card_papercut_v1',
                 'gestation_week_20_30_tape_papercut_v1',
                 'psa_pretest_avoidance_shield_papercut_v1',
+                'carotid_stenosis_50_70_triage_map_papercut_v1',
+                'palpitation_four_triggers_triage_map_papercut_v1',
                 'rehab_three_step_staircase_papercut_v1',
             ],
         )

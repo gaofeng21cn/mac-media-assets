@@ -24046,6 +24046,218 @@
       "medium": [
         "cutout"
       ]
+    },
+    "carotid_artery_normal_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "正常颈动脉分叉纵剖面",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "pair_group_id": "carotid_plaque_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "carotid_artery_vulnerable_plaque_papercut_v1": {
+      "category": "pathology",
+      "display_title": "颈动脉分叉易损斑块纵剖面",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "pair_group_id": "carotid_plaque_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "carotid_lumen_mild_stenosis_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "颈动脉横断面轻度内膜增厚",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "pair_group_id": "carotid_stenosis_flow_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "carotid_lumen_severe_stenosis_papercut_v1": {
+      "category": "pathology",
+      "display_title": "颈动脉横断面重度偏心狭窄",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "pair_group_id": "carotid_stenosis_flow_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "vascular_ultrasound_doppler_probe_papercut_v1": {
+      "category": "procedures",
+      "display_title": "血管多普勒超声高频线阵探头",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "carotid_stenosis_50_70_triage_map_papercut_v1": {
+      "category": "triage_maps",
+      "display_title": "颈动脉狭窄三阶梯分诊图板",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "vascular_plaque_myths_vs_statin_shield_papercut_v1": {
+      "category": "care",
+      "display_title": "输液误区对比稳斑护盾双联卡",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "heart_sinus_rhythm_normal_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "正常心脏窦性传导纵剖面",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "pair_group_id": "cardiac_conduction_pvc_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "heart_ectopic_pvc_focus_papercut_v1": {
+      "category": "pathology",
+      "display_title": "心室异位早搏起搏点纵剖面",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "pair_group_id": "cardiac_conduction_pvc_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "ecg_sinus_strip_normal_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "正常窦性心电图纸带",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "pair_group_id": "ecg_rhythm_strip_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "ecg_pvc_strip_ectopic_papercut_v1": {
+      "category": "pathology",
+      "display_title": "室性早搏与代偿间歇心电图纸带",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "pair_group_id": "ecg_rhythm_strip_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "holter_24h_monitor_patch_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "24小时动态心电图记录仪与贴片",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "palpitation_four_triggers_triage_map_papercut_v1": {
+      "category": "triage_maps",
+      "display_title": "心悸四大可逆诱因四象限图板",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "holter_symptom_diary_card_papercut_v1": {
+      "category": "documents",
+      "display_title": "动态心电图症状时间戳记录卡",
+      "style": [
+        "papercut_theatre"
+      ],
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "medium": [
+        "cutout"
+      ]
     }
   },
   "policy": "人工策展的发现层；不改原资产版本，不替代当前镜头审查，不限制新创。"

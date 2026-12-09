@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "carotid_stenosis_50_70_triage_map_papercut_v1",
+  "title": "颈动脉狭窄三阶梯分诊图板",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "颈动脉狭窄三阶梯分诊图板",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    882,
+    581
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      894,
+      593
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      882,
+      581
+    ],
+    "transparent_ratio": 0.349,
+    "opaque_ratio": 0.6447,
+    "translucent_ratio": 0.006,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "carotid_stenosis_50_70_triage_map_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      882,
+      581
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "14c7f0f7e47dd3c506edb95760e77a6002e736fcf64a24ef00df5ebe61f0903b",
+      "bytes": 487382
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "99061f1c3a594f784f642f02b659003339b20a5ded6dba3900cf25460214e5af",
+      "bytes": 53894
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "538ff548f20cb9d55380bf54c789555614e34fc3fe65b9c923013e2ee43903f1",
+      "bytes": 556
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "11b9023d4646cbc79ca78d6adc83502dd7f1c3bc5bfe0628d54e9628996c1a81",
+      "bytes": 192
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:carotid_stenosis_50_70_triage_map_papercut_v1@9bd4a1868d62697b1590",
+    "source_record_sha256": "c029dd7036194da0967567cb2b7c4a996518224f0199f11869fdfe69299d99a4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b07100208711e501daca6d3cf3b89266449e7334a75612e9931cc79c56c27207",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 894,
+        "height": 593,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f73508e0cde19654078e"
+}

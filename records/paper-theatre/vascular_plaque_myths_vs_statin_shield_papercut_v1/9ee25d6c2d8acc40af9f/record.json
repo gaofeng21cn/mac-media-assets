@@ -1,0 +1,137 @@
+{
+  "schema": "animation_element/v1",
+  "id": "vascular_plaque_myths_vs_statin_shield_papercut_v1",
+  "title": "输液误区对比稳斑护盾双联卡",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "输液误区对比稳斑护盾双联卡",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    882,
+    573
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      894,
+      585
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      882,
+      573
+    ],
+    "transparent_ratio": 0.0708,
+    "opaque_ratio": 0.9212,
+    "translucent_ratio": 0.0058,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1674,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "vascular_plaque_myths_vs_statin_shield_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      882,
+      573
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7cf1360bec7f58606a432786ada44a19b0aeb5c15bad2e4557589ef94fbea3ca",
+      "bytes": 668378
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "90d21c2bec9402cb024cd3ce248857d5b10359231fd673a775d479b803fb1de6",
+      "bytes": 59862
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "938491a3e2d3bc4ef2c81a24794e2809be79bd80c11b159814ac8d0966273985",
+      "bytes": 566
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "161e2443a3b842f48c9cb7c029ee4423749142e4b7831e8afdbb14395e7e8b9a",
+      "bytes": 176
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:vascular_plaque_myths_vs_statin_shield_papercut_v1@1a2a3a2f5ee6fd98a1a4",
+    "source_record_sha256": "d96ad3d1cea9df2a4aae297fb3d857acaf9befe49adbdb3e0879ca0af8a6b4e0",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ce4380a1205f0168d50e3b4f205ce8741cc07c9cfc6d3bdb686179aa1defd90d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 894,
+        "height": 585,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9ee25d6c2d8acc40af9f"
+}
