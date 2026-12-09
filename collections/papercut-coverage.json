@@ -559,6 +559,26 @@
           "current_asset_ids": [
             "paper:eye_drop_punctal_occlusion_papercut_v1@10d65712ebb34464435d"
           ]
+        },
+        {
+          "id": "vascular_plaque_myths_vs_statin_shield",
+          "title": "输液误区对比稳斑护盾双联卡",
+          "priority": "P0",
+          "wave": "N14",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular"
+          ],
+          "target_source_ids": [
+            "vascular_plaque_myths_vs_statin_shield_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "vascular_plaque_myths_vs_statin_shield_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:vascular_plaque_myths_vs_statin_shield_papercut_v1@9ee25d6c2d8acc40af9f"
+          ]
         }
       ]
     },
@@ -1014,6 +1034,46 @@
           ],
           "current_asset_ids": [
             "paper:tonometer_slit_lamp_papercut_v1@8047b003c6c4b58b6c7c"
+          ]
+        },
+        {
+          "id": "vascular_ultrasound_doppler_probe",
+          "title": "血管多普勒超声高频线阵探头",
+          "priority": "P0",
+          "wave": "N14",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular"
+          ],
+          "target_source_ids": [
+            "vascular_ultrasound_doppler_probe_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "vascular_ultrasound_doppler_probe_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:vascular_ultrasound_doppler_probe_papercut_v1@c99c4b544de583782df9"
+          ]
+        },
+        {
+          "id": "holter_24h_monitor_patch",
+          "title": "24小时动态心电图记录仪与贴片",
+          "priority": "P0",
+          "wave": "N14",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular"
+          ],
+          "target_source_ids": [
+            "holter_24h_monitor_patch_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "holter_24h_monitor_patch_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:holter_24h_monitor_patch_papercut_v1@12dbeb3b53ec163c3adf"
           ]
         }
       ]
@@ -1603,6 +1663,26 @@
           ],
           "current_asset_ids": [
             "paper:wedge_elevation_pillow_papercut_v1@b588fbaae063fccd89f9"
+          ]
+        },
+        {
+          "id": "holter_symptom_diary_card",
+          "title": "动态心电图症状时间戳记录卡",
+          "priority": "P0",
+          "wave": "N14",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular"
+          ],
+          "target_source_ids": [
+            "holter_symptom_diary_card_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "holter_symptom_diary_card_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:holter_symptom_diary_card_papercut_v1@ff5a323337bbce21958c"
           ]
         }
       ]
@@ -2730,6 +2810,98 @@
             "paper:eye_retina_pvd_intact_papercut_v1@3191902bab14323994a9",
             "paper:eye_retina_tear_detachment_papercut_v1@f9d60b9626336b5d208c"
           ]
+        },
+        {
+          "id": "carotid_plaque_pair",
+          "title": "正常颈动脉分叉纵剖面 / 颈动脉分叉易损斑块纵剖面",
+          "priority": "P0",
+          "wave": "N14",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular"
+          ],
+          "target_source_ids": [
+            "carotid_artery_normal_papercut_v1",
+            "carotid_artery_vulnerable_plaque_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "carotid_artery_normal_papercut_v1",
+            "carotid_artery_vulnerable_plaque_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:carotid_artery_normal_papercut_v1@60eabd00e491dd39f4a8",
+            "paper:carotid_artery_vulnerable_plaque_papercut_v1@6ab2231e9c49e36427b4"
+          ]
+        },
+        {
+          "id": "carotid_stenosis_flow_pair",
+          "title": "颈动脉横断面轻度内膜增厚 / 颈动脉横断面重度偏心狭窄",
+          "priority": "P0",
+          "wave": "N14",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "cardiovascular"
+          ],
+          "target_source_ids": [
+            "carotid_lumen_mild_stenosis_papercut_v1",
+            "carotid_lumen_severe_stenosis_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "carotid_lumen_mild_stenosis_papercut_v1",
+            "carotid_lumen_severe_stenosis_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:carotid_lumen_mild_stenosis_papercut_v1@d0e9c36cd63578eb7833",
+            "paper:carotid_lumen_severe_stenosis_papercut_v1@31369d9410234b3245de"
+          ]
+        },
+        {
+          "id": "cardiac_conduction_pvc_pair",
+          "title": "正常心脏窦性传导纵剖面 / 心室异位早搏起搏点纵剖面",
+          "priority": "P0",
+          "wave": "N14",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular"
+          ],
+          "target_source_ids": [
+            "heart_sinus_rhythm_normal_papercut_v1",
+            "heart_ectopic_pvc_focus_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "heart_sinus_rhythm_normal_papercut_v1",
+            "heart_ectopic_pvc_focus_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:heart_sinus_rhythm_normal_papercut_v1@b273e0b64969779bd66e",
+            "paper:heart_ectopic_pvc_focus_papercut_v1@241e59b2a53e94f5caf9"
+          ]
+        },
+        {
+          "id": "ecg_rhythm_strip_pair",
+          "title": "正常窦性心电图纸带 / 室性早搏与代偿间歇心电图纸带",
+          "priority": "P0",
+          "wave": "N14",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular"
+          ],
+          "target_source_ids": [
+            "ecg_sinus_strip_normal_papercut_v1",
+            "ecg_pvc_strip_ectopic_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "ecg_sinus_strip_normal_papercut_v1",
+            "ecg_pvc_strip_ectopic_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:ecg_sinus_strip_normal_papercut_v1@709d2d0ad0bdd3ae7187",
+            "paper:ecg_pvc_strip_ectopic_papercut_v1@36c2e4110055a66fb8ee"
+          ]
         }
       ]
     },
@@ -3250,29 +3422,69 @@
           "current_asset_ids": [
             "paper:rehab_three_step_staircase_papercut_v1@8736f91b1cf6a9478f8b"
           ]
+        },
+        {
+          "id": "carotid_stenosis_50_70_triage_map",
+          "title": "颈动脉狭窄三阶梯分诊图板",
+          "priority": "P0",
+          "wave": "N14",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "cardiovascular"
+          ],
+          "target_source_ids": [
+            "carotid_stenosis_50_70_triage_map_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "carotid_stenosis_50_70_triage_map_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:carotid_stenosis_50_70_triage_map_papercut_v1@f73508e0cde19654078e"
+          ]
+        },
+        {
+          "id": "palpitation_four_triggers_triage_map",
+          "title": "心悸四大可逆诱因四象限图板",
+          "priority": "P0",
+          "wave": "N14",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "cardiovascular"
+          ],
+          "target_source_ids": [
+            "palpitation_four_triggers_triage_map_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "palpitation_four_triggers_triage_map_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:palpitation_four_triggers_triage_map_papercut_v1@2846347cc584e120093a"
+          ]
         }
       ]
     }
   },
   "summary": {
-    "total_slots": 150,
-    "covered_slots": 150,
+    "total_slots": 160,
+    "covered_slots": 160,
     "pending_slots": 0,
-    "active_papercut_assets": 188,
+    "active_papercut_assets": 202,
     "by_group": {
       "care_props": {
-        "total_slots": 25,
-        "covered_slots": 25,
+        "total_slots": 26,
+        "covered_slots": 26,
         "pending_slots": 0
       },
       "monitoring_devices": {
-        "total_slots": 22,
-        "covered_slots": 22,
+        "total_slots": 24,
+        "covered_slots": 24,
         "pending_slots": 0
       },
       "lifestyle_and_documents": {
-        "total_slots": 28,
-        "covered_slots": 28,
+        "total_slots": 29,
+        "covered_slots": 29,
         "pending_slots": 0
       },
       "public_puppet_rigs": {
@@ -3281,8 +3493,8 @@
         "pending_slots": 0
       },
       "paired_organ_pathology": {
-        "total_slots": 38,
-        "covered_slots": 38,
+        "total_slots": 42,
+        "covered_slots": 42,
         "pending_slots": 0
       },
       "mechanism_micro_symbols": {
@@ -3291,8 +3503,8 @@
         "pending_slots": 0
       },
       "triage_and_emergency_maps": {
-        "total_slots": 7,
-        "covered_slots": 7,
+        "total_slots": 9,
+        "covered_slots": 9,
         "pending_slots": 0
       }
     }

@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "carotid_lumen_severe_stenosis_papercut_v1",
+  "title": "颈动脉横断面重度偏心狭窄",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "颈动脉横断面重度偏心狭窄",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "carotid_stenosis_flow_pair",
+    "state_role": "pathology",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    822,
+    882
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      834,
+      894
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      822,
+      882
+    ],
+    "transparent_ratio": 0.2526,
+    "opaque_ratio": 0.7416,
+    "translucent_ratio": 0.0051,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 595,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "carotid_lumen_severe_stenosis_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      822,
+      882
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9dc6ef480d1658e0a079ca12d3722151516ff0ee252618920604b7b47eaf0f8c",
+      "bytes": 819218
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "bdf444fb27dbf858faac5534867564af6d7723a081ab77f43755f046821132f0",
+      "bytes": 75633
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "cd35792350b7bdeb13504593fb6f2cd90e4702298c0a3b96b152a5171715d7ad",
+      "bytes": 660
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c22eaae5ba848a970c8b1c9918d53e8d03018daffca4e9b007a08fc9d7e5748e",
+      "bytes": 188
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:carotid_lumen_severe_stenosis_papercut_v1@38bc3b9302f6328cfea4",
+    "source_record_sha256": "0ce4020c5456234c9f7ab9d4fa26feadf2805ccc4d64262788f369bf72eed322",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fcd87a5d3195e6f80d77201149100fd1b5dd8e57fa9a079edf32f916bb49e4df",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 834,
+        "height": 894,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "31369d9410234b3245de"
+}

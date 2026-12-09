@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "heart_ectopic_pvc_focus_papercut_v1",
+  "title": "心室异位早搏起搏点纵剖面",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "心室异位早搏起搏点纵剖面",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "cardiac_conduction_pvc_pair",
+    "state_role": "pathology",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    726,
+    882
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      738,
+      894
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      726,
+      882
+    ],
+    "transparent_ratio": 0.3688,
+    "opaque_ratio": 0.622,
+    "translucent_ratio": 0.0083,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "heart_ectopic_pvc_focus_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      726,
+      882
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d0e95dfc237a522a0adda524f3a54ca1a7b5703908d4821004dbd4590a576404",
+      "bytes": 658844
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "aaea0ef9f4923e246a8fc1b538fe45780b052c76567932e640a1df748f7c5aaf",
+      "bytes": 69160
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6ebe1f5847bf0e89fdc9eceaae4ef86ca901dc10d87716c8b0d109cb395ee173",
+      "bytes": 652
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "736825f4f4a13b1e232123fc2a5fa9294cc973a20a46bedfc2e7ad7ab52df74f",
+      "bytes": 176
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:heart_ectopic_pvc_focus_papercut_v1@61763fdfde051f2e2c7c",
+    "source_record_sha256": "f98df25a9b6f401e0723fc07a6640abc3e5d15d05063fe6c24f63a6a7d08b3f3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "21b71f398d0707900296dd2ebc77f12ed8fa7522801c75ad19e7595554177c51",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 738,
+        "height": 894,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "241e59b2a53e94f5caf9"
+}

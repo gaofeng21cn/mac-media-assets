@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "carotid_artery_normal_papercut_v1",
+  "title": "正常颈动脉分叉纵剖面",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "正常颈动脉分叉纵剖面",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "carotid_plaque_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    506,
+    882
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      518,
+      894
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      506,
+      882
+    ],
+    "transparent_ratio": 0.536,
+    "opaque_ratio": 0.4548,
+    "translucent_ratio": 0.0083,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "carotid_artery_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      506,
+      882
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fa42a5002b0a57ac328a70a3de1cc338671bf657e1d38f834bbc524ca6e48419",
+      "bytes": 293806
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2ddc4dde4dcad865398db24c0f93d906321eaa5e70b1bc32f7b0cad51c63fe27",
+      "bytes": 47244
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "15e92486456f9c82b6e335bf68d79da19abb66467154a9d119348752505e6112",
+      "bytes": 642
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d1f99c377b96b05e8ac4ce51603746daa016982fd66ddde9967771d7885e8ddc",
+      "bytes": 188
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:carotid_artery_normal_papercut_v1@89d0648480f3494b3863",
+    "source_record_sha256": "5dc52533539d76cbedcf21296f01174d52a171d184bc8d8fd27a8f8d03111f4d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "bb73cf8a007dc22cff2c67823a0823e9eaa14c0091b9dda3ad55c7267a1a697c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 518,
+        "height": 894,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "60eabd00e491dd39f4a8"
+}

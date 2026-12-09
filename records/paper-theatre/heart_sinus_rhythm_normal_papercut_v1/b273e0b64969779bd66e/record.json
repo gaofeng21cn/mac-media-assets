@@ -1,0 +1,143 @@
+{
+  "schema": "animation_element/v1",
+  "id": "heart_sinus_rhythm_normal_papercut_v1",
+  "title": "正常心脏窦性传导纵剖面",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "正常心脏窦性传导纵剖面",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "cardiac_conduction_pvc_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    726,
+    882
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      738,
+      894
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      726,
+      882
+    ],
+    "transparent_ratio": 0.3688,
+    "opaque_ratio": 0.622,
+    "translucent_ratio": 0.0083,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "heart_sinus_rhythm_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      726,
+      882
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "520583e4af1121282d7173b916125a60c782666ce5f19f1d6455645c9370296c",
+      "bytes": 658338
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "80d66c3e6eb026176d7473809611ee7f66cbb1b9dddb368da59a9c507466331c",
+      "bytes": 68028
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7a747c804e12261fe146926ce55ae9dc99b6f29fdfffdb864652ca8014393185",
+      "bytes": 654
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d2dc63b1bc5c167fb61db95534047d0763756e6b92ed2b5d402c411c81805ee1",
+      "bytes": 203
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:heart_sinus_rhythm_normal_papercut_v1@6a243422fa6d8ed1c491",
+    "source_record_sha256": "c3b71684422a608db03b80ebb9efa5c09e770b92727784f30d08ac8359fe302f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "912ee5d89d2c61943411324cdae2bfa342d46e641489af9ab0943771b83839a3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 738,
+        "height": 894,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b273e0b64969779bd66e"
+}

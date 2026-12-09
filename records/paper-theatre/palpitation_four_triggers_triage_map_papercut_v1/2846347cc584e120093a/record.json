@@ -1,0 +1,137 @@
+{
+  "schema": "animation_element/v1",
+  "id": "palpitation_four_triggers_triage_map_papercut_v1",
+  "title": "心悸四大可逆诱因四象限图板",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "心悸四大可逆诱因四象限图板",
+    "style": [
+      "papercut_theatre"
+    ],
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    882,
+    870
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      894,
+      882
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      882,
+      870
+    ],
+    "transparent_ratio": 0.2561,
+    "opaque_ratio": 0.7387,
+    "translucent_ratio": 0.0048,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 47,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "palpitation_four_triggers_triage_map_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      882,
+      870
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "6db2a3d9c6cb14450b6bb6c7c904d1a57bd2784f9228cb1bcdf30d5d6fd7519f",
+      "bytes": 830922
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c2f30766d7352cbd64fc0fe3bdaa89f6a9159168811476414f16904cdbd4dd1a",
+      "bytes": 69407
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5ec914b5cc1dc946426d5ce323e4b5633113d578c2dc65c28a5730c71cc92815",
+      "bytes": 562
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7364859e4b8ddca5b6f3f46c43cb1c5a02bc24cf5e3b7f36ad09ba9a297e6bfe",
+      "bytes": 188
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:palpitation_four_triggers_triage_map_papercut_v1@ea3766676ba3e0a971c6",
+    "source_record_sha256": "bca05499d060bfcb597675727cba33492d5988bd7025fb7f4d4f0577d5499581",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ac258ead7a4140febbd5d3527a6c53b1614311861f94b7168f942ff82a92c295",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 894,
+        "height": 882,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2846347cc584e120093a"
+}
