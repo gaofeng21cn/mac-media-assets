@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "heart_pfo_septum_flap_papercut_v1",
+  "title": "房间隔卵圆孔未闭单向活瓣微缝立体剪纸剖面",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "房间隔卵圆孔未闭单向活瓣微缝立体剪纸剖面",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    840,
+    770
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      852,
+      782
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      840,
+      770
+    ],
+    "transparent_ratio": 0.2815,
+    "opaque_ratio": 0.7106,
+    "translucent_ratio": 0.0078,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 966,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "展示左右心房间隔斜行双层活瓣微缝，用于成人卵圆孔未闭（PFO）生理残留与封堵边界科普。",
+  "asset": {
+    "asset_id": "heart_pfo_septum_flap_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      840,
+      770
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "33cce50a6a72e6ebd2f9601fc05559c3f367bcbc963e9ab45b5985d9307d15a9",
+      "bytes": 612198
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "863feac6f7cb54c7e85d6ca4c6813ad653f6815303529b9f2d2e4da676333440",
+      "bytes": 76935
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "bec9f72382491bef8a59a82d1d27dabb3bd8f8f973dce6e97fc0780980994200",
+      "bytes": 548
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "eddf28d8c7008a49dc4c6db6f2a3b24617a9afaafd048463ef91d02e4f21cc59",
+      "bytes": 553
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:heart_pfo_septum_flap_papercut_v1@e9bb9d2a80fb010a1728",
+    "source_record_sha256": "a85e1506467fd53d1b48ebb2979bea920971410c972f5bd0d714d86ae7da87bb",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d31abb2150af938ef782f044e6fd74f331b85c4f32a8e8dce9a0977f70915478",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 852,
+        "height": 782,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e9cda1d1451eb50dc703"
+}

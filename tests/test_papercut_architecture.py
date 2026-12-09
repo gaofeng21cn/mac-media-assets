@@ -26,7 +26,7 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         self.assertEqual(coverage['total_slots'], 160)
         self.assertEqual(coverage['covered_slots'], 160)
         self.assertEqual(coverage['pending_slots'], 0)
-        self.assertEqual(coverage['active_papercut_assets'], 202)
+        self.assertEqual(coverage['active_papercut_assets'], 218)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
         studio = query(ROOT, pack='papercut-studio')
@@ -235,6 +235,34 @@ class PapercutPackAndVerifyTests(unittest.TestCase):
         d.rounded_rectangle([70, 60, 250, 260], radius=22, fill=(*color, 255), outline=(252, 247, 234, 255), width=6)
         im.save(path)
         return path
+
+    def test_pack_reviewed_cutout_preserves_canvas_and_rgba(self):
+        source = self.base / "reviewed.png"
+        original = Image.new("RGBA", (128, 96), (12, 34, 56, 0))
+        original.paste((24, 85, 73, 255), (17, 9, 108, 74))
+        original.save(source)
+
+        packed = packer.register_packed_asset(
+            self.repo,
+            {
+                "id": "demo_box_papercut_v1",
+                "title": "测试松绿药盒",
+                "source": source.name,
+                "source_is_clean": True,
+                "trim_px": 0,
+                "pad": 0,
+                "target_max_side": None,
+                "discovery": {"category": "care", "display_title": "测试松绿药盒"},
+            },
+            self.base,
+        )
+
+        record = json.loads((self.repo / packed["record"]).read_text(encoding="utf-8"))
+        self.assertEqual(record["content_bounds"], [17, 9, 108, 74])
+        payload = self.repo / "payloads/paper-theatre/demo_box_papercut_v1" / packed["revision"] / record["entry"]
+        with Image.open(payload) as output:
+            self.assertEqual(output.size, original.size)
+            self.assertEqual(output.convert("RGBA").tobytes(), original.tobytes())
 
     def test_papercut_profile_export_contains_the_registered_runtime_payload(self):
         from materialize_package import export

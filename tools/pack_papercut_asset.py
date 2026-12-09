@@ -1065,8 +1065,10 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> d
             staged_files[rel_path] = local_file
             return desc
 
-        def add_png_as_webp(rel_png: str, im: Image.Image, role: str = "payload") -> tuple[dict[str, Any], dict[str, Any]]:
-            im_clean = clamp_stray_alpha(im)
+        def add_png_as_webp(
+            rel_png: str, im: Image.Image, role: str = "payload", *, preserve_pixels: bool = False
+        ) -> tuple[dict[str, Any], dict[str, Any]]:
+            im_clean = im if preserve_pixels else clamp_stray_alpha(im)
             png_file = stage_dir / rel_png
             png_file.parent.mkdir(parents=True, exist_ok=True)
             im_clean.save(png_file, optimize=True)
@@ -1094,18 +1096,26 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> d
             src_raw = Path(item["source"])
             if not src_raw.is_absolute():
                 src_raw = (base_dir / src_raw).resolve()
-            norm_sq = tuple(item["normalize_square"]) if item.get("normalize_square") else None
-            cutout = extract_clean_cutout(
-                src_raw,
-                trim_px=int(item.get("trim_px", 1)),
-                pad=int(item.get("pad", 12)),
-                keep_all_components=bool(item.get("keep_all_components", False)),
-                min_area=int(item.get("min_area", 600)),
-                clear_interior_magenta=bool(item.get("clear_interior_magenta", True)),
-                target_max_side=item.get("target_max_side", 860),
-                normalize_square=norm_sq,  # type: ignore[arg-type]
+            source_is_clean = item.get("source_is_clean") is True
+            if source_is_clean:
+                # Preserve the reviewed RGBA canvas, including transparent margins.
+                with Image.open(src_raw) as source_image:
+                    cutout = source_image.convert("RGBA")
+            else:
+                norm_sq = tuple(item["normalize_square"]) if item.get("normalize_square") else None
+                cutout = extract_clean_cutout(
+                    src_raw,
+                    trim_px=int(item.get("trim_px", 1)),
+                    pad=int(item.get("pad", 12)),
+                    keep_all_components=bool(item.get("keep_all_components", False)),
+                    min_area=int(item.get("min_area", 600)),
+                    clear_interior_magenta=bool(item.get("clear_interior_magenta", True)),
+                    target_max_side=item.get("target_max_side", 860),
+                    normalize_square=norm_sq,  # type: ignore[arg-type]
+                )
+            payload_desc, alpha_meta = add_png_as_webp(
+                "files/payload.png", cutout, preserve_pixels=source_is_clean
             )
-            payload_desc, alpha_meta = add_png_as_webp("files/payload.png", cutout, "payload")
             entry_rel = payload_desc["path"]
             content_bounds = alpha_meta["visible_bbox_alpha_ge_25"]
             three_bg_file = stage_dir / "samples/three-backgrounds.jpg"

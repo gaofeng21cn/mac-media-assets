@@ -24258,6 +24258,254 @@
       "medium": [
         "cutout"
       ]
+    },
+    "heart_mitral_valve_closed_normal_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "正常四腔心收缩期瓣膜严密闭合立体剪纸剖面",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "pair_group_id": "mitral_regurgitation_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "heart_mitral_valve_regurgitation_papercut_v1": {
+      "category": "pathology",
+      "display_title": "二尖瓣关闭不全反流射流与左房扩大立体剪纸剖面",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "pair_group_id": "mitral_regurgitation_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "heart_pfo_septum_flap_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "房间隔卵圆孔未闭单向活瓣微缝立体剪纸剖面",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "heart_lvh_thick_wall_bnp_papercut_v1": {
+      "category": "pathology",
+      "display_title": "左心室向心性室壁肥厚与张力波纹环立体剪纸横断面",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "larynx_epiglottis_open_normal_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "咽喉矢状纵剖面正常薄片会厌与通畅声门立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "ent_eye_dental",
+        "respiratory_allergy"
+      ],
+      "pair_group_id": "acute_epiglottitis_airway_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "larynx_epiglottis_swollen_emergency_papercut_v1": {
+      "category": "pathology",
+      "display_title": "急性会厌炎樱桃红球状水肿封堵喉口急症立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental",
+        "respiratory_allergy"
+      ],
+      "pair_group_id": "acute_epiglottitis_airway_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "paranasal_sinus_purulent_level_papercut_v1": {
+      "category": "pathology",
+      "display_title": "额窦与上颌窦黏膜闭塞伴脓液平面冠状立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental",
+        "respiratory_allergy"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "tonsil_crypt_stones_papercut_v1": {
+      "category": "pathology",
+      "display_title": "双侧腭扁桃体隐窝与扁桃体结石颗粒立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "wrist_carpal_tunnel_normal_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "手腕腕管横韧带与正中神经支配三指半通畅立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "ortho_rheum"
+      ],
+      "pair_group_id": "carpal_tunnel_median_nerve_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "wrist_carpal_tunnel_compressed_papercut_v1": {
+      "category": "pathology",
+      "display_title": "腕管综合征正中神经受压伴拇食中三指半麻木立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "ortho_rheum"
+      ],
+      "pair_group_id": "carpal_tunnel_median_nerve_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "peripheral_nerve_myelin_demyelinated_papercut_v1": {
+      "category": "pathology",
+      "display_title": "周围神经节段性髓鞘保护层受损剥脱微距立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "endocrine_metabolic"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "emg_nerve_conduction_electrode_papercut_v1": {
+      "category": "procedures",
+      "display_title": "肌电图与神经传导表面贴片电极及探测手柄立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "ortho_rheum"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "wisdom_tooth_erupted_normal_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "下颌后牙区第二与第三磨牙正位健康萌出立体剪纸剖面",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "pair_group_id": "mandibular_wisdom_tooth_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "wisdom_tooth_horizontal_impacted_papercut_v1": {
+      "category": "pathology",
+      "display_title": "下颌水平阻生智齿顶蚀邻牙牙根伴冠周盲袋红肿立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "pair_group_id": "mandibular_wisdom_tooth_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "oral_mucosa_aphthous_ulcer_shield_papercut_v1": {
+      "category": "pathology",
+      "display_title": "口腔黏膜复发性阿弗他溃疡与温和凝胶保护贴立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "tmj_condyle_disc_click_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "颞下颌关节髁突与前移位软骨关节盘侧面立体剪纸剖面",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental",
+        "ortho_rheum"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
     }
   },
   "policy": "人工策展的发现层；不改原资产版本，不替代当前镜头审查，不限制新创。"
