@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "larynx_epiglottis_swollen_emergency_papercut_v1",
+  "title": "急性会厌炎樱桃红球状水肿封堵喉口急症立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "急性会厌炎樱桃红球状水肿封堵喉口急症立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "respiratory_allergy"
+    ],
+    "pair_group_id": "acute_epiglottitis_airway_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    718,
+    837
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      730,
+      849
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      718,
+      837
+    ],
+    "transparent_ratio": 0.4194,
+    "opaque_ratio": 0.573,
+    "translucent_ratio": 0.0076,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 877,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 larynx_epiglottis_open_normal_papercut_v1 构成 1:1 外轮廓对齐病理对（Alpha IoU 1.0），用于急性会厌炎封喉窒息急症红旗科普。",
+  "asset": {
+    "asset_id": "larynx_epiglottis_swollen_emergency_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      718,
+      837
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7ee8eb38983995814bcda45dc169a0bb5eca9092af93ec4ff7b7a7c4d289e35e",
+      "bytes": 481112
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6e9fb67da531da82bbdf7600a2f6879baae8d4c025dcb68a8b85ac58a2ae9c1f",
+      "bytes": 67759
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "109ceef6fd45155a27a6daafabcf6d8ee2a3498628868e7e48b30822b076798f",
+      "bytes": 561
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d025320a3c1eb49561d9a056722102c96baf6f958e78f20148084f6fe6782aae",
+      "bytes": 593
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:larynx_epiglottis_swollen_emergency_papercut_v1@e760bf3d9d02c1f04f86",
+    "source_record_sha256": "0df8b562bfef0b87cebf1c74421ca65bc3b97c5c246c8aadc3c0e1169ecfaee5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1e0c28b3fe76bd05da3c8b3f4cf4de491e1889d916c04870442fe46164dbcd73",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 730,
+        "height": 849,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "92631bf2fe1263cc614a"
+}

@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "tonsil_crypt_stones_papercut_v1",
+  "title": "双侧腭扁桃体隐窝与扁桃体结石颗粒立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "双侧腭扁桃体隐窝与扁桃体结石颗粒立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    747,
+    839
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      759,
+      851
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      747,
+      839
+    ],
+    "transparent_ratio": 0.2461,
+    "opaque_ratio": 0.7471,
+    "translucent_ratio": 0.0068,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "展示腭扁桃体隐窝凹坑与钙化结石颗粒，用于扁桃体结石口臭护理与扁桃体切除指征科普。",
+  "asset": {
+    "asset_id": "tonsil_crypt_stones_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      747,
+      839
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f57b5a97d6ddd83e3a56b67b59370d97949244bd5a8bd0c4c13365c656b20b5f",
+      "bytes": 578872
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c40bbcb6087cb84c926ef8cd05e5cb5ef9ed1cb828fe01653f758370401ad315",
+      "bytes": 68140
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b9119d48c71dfa30cb241f5550aba253b499deaf3f53eb81591b75aa84a6638e",
+      "bytes": 544
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3be4881d652c90e7f5d026617b94867dd8d57c6c30e5db70f1af35d95385b39e",
+      "bytes": 550
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:tonsil_crypt_stones_papercut_v1@3e4fe890835d88a8c931",
+    "source_record_sha256": "391b8b1eca1bd9aeb4adfa6170c142d310151eee9dd29a0aa55a30671dbbace4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5c95cfa62e7cdbb4571e5e2b855479f7dc69694918e1561a16f3e727cc86559f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 759,
+        "height": 851,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "07b04b7c89c03a37608d"
+}

@@ -1,0 +1,142 @@
+{
+  "schema": "animation_element/v1",
+  "id": "tmj_condyle_disc_click_papercut_v1",
+  "title": "颞下颌关节髁突与前移位软骨关节盘侧面立体剪纸剖面",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "颞下颌关节髁突与前移位软骨关节盘侧面立体剪纸剖面",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "ortho_rheum"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    788,
+    754
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      800,
+      766
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      788,
+      754
+    ],
+    "transparent_ratio": 0.3168,
+    "opaque_ratio": 0.6742,
+    "translucent_ratio": 0.009,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 866,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "展示下颌骨髁突、关节窝与前移位双凹软骨关节盘，用于颞下颌关节紊乱弹响卡锁与保守养护科普。",
+  "asset": {
+    "asset_id": "tmj_condyle_disc_click_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      788,
+      754
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b9382e435a7f1d17db184c7b61787878907ca9e7d9097cbc235326e178ced222",
+      "bytes": 501824
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "05b94323fd6e6c4e3821fbf0aa4dc7a279c3f36285f684f70692076c889b2e5e",
+      "bytes": 81053
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f4416e7c4e19e73783eaa470f937bcdb74456f4ce1e2c999236c27a61140c130",
+      "bytes": 548
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d6017835f99d208a659a5be038f6fcf290e3b3d76dbbe23c76f0718b9e01138c",
+      "bytes": 574
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:tmj_condyle_disc_click_papercut_v1@d40cb90aa5b26b6ebf55",
+    "source_record_sha256": "e811c97a9371b3982605c01844764836aece71a239bf359df0a29bcb9da43c59",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e03800c5ef0cd3235512157c49aaeee82d328f3769cb5939a91683702b7fe438",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 800,
+        "height": 766,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "035c388a8b1e92bc6617"
+}
