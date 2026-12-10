@@ -1,0 +1,134 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hydrocolloid_silicone_scar_strip_papercut_v1",
+  "title": "水胶体湿性敷料与硅酮防疤贴护理组立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures",
+    "dermatology",
+    "ortho_rheum"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "水胶体湿性敷料与硅酮防疤贴护理组立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "ortho_rheum"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    686
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      698
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      686
+    ],
+    "transparent_ratio": 0.292,
+    "opaque_ratio": 0.7014,
+    "translucent_ratio": 0.006,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2456,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "无品牌湿性愈合敷料与硅酮凝胶防疤贴道具，用于浅表伤口与烧烫伤愈后抗瘢痕科普。",
+  "asset": {
+    "asset_id": "hydrocolloid_silicone_scar_strip_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      686
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7107b329173d0925408c54bbb85bdc46475b516dd28c0d4f397f0b0d4b2192a0",
+      "bytes": 481940
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "cda123931b30c364902c58f1b8f445d9bae4831988ae3df580e4ac5bb6607133",
+      "bytes": 52574
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8e71f3a0965d5ca05ae1e66acac2c7dae6d3c5bc983d82580ec402ef921b7734",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hydrocolloid_silicone_scar_strip_papercut_v1@c9939c6b279fe94c18f7",
+    "source_record_sha256": "2cb8bd04b6bc42d63af4afaf9861c84a8d3c9a5701aa102e0f5977c6ad8abeb1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8f979d2d74212d9505dad22c6e99c91502647b057b65189053c14969e0a8cf98",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 698,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a09e201b1dd6256f1d1b"
+}

@@ -26,7 +26,7 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         self.assertEqual(coverage['total_slots'], 160)
         self.assertEqual(coverage['covered_slots'], 160)
         self.assertEqual(coverage['pending_slots'], 0)
-        self.assertEqual(coverage['active_papercut_assets'], 234)
+        self.assertEqual(coverage['active_papercut_assets'], 250)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
         studio = query(ROOT, pack='papercut-studio')
@@ -232,7 +232,7 @@ class PapercutPackAndVerifyTests(unittest.TestCase):
     def _make_magenta_cardstock(self, path: Path, color=(24, 85, 73)) -> Path:
         im = Image.new("RGBA", (320, 320), (255, 0, 255, 255))
         d = ImageDraw.Draw(im)
-        d.rounded_rectangle([70, 60, 250, 260], radius=22, fill=(*color, 255), outline=(252, 247, 234, 255), width=6)
+        d.rounded_rectangle([70, 60, 250, 260], radius=22, fill=(*color, 255), outline=(252, 247, 250, 255), width=6)
         im.save(path)
         return path
 

@@ -24752,6 +24752,254 @@
       "medium": [
         "cutout"
       ]
+    },
+    "dermatome_skin_clear_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "正常单侧皮节皮肤横切面立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "dermatology",
+        "neuro_sleep_mental"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "pair_group_id": "dermatome_zoster_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "dermatome_skin_zoster_vesicles_papercut_v1": {
+      "category": "pathology",
+      "display_title": "带状疱疹簇集水疱沿皮节分布横切面立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology",
+        "neuro_sleep_mental"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "pair_group_id": "dermatome_zoster_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "skin_burn_superficial_red_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "浅度烧烫伤表皮发红完整立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "dermatology",
+        "ortho_rheum"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "pair_group_id": "skin_burn_depth_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "skin_burn_deep_blister_papercut_v1": {
+      "category": "pathology",
+      "display_title": "二度烧烫伤表皮真皮分离起水疱立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology",
+        "ortho_rheum"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "pair_group_id": "skin_burn_depth_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "hair_follicle_terminal_thick_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "健康粗壮终毛毛囊与毛乳头剖面立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "pair_group_id": "hair_follicle_miniaturization_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "hair_follicle_miniaturized_thin_papercut_v1": {
+      "category": "pathology",
+      "display_title": "雄激素性脱发毛囊微小化与细软毳毛剖面立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "pair_group_id": "hair_follicle_miniaturization_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "liver_bile_duct_clear_flow_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "肝脏与胆管通畅胆汁排泄剖面立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "pair_group_id": "liver_bile_duct_pair",
+      "state_role": "normal",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "liver_bile_duct_cholestasis_blocked_papercut_v1": {
+      "category": "pathology",
+      "display_title": "胆管梗阻胆汁淤积与肝细胞受损剖面立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "pair_group_id": "liver_bile_duct_pair",
+      "state_role": "pathology",
+      "medium": [
+        "cutout"
+      ]
+    },
+    "vzv_dorsal_root_ganglion_papercut_v1": {
+      "category": "pathology",
+      "display_title": "脊髓背根神经节水痘带状疱疹病毒再激活立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "dermatology"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "rzv_vaccine_two_dose_card_papercut_v1": {
+      "category": "procedures",
+      "display_title": "重组带状疱疹疫苗两剂免疫接种卡与注射器立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology",
+        "neuro_sleep_mental"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "cool_water_faucet_burn_rinse_papercut_v1": {
+      "category": "procedures",
+      "display_title": "流动凉水龙头冲洗烫伤手部急救立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ortho_rheum",
+        "dermatology"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "hydrocolloid_silicone_scar_strip_papercut_v1": {
+      "category": "procedures",
+      "display_title": "水胶体湿性敷料与硅酮防疤贴护理组立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology",
+        "ortho_rheum"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "scalp_alopecia_areata_patch_papercut_v1": {
+      "category": "pathology",
+      "display_title": "斑秃圆形界清光滑脱发区头皮模型立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "medicated_scalp_shampoo_foam_papercut_v1": {
+      "category": "procedures",
+      "display_title": "药用抗真菌去屑洗发露与绵密泡沫立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "liver_panel_alt_ast_bilirubin_card_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "肝功能生化指标柱状对照卡片立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "dili_herb_supplement_warning_bottle_papercut_v1": {
+      "category": "pathology",
+      "display_title": "来路不明草药保健品瓶与伤肝警示盾立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
     }
   },
   "policy": "人工策展的发现层；不改原资产版本，不替代当前镜头审查，不限制新创。"

@@ -1,0 +1,132 @@
+{
+  "schema": "animation_element/v1",
+  "id": "liver_panel_alt_ast_bilirubin_card_papercut_v1",
+  "title": "肝功能生化指标柱状对照卡片立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "gi_hepatobiliary"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "肝功能生化指标柱状对照卡片立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    592,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      592,
+      848
+    ],
+    "transparent_ratio": 0.1443,
+    "opaque_ratio": 0.8502,
+    "translucent_ratio": 0.0054,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "无文字纯视觉肝功能指标高低对照卡道具，供体检转氨酶、胆红素、GGT/ALP 判读讲解。",
+  "asset": {
+    "asset_id": "liver_panel_alt_ast_bilirubin_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      592,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1c63cfb6a43f52471693fa6552818322713fdab8b5a295ac3b09ba8694a6ec91",
+      "bytes": 529724
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a2107d848a418860dbb9bb312cd10e9bec83049ae1f6aec350be010c0b66f1a7",
+      "bytes": 59387
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d1746f13339e7ac677bf4afb0d70ae60dc72de68c600a3850e01745575b30c3d",
+      "bytes": 549
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:liver_panel_alt_ast_bilirubin_card_papercut_v1@d74891624d68b596845c",
+    "source_record_sha256": "6675cd6dcfebe4e3cf6fd7520649c81052426fb29c452665e01c8d646dfc2272",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "78edd0c67b3ed7c1e674ab6adf4cc73534050873b646f99b306f74c81c555ad1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1fe2d7c3911f1edd7296"
+}

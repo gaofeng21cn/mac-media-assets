@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "liver_bile_duct_cholestasis_blocked_papercut_v1",
+  "title": "胆管梗阻胆汁淤积与肝细胞受损剖面立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "gi_hepatobiliary"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "胆管梗阻胆汁淤积与肝细胞受损剖面立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "pair_group_id": "liver_bile_duct_pair",
+    "state_role": "pathology",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    148,
+    820,
+    712
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      148,
+      820,
+      712
+    ],
+    "transparent_ratio": 0.6282,
+    "opaque_ratio": 0.3676,
+    "translucent_ratio": 0.0039,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 595,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与通畅胆管 1:1 外轮廓对齐，展示胆管受阻淤胆扩张，直观解释 GGT/ALP 及直接胆红素升高机制。",
+  "asset": {
+    "asset_id": "liver_bile_duct_cholestasis_blocked_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      148,
+      820,
+      712
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "16da0662c785948456bd2e59391b773c3676aff091995c49cc90b8badbc09bfe",
+      "bytes": 381362
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "aa3286a5427a5a445f1295c4fef076fffcc901eb874282eeae537d435a22d68f",
+      "bytes": 66554
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7fa9e08c4ab7dba7bc1c84231757d864d508a4d9b2fd09b816c00cf35d1f3366",
+      "bytes": 830
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "dd5bfbbccbf7254b6f61667cec251e14dbe0f0394597acfebb358728312a87b7",
+      "bytes": 555
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:liver_bile_duct_cholestasis_blocked_papercut_v1@87c1eea541548f57d7ac",
+    "source_record_sha256": "4a53d8655f746096895e443fac6f5572c21efc9cfe05a1c664c74b224918e530",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9e9b03864295af43ede5757442c70fe8dda025b29a829ca90a4ccca941cfa394",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3131fd05857ea2e2f541"
+}

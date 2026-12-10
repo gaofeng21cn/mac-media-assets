@@ -1,0 +1,134 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cool_water_faucet_burn_rinse_papercut_v1",
+  "title": "流动凉水龙头冲洗烫伤手部急救立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures",
+    "ortho_rheum",
+    "dermatology"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "流动凉水龙头冲洗烫伤手部急救立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "dermatology"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    809,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      821,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      809,
+      848
+    ],
+    "transparent_ratio": 0.4527,
+    "opaque_ratio": 0.5356,
+    "translucent_ratio": 0.0106,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 195,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "直观演示烧烫伤后立即用 15-20°C 流动凉水持续冲洗 20 分钟的家庭标准急救动作。",
+  "asset": {
+    "asset_id": "cool_water_faucet_burn_rinse_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      809,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2f3144d1f3791359f7aa783d29ca05356dda5723ade58dbda9548a6a72ac4ab0",
+      "bytes": 609108
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "13da2572baef8815e0425cc2b5990f74b9b8fd889d1d57273f278c234b949323",
+      "bytes": 77075
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8f64e2282615e8e70ccffc8382350dfcaa8c9df86e3082dc053ac8ddec46fe76",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cool_water_faucet_burn_rinse_papercut_v1@421e70c0dfd12953212e",
+    "source_record_sha256": "5d612b6449bc89edfd5bb6a46d9cffe5c79863166dc95f8343b5c92462f3cd3a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2d89c0d99057bd6470d3035d44ec715b9424e317e52fbf41f8e1bfd32f35e3e1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 821,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7c0ef1e4d8dc8aec0189"
+}

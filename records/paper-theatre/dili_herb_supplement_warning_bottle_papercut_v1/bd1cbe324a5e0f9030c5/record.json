@@ -1,0 +1,132 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dili_herb_supplement_warning_bottle_papercut_v1",
+  "title": "来路不明草药保健品瓶与伤肝警示盾立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "gi_hepatobiliary"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "来路不明草药保健品瓶与伤肝警示盾立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    836,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      848,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      836,
+      848
+    ],
+    "transparent_ratio": 0.2873,
+    "opaque_ratio": 0.7055,
+    "translucent_ratio": 0.0067,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 4,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "无品牌草药瓶与伤肝警示标识道具，用于药物性肝损伤（DILI）与偏方护肝避坑科普。",
+  "asset": {
+    "asset_id": "dili_herb_supplement_warning_bottle_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      836,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "cf6ba489a894ddee5eaaff0e39295d17a45d24be2ab6aaa2db2b87bd3d57f781",
+      "bytes": 746066
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8f83cd570a2c3b4aa4550c084b22ce080afd7b79d1975c4bd25a5879a0aa2036",
+      "bytes": 89008
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "24bcc83d38422a014d543e2c4d385c4b3e2e0e9db7e1caac4b1dc9a9af4d21be",
+      "bytes": 550
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dili_herb_supplement_warning_bottle_papercut_v1@e787a3153f9ca80c6cac",
+    "source_record_sha256": "0d6fa7c2f8c0992773069e4ab59dd5aacc5469168acf42f0546c5eafafa3aed4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0cf4911dd6a7f48a64bd5bb9703e7c3e9fa5f43e0ae8304756161d273b12384f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 848,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "bd1cbe324a5e0f9030c5"
+}
