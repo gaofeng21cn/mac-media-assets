@@ -1,0 +1,142 @@
+{
+  "schema": "animation_element/v1",
+  "id": "skin_petechiae_purpura_patch_papercut_v1",
+  "title": "皮肤真皮微血管瘀斑与针尖样出血点对比立体剪纸剖面",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "皮肤真皮微血管瘀斑与针尖样出血点对比立体剪纸剖面",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "hematology",
+      "dermatology"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    840,
+    657
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      852,
+      669
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      840,
+      657
+    ],
+    "transparent_ratio": 0.2445,
+    "opaque_ratio": 0.7476,
+    "translucent_ratio": 0.0079,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 12,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "同块皮肤剖面展示血管脆性紫癜片状瘀斑与血小板减少针尖状出血点（瘀点）形态差异。",
+  "asset": {
+    "asset_id": "skin_petechiae_purpura_patch_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      840,
+      657
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d889ad054839af3c5887b081086266b3fc6c3cc8a243bee21dd6d921d50861d5",
+      "bytes": 541662
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c436923c1f77afd679497e3b7531feb2cc5f25f00636906912608c39f19d2b78",
+      "bytes": 68032
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f4b427cb8713a472e9e391dc07087630978925d7d547e0d60568e4db86683b7b",
+      "bytes": 554
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2274847f4530d867734bdeb29656b872ad8ac8a60c6b4f108a8f7d0d3a638a99",
+      "bytes": 559
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:skin_petechiae_purpura_patch_papercut_v1@f650451025e4d019a0dd",
+    "source_record_sha256": "ab4a0f0189f1204758518f48218eec5ac2415d831dad301129dc79df350fa766",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "381de0640ce4fc29eb2217fef4fdf6610045ddfbb9c529d5558571af5c5dba5d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 852,
+        "height": 669,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "62d4eced4a494cfd28bc"
+}

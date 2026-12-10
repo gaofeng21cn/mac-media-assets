@@ -26,7 +26,7 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         self.assertEqual(coverage['total_slots'], 160)
         self.assertEqual(coverage['covered_slots'], 160)
         self.assertEqual(coverage['pending_slots'], 0)
-        self.assertEqual(coverage['active_papercut_assets'], 218)
+        self.assertEqual(coverage['active_papercut_assets'], 234)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
         studio = query(ROOT, pack='papercut-studio')

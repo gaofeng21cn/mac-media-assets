@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lymph_node_oval_hilum_benign_papercut_v1",
+  "title": "扁长椭圆形皮髓质清晰伴脂肪淋巴门良性淋巴结立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "扁长椭圆形皮髓质清晰伴脂肪淋巴门良性淋巴结立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "hematology",
+      "oncology_screening"
+    ],
+    "pair_group_id": "lymph_node_hilum_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    863,
+    682
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      875,
+      694
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      863,
+      682
+    ],
+    "transparent_ratio": 0.0611,
+    "opaque_ratio": 0.9389,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 lymph_node_round_hilum_lost_papercut_v1 构成 1:1 外框对齐病理对（Alpha IoU 1.0），用于彩超扁长蚕豆形皮髓质清良性反应性淋巴结判读。",
+  "asset": {
+    "asset_id": "lymph_node_oval_hilum_benign_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      863,
+      682
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2b1b5ce361b3e36bd3c194700ace49856c3ebf4dfc64bc8481ff24663c1cb768",
+      "bytes": 583386
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2907ed400011811b08941fff73159716339d48059c0019ea4e7b6c006fddf1d3",
+      "bytes": 60776
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a15c4d2b446b0748a399617e27eefb4bf4ab8f5f1572cda073fe00369451f386",
+      "bytes": 550
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "cb7fc1519bebc0f564de0a0bc5eb3023c333540f9e12a90ae4b6a33f269c5acc",
+      "bytes": 615
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lymph_node_oval_hilum_benign_papercut_v1@81cb0fc89e671f33d726",
+    "source_record_sha256": "ba592064644662e6c1c7f9c2d37df3a7277c0774fcea8e9ea6074e481ed0888b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "525592f3de825438e238206b503dc22d0c22806de3992349ee6ff15fa85c0ddd",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 875,
+        "height": 694,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "cf8f514939775f0d1862"
+}
