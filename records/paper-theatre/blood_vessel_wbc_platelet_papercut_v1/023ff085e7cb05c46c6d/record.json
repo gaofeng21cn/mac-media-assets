@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "blood_vessel_wbc_platelet_papercut_v1",
+  "title": "微血管腔内红细胞分叶核白细胞与血小板三系细胞立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "微血管腔内红细胞分叶核白细胞与血小板三系细胞立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "hematology"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    840,
+    385
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      852,
+      397
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      840,
+      385
+    ],
+    "transparent_ratio": 0.2007,
+    "opaque_ratio": 0.7871,
+    "translucent_ratio": 0.0121,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 9,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "展示血管内红细胞、中性粒细胞与星状血小板三系血细胞分工，用于血常规白细胞与血小板判读科普。",
+  "asset": {
+    "asset_id": "blood_vessel_wbc_platelet_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      840,
+      385
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5f5acdf814cfe3b76d2d2a1140cf42b39d9227396e574b2f03aa48678828040c",
+      "bytes": 389002
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7025411df8c08a91adcae6efd912842226e5315b5402d92e8bc8f6ce8ba2e10c",
+      "bytes": 61535
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3990ea30dd53f8ef65815ca50e2db08e1e20221fccf338e428fb08180ad251da",
+      "bytes": 550
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "04d94a7eb90192fc35b80834bd06a247fd5597fcee347e28d439e402f995c499",
+      "bytes": 583
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:blood_vessel_wbc_platelet_papercut_v1@f8ddd0e01f675f05a314",
+    "source_record_sha256": "223b21a85ba79d1a2b5d080896ae3476a35bdd61d7c626dfcaa1aad5015425df",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "dcdf14262325ca4080a82f52aeade2970344bce4af2a057e319a116908ff219f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 852,
+        "height": 397,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "023ff085e7cb05c46c6d"
+}

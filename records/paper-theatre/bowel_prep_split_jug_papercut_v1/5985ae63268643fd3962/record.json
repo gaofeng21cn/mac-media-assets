@@ -1,0 +1,132 @@
+{
+  "schema": "animation_element/v1",
+  "id": "bowel_prep_split_jug_papercut_v1",
+  "title": "肠镜分次清肠透明水壶与双份饮水杯立体剪纸道具",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "肠镜分次清肠透明水壶与双份饮水杯立体剪纸道具",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "oncology_screening"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    840,
+    819
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      852,
+      831
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      840,
+      819
+    ],
+    "transparent_ratio": 0.3715,
+    "opaque_ratio": 0.619,
+    "translucent_ratio": 0.0095,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1223,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "无品牌通用透明饮水壶与两只半杯分次清肠饮水杯立体剪纸道具，用于结肠镜分次肠道准备科普。",
+  "asset": {
+    "asset_id": "bowel_prep_split_jug_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      840,
+      819
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "99d8a9e41037d9ee18fc8c9b4b485863be052c6c4f4c1db6ef1fa938a4f736b0",
+      "bytes": 541404
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a49b87fe6b1e2c3a1d92c769b557575171a937882675f3f11ca5cf31c98e2745",
+      "bytes": 61853
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "470211bdc2daa70f388be1d2417ab0cc1368d1c30ee19c86551d3aca3478985b",
+      "bytes": 547
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:bowel_prep_split_jug_papercut_v1@569460f969dd858ca2ed",
+    "source_record_sha256": "cc1557fec7b8c08243c7ce918df421afdf338b3d5913ddadc515f8f8c3c868f5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2b83764437f0ad0ce50eb4ef528636bf2adb6d556db6f6b1f316062884bfb57b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 852,
+        "height": 831,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5985ae63268643fd3962"
+}

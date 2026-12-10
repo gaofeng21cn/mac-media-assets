@@ -1,0 +1,142 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cochlea_hair_cells_damaged_papercut_v1",
+  "title": "内耳耳蜗螺旋与感音毛细胞直立及倒伏受损对照立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "内耳耳蜗螺旋与感音毛细胞直立及倒伏受损对照立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "neuro_sleep_mental"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    840,
+    686
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      852,
+      698
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      840,
+      686
+    ],
+    "transparent_ratio": 0.3028,
+    "opaque_ratio": 0.6896,
+    "translucent_ratio": 0.0076,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 880,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "展示内耳耳蜗基底膜正常直立毛细胞与缺血/强噪声致毛细胞倒伏稀疏不可逆损伤对照。",
+  "asset": {
+    "asset_id": "cochlea_hair_cells_damaged_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      840,
+      686
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d811fffb103ec355ca60fd459920f131386d9f9efd214956378e41a259303579",
+      "bytes": 589948
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c3f40fd9a700a897b363e3a856a29b1e2084a16086136d03153c380c9ce44f0e",
+      "bytes": 88030
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b3ebf94325192c5bb7dddcd784221422694643f347edbfe736121bda7199f7ed",
+      "bytes": 553
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b2af4275e8140deedb899c490a9e0c35f9c22ecb38071a7d0ede03af2382ae76",
+      "bytes": 560
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cochlea_hair_cells_damaged_papercut_v1@93c9fd7c939bb83ae908",
+    "source_record_sha256": "8fe98a355e9704afea31244475265f34f2661a68a71cb934dd07f01990ccdacb",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9cfc0a1703b1ea7c9774d59e19bdd4800817812be8ef1ca7421f53f08680c0ac",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 852,
+        "height": 698,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1d320f495c518ffdfc56"
+}

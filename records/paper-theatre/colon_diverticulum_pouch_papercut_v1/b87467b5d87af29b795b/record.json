@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "colon_diverticulum_pouch_papercut_v1",
+  "title": "结肠肠壁肌层薄弱处向外鼓出囊袋憩室立体剪纸剖面",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "结肠肠壁肌层薄弱处向外鼓出囊袋憩室立体剪纸剖面",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    840,
+    473
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      852,
+      485
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      840,
+      473
+    ],
+    "transparent_ratio": 0.2411,
+    "opaque_ratio": 0.7491,
+    "translucent_ratio": 0.0098,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 697,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "展示结肠壁向外凸出的闭合盲袋憩室而非穿孔破洞，用于结肠憩室软便养护与憩室炎警示科普。",
+  "asset": {
+    "asset_id": "colon_diverticulum_pouch_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      840,
+      473
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1875e050d04c68f465c1e273d25311df23456210f0d308aad3e24207ccb72758",
+      "bytes": 359978
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5d43ea8a8141fc72e3555ef1c7e7614d879a2cd84bfcc196fdc32750f6e62ebd",
+      "bytes": 56911
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d07d2de6ec5933d49d58be8d82a8452c05ee5b3e33be7f45d428563b031169b3",
+      "bytes": 551
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "da2c93e488c5ebafaecc6ac9740021cf2182db610dea10ede2219421f76bd524",
+      "bytes": 565
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:colon_diverticulum_pouch_papercut_v1@c8002a7e18245004a8f8",
+    "source_record_sha256": "56816d463fb35650ebfbaf66ffd8b1b70b273026aaab20851da10eecfa9078ca",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "64b9bb253ce5689b16583134e09787ab0777437e3e6609075dc922f17ae04e63",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 852,
+        "height": 485,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b87467b5d87af29b795b"
+}

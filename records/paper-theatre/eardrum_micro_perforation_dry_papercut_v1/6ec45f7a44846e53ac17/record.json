@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "eardrum_micro_perforation_dry_papercut_v1",
+  "title": "耳内镜视角珍珠灰鼓膜锤骨柄与紧张部干穿孔立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "耳内镜视角珍珠灰鼓膜锤骨柄与紧张部干穿孔立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    829,
+    840
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      841,
+      852
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      829,
+      840
+    ],
+    "transparent_ratio": 0.2614,
+    "opaque_ratio": 0.7324,
+    "translucent_ratio": 0.0062,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 889,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "展示外伤或耳气压伤致鼓膜紧张部干净小穿孔，用于干耳三不自愈养护科普。",
+  "asset": {
+    "asset_id": "eardrum_micro_perforation_dry_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      829,
+      840
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "daf82c3d382fc65114711d894cf00c585b0552cb2d136011ffcb9728f22b3444",
+      "bytes": 634624
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "83059a05670174dd00cdbaf8fcf5b907333c9c2eabfd6e4ce5a34771f131f51c",
+      "bytes": 67473
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "bdc15e5424238ff5e05c83586b61fdceb3fe8a9359c97686ae83b36f8c77dd93",
+      "bytes": 556
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0817ae4698ab881d010c34e65a9bc970103d2fd68c027dcfa3b0fab474098cb3",
+      "bytes": 544
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:eardrum_micro_perforation_dry_papercut_v1@f7b73ea78feca75c611b",
+    "source_record_sha256": "0567945e792968d71779fc05935fa1bb1817885fccdf83246458de6e03460a36",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "81e227c5c2084ca80ed3d179f0b29cbdc1ebab7d53f88f9715f1676091c1b456",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 841,
+        "height": 852,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6ec45f7a44846e53ac17"
+}

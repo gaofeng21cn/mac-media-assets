@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "colon_lumen_pink_healthy_papercut_v1",
+  "title": "健康粉红结肠管腔半月襞内镜截面立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "健康粉红结肠管腔半月襞内镜截面立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "oncology_screening"
+    ],
+    "pair_group_id": "colon_melanosis_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    864,
+    462
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      876,
+      474
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      864,
+      462
+    ],
+    "transparent_ratio": 0.0766,
+    "opaque_ratio": 0.9234,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与 colon_lumen_melanosis_tiger_papercut_v1 构成 1:1 外轮廓对齐病理对（Alpha IoU 1.0），用于正常结肠黏膜与结肠黑变病对照。",
+  "asset": {
+    "asset_id": "colon_lumen_pink_healthy_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      864,
+      462
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b606ff041657446da6dcaddaf8640d08ec4627b6f39e7eac33700b61bfc1af40",
+      "bytes": 363142
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "527edabe5a8a29c7225b5f14da4340be61fef0b425eaf6309b6c7bde55554694",
+      "bytes": 57129
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1967a0d652de372b343fcd69d648e0126d0ec49ec88d4d91693fadf83869563b",
+      "bytes": 546
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4a23fe6f3645146a5f1814c5f1f4bd01c4bbdaf7707168e8ac4d3d1e3f44d96c",
+      "bytes": 579
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:colon_lumen_pink_healthy_papercut_v1@5acb362838408dfb4073",
+    "source_record_sha256": "ed33be294baddc375742dfc9d00a47047d16dc436d23058716edcea3f3aa3a11",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "07f83672b8ca87c50b91d862db00ba43559a362722239c1d58d94d13125bac52",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 876,
+        "height": 474,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4665b618561b699c49be"
+}

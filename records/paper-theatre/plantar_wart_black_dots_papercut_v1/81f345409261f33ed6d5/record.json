@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "plantar_wart_black_dots_papercut_v1",
+  "title": "足底跖疣皮纹中断粗糙角质环伴针尖血栓小黑点立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "足底跖疣皮纹中断粗糙角质环伴针尖血栓小黑点立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    839,
+    574
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      851,
+      586
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      839,
+      574
+    ],
+    "transparent_ratio": 0.2869,
+    "opaque_ratio": 0.705,
+    "translucent_ratio": 0.0081,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 148,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "展示足底正常平行皮纹被粗糙疣体截断及内部毛细血管血栓小黑点，用于跖疣与摩擦鸡眼鉴别及禁贴鸡眼膏科普。",
+  "asset": {
+    "asset_id": "plantar_wart_black_dots_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      839,
+      574
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "57855bdb9175bb6425dafccb02016aa4ca6ebbfd98fcc27a3fc1f81c1151a4ca",
+      "bytes": 409012
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2d85f088c9c4a4bc46b47de4ef182d2e76d397a84dcb5db091847f9c9da679ad",
+      "bytes": 62479
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "48d69ebeb54998dc5f636835860c1c26aa3cfdff227b053cc01e5bc5970d3e10",
+      "bytes": 549
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6b1152d91ae042e40d6a42136283ef68bd7937c5bea10d52e08a8f71667687d8",
+      "bytes": 595
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:plantar_wart_black_dots_papercut_v1@6f6dcbb3b1837a24bc93",
+    "source_record_sha256": "bb989d46c1f466e79029705fcdd3483590d2a0505d22f7631b883e87e3181ec8",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "40a08598d9668dfc6d434809dfc0163f52374541d487c485816030534c9b5aec",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 851,
+        "height": 586,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "81f345409261f33ed6d5"
+}

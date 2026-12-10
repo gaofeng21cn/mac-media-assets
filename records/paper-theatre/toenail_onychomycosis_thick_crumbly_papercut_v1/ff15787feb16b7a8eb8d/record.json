@@ -1,0 +1,141 @@
+{
+  "schema": "animation_element/v1",
+  "id": "toenail_onychomycosis_thick_crumbly_papercut_v1",
+  "title": "甲真菌病灰黄增厚多层甲板与甲下碎屑堆积立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "甲真菌病灰黄增厚多层甲板与甲下碎屑堆积立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    839,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      851,
+      785
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      839,
+      773
+    ],
+    "transparent_ratio": 0.2595,
+    "opaque_ratio": 0.733,
+    "translucent_ratio": 0.0075,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 72,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "展示病甲显著增厚分层及甲下角质碎屑，用于灰指甲真菌镜检取材与规范抗真菌疗程科普。",
+  "asset": {
+    "asset_id": "toenail_onychomycosis_thick_crumbly_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      839,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "dddcdb70ccd2f113bb7ce11f3d01f7a6360e7a7f80d55e81fd5ebd2191eda940",
+      "bytes": 645834
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "99e18e4b28fe3f400ab882e5d4411455ee9e098e40dbebb903014159cf4ddffd",
+      "bytes": 75010
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8c4f86f2716fe6801ee390232505c3509e153728f05a7325bdfe7f1151d650d0",
+      "bytes": 560
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "1ccc25a705408d22c30ab9b19b39f23f97469736744420757534b4c0ef587c7f",
+      "bytes": 559
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:toenail_onychomycosis_thick_crumbly_papercut_v1@dc36cea064b664b7d650",
+    "source_record_sha256": "f422dd4295a7118de867067fccec4fe08754e41304cb58f8df6b619d1d041d46",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fa229f0cadd03ec1a4613ef545da4d0b48719b36132d72948c87914dbd871b1b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 851,
+        "height": 785,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ff15787feb16b7a8eb8d"
+}
