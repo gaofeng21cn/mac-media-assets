@@ -1,0 +1,132 @@
+{
+  "schema": "animation_element/v1",
+  "id": "medicated_scalp_shampoo_foam_papercut_v1",
+  "title": "药用抗真菌去屑洗发露与绵密泡沫立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures",
+    "dermatology"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "药用抗真菌去屑洗发露与绵密泡沫立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    434,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      446,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      434,
+      848
+    ],
+    "transparent_ratio": 0.2518,
+    "opaque_ratio": 0.7392,
+    "translucent_ratio": 0.0085,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1004,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "无品牌药用控油去屑洗发露道具，用于脂溢性皮炎与酮康唑洗剂规范停留时间科普。",
+  "asset": {
+    "asset_id": "medicated_scalp_shampoo_foam_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      434,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "88918d939f5ce6b9f24a189d77910881cbdf1486d9cf76e7d0ca426df6e05dd1",
+      "bytes": 343268
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "dfbf5e086085e6e08e4edeb415066e8387b6085124c017970313b5835dd78798",
+      "bytes": 56310
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6bde956b274d5bbeff346986123e6d1e9e6a16d5d721e6d711de6b6ef51839c7",
+      "bytes": 546
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:medicated_scalp_shampoo_foam_papercut_v1@352d5eb2386568237948",
+    "source_record_sha256": "13724652df725ae7740fd8c312f57215492d1cc9b81af389b5b8cf42fd916f0d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b95f91c576b115ac5d882a02b106ecc0e07ca6b0af4df110df0394fef53936b8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 446,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7acb9d2687430863bdd7"
+}

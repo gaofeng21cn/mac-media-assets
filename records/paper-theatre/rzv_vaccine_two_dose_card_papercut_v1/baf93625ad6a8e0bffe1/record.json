@@ -1,0 +1,134 @@
+{
+  "schema": "animation_element/v1",
+  "id": "rzv_vaccine_two_dose_card_papercut_v1",
+  "title": "重组带状疱疹疫苗两剂免疫接种卡与注射器立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures",
+    "dermatology",
+    "neuro_sleep_mental"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "重组带状疱疹疫苗两剂免疫接种卡与注射器立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "neuro_sleep_mental"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    736,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      748,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      736,
+      848
+    ],
+    "transparent_ratio": 0.2902,
+    "opaque_ratio": 0.7046,
+    "translucent_ratio": 0.0047,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1996,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "无品牌重组疫苗两剂程序与免疫护盾道具，用于 50 岁及以上人群预防带状疱疹讲解。",
+  "asset": {
+    "asset_id": "rzv_vaccine_two_dose_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      736,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fbbb93f2c75a566024100891975f353ad299c86167d8f49ed8aa5067f8f5d578",
+      "bytes": 598666
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "de9eead84f9d86a0b695d96a5f4d8b0b861c5951f6388177f3da293e93672971",
+      "bytes": 77441
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a3cb9d48e2271f47a826236fc322eb667c52bd72dd58f29eaa9e9f2b48b3f683",
+      "bytes": 543
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:rzv_vaccine_two_dose_card_papercut_v1@d55582f9033b49d9197f",
+    "source_record_sha256": "584385a2860c3cc7f94055b14dafa937702b0a37d1d49afe4b3300f92de07627",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8708053366faab5ab798f92c1f96e1fc58cc764d2d8bb31c8b55561e2950d999",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 748,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "baf93625ad6a8e0bffe1"
+}

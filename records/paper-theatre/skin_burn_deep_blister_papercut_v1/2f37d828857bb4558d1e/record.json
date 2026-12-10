@@ -1,0 +1,146 @@
+{
+  "schema": "animation_element/v1",
+  "id": "skin_burn_deep_blister_papercut_v1",
+  "title": "二度烧烫伤表皮真皮分离起水疱立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "dermatology",
+    "ortho_rheum"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "二度烧烫伤表皮真皮分离起水疱立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "ortho_rheum"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "pair_group_id": "skin_burn_depth_pair",
+    "state_role": "pathology",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    97,
+    820,
+    763
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      97,
+      820,
+      763
+    ],
+    "transparent_ratio": 0.3281,
+    "opaque_ratio": 0.6665,
+    "translucent_ratio": 0.0052,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 245,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与浅度烧烫伤 1:1 外轮廓对齐，展示渗液聚集形成水疱与深层红肿，说明不可自行挑破水疱。",
+  "asset": {
+    "asset_id": "skin_burn_deep_blister_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      97,
+      820,
+      763
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "758b7f88b7571fa804d44db59de52ceff7e54bff6e04d1f5b3a6b74f4a91fb62",
+      "bytes": 781042
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "bbe3db03bda1a59012fb0468e7461c7f1af96af4ff6edd11be1534e31b061a43",
+      "bytes": 106494
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e6f8b097149ba8027044fbc2e497c34c05b17e52fd2ee9d4d58b4759126b38fd",
+      "bytes": 802
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a6b7b06efc89b7af256a3e1b971193343a50deb3f9f292d7fe72623d8db1e279",
+      "bytes": 546
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:skin_burn_deep_blister_papercut_v1@bcfd255a2b448760872e",
+    "source_record_sha256": "0e63046a442d697f3ffea3eeac984868d005014ccd696b391e3880049b520c33",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9543ef9220867a47f35c0d2c5309280175b71a02072428d4454357e7505accaf",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2f37d828857bb4558d1e"
+}

@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hair_follicle_terminal_thick_papercut_v1",
+  "title": "健康粗壮终毛毛囊与毛乳头剖面立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "dermatology"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "健康粗壮终毛毛囊与毛乳头剖面立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "pair_group_id": "hair_follicle_miniaturization_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    88,
+    40,
+    771,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      88,
+      40,
+      771,
+      820
+    ],
+    "transparent_ratio": 0.5034,
+    "opaque_ratio": 0.4921,
+    "translucent_ratio": 0.0042,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 292,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "展示健康深埋真皮的粗壮毛囊球与粗硬终毛，供雄激素性脱发毛囊微小化 1:1 对比。",
+  "asset": {
+    "asset_id": "hair_follicle_terminal_thick_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      88,
+      40,
+      771,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4d895e01d902d0633b8820aa459c32377c844723d8e17a03c945b4e54f86c802",
+      "bytes": 551416
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3278e367d099e43d9790f92ae1e24f8c4098f0877a577c7423fd8b9ee9139ce2",
+      "bytes": 74842
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "de3ea1510f1badec349a05ce2edaf2efb1d78541514ae5c323be3c8b2aa38996",
+      "bytes": 834
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "19afff451760f6cb10837640937c3034647cea92cf99684da29ff47a95c274bf",
+      "bytes": 534
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hair_follicle_terminal_thick_papercut_v1@747425b2638da42c2031",
+    "source_record_sha256": "26f1a5f45c101ef66fb5049db6acec7a4e91160a1eb362863883e22abc5897d6",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "18d3c5000070d8f21e6d88d0330e3088e968c50715dd196bf1a413a59c2b6a55",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "03686c98db14795d87c8"
+}

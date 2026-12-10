@@ -1,0 +1,146 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dermatome_skin_clear_papercut_v1",
+  "title": "正常单侧皮节皮肤横切面立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "dermatology",
+    "neuro_sleep_mental"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "正常单侧皮节皮肤横切面立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "dermatology",
+      "neuro_sleep_mental"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "pair_group_id": "dermatome_zoster_pair",
+    "state_role": "normal",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    247,
+    40,
+    612,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      247,
+      40,
+      612,
+      820
+    ],
+    "transparent_ratio": 0.6792,
+    "opaque_ratio": 0.3172,
+    "translucent_ratio": 0.0033,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 256,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "展示正常单侧皮节表皮、真皮与皮下神经分布，供带状疱疹 1:1 病理对照使用。",
+  "asset": {
+    "asset_id": "dermatome_skin_clear_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      247,
+      40,
+      612,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "34edd4f451468b4bb4d6ced3b6314ad35d5c071f90dd602e555cd9ef80369183",
+      "bytes": 313424
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a0069daa7661963cc0271c5d1c3825b7201be2ae37e152eddca6163393e2d929",
+      "bytes": 52392
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "80723b1643ded215b3dcdfb3a8a833d5e77b8571686be9bb8f048263a55e1c24",
+      "bytes": 805
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b5df36329cce517c70152a810257a5ba7d467198abba7892bacb1d90745d75f5",
+      "bytes": 519
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dermatome_skin_clear_papercut_v1@b96e0e74439cf3403135",
+    "source_record_sha256": "5e485c94abadd70d5c4fe1712752c46338b835ecf30512780536197e89813354",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "bc0be6660b00957bf6926e65d903b22c53e962ff9a37f412f85a139ed763fda0",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b6e9fc3208c3582d87ce"
+}
