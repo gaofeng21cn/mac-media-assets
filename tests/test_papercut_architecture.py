@@ -22,13 +22,45 @@ import pack_papercut_asset as packer
 
 class PapercutCatalogArchitectureTests(unittest.TestCase):
     def test_pack_pair_and_chinese_system_queries(self):
-        coverage = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))['summary']
-        self.assertEqual(coverage['total_slots'], 160)
-        self.assertEqual(coverage['covered_slots'], 160)
+        cov_doc = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))
+        coverage = cov_doc['summary']
+        self.assertEqual(coverage['total_slots'], 196)
+        self.assertEqual(coverage['covered_slots'], 196)
         self.assertEqual(coverage['pending_slots'], 0)
         self.assertEqual(coverage['active_papercut_assets'], 250)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
+
+        # 100% of active papercut_theatre assets must be enrolled in papercut-coverage.json and have non-empty aliases
+        enrolled_sids = {
+            sid
+            for grp in (cov_doc.get('slot_matrix') or {}).values()
+            for slot in grp.get('slots', [])
+            for sid in (slot.get('current_source_ids') or [])
+        }
+        active_sids = {r['source_id'] for r in core}
+        self.assertEqual(active_sids - enrolled_sids, set())
+        for r in core:
+            aliases = (r.get('discovery') or {}).get('aliases') or []
+            self.assertTrue(any(isinstance(a, str) and a.strip() for a in aliases), f"missing aliases on {r['id']}")
+
+        # Colloquial vernacular queries must resolve directly to expected papercut_theatre cutouts
+        self.assertIn('scalp_alopecia_areata_patch_papercut_v1', {r['source_id'] for r in query(ROOT, text='鬼剃头', style='papercut_theatre')})
+        self.assertIn('liver_bile_duct_cholestasis_blocked_papercut_v1', {r['source_id'] for r in query(ROOT, text='黄疸', style='papercut_theatre')})
+        self.assertIn('wedge_elevation_pillow_papercut_v1', {r['source_id'] for r in query(ROOT, text='反流枕', style='papercut_theatre')})
+        self.assertIn('toenail_onychomycosis_thick_crumbly_papercut_v1', {r['source_id'] for r in query(ROOT, text='灰指甲', style='papercut_theatre')})
+        self.assertIn('wisdom_tooth_horizontal_impacted_papercut_v1', {r['source_id'] for r in query(ROOT, text='阻生智齿', style='papercut_theatre')})
+
+        # hair_follicle_miniaturization_pair joint crop alignment + superseded historical revision traceability
+        follicle_pair = query(ROOT, pair_group='hair_follicle_miniaturization_pair')
+        self.assertEqual([r['discovery']['state_role'] for r in follicle_pair], ['normal', 'pathology'])
+        for member in follicle_pair:
+            rec = json.loads((ROOT / member['portable_record']).read_text(encoding='utf-8'))
+            self.assertEqual(rec['alpha_measurement']['image_size'], [860, 860])
+        curation = load_curation(ROOT)
+        self.assertEqual(curation['paper:hair_follicle_terminal_thick_papercut_v1@03686c98db14795d87c8']['status'], 'superseded')
+        self.assertEqual(curation['paper:hair_follicle_miniaturized_thin_papercut_v1@d1047f7d5fb45720e30d']['status'], 'superseded')
+
         studio = query(ROOT, pack='papercut-studio')
         self.assertTrue(any('shared_audio' in r['discovery']['style'] for r in studio))
         self.assertEqual(query(ROOT, pack='unknown-pack'), [])
@@ -421,6 +453,108 @@ class PapercutPackAndVerifyTests(unittest.TestCase):
         self.assertNotEqual(verify_bad.returncode, 0)
         errs = json.loads(verify_bad.stdout)["errors"]
         self.assertTrue(any("papercut_bundle_missing_medical_flag" in e for e in errs), errs)
+
+    def test_sprite_sheet_guard_pair_joint_crop_and_pair_verify_gates(self):
+        raw_dir = self.base / "pair-raw"
+        raw_dir.mkdir()
+
+        # 1. 2x2 multi-cell sprite sheet must be rejected in mode="single" with keep_all_components=True
+        grid_im = Image.new("RGBA", (360, 360), (255, 0, 255, 255))
+        gd = ImageDraw.Draw(grid_im)
+        for bx in (40, 200):
+            for by in (40, 200):
+                gd.rounded_rectangle([bx, by, bx + 110, by + 110], radius=14, fill=(24, 85, 73, 255))
+        grid_png = raw_dir / "grid2x2.png"
+        grid_im.save(grid_png)
+        with self.assertRaisesRegex(ValueError, "多宫格分离精灵图"):
+            packer.register_packed_asset(
+                self.repo,
+                {
+                    "id": "demo_grid_papercut_v1",
+                    "title": "禁止四宫格单道具",
+                    "mode": "single",
+                    "keep_all_components": True,
+                    "source": str(grid_png),
+                    "medical_systems": ["primary_nutrition"],
+                    "discovery": {"category": "care", "display_title": "禁止四宫格单道具"},
+                },
+                raw_dir,
+            )
+
+        # 2. Joint crop box locks identical outer cardstock bounds even when normal has a tall shaft
+        normal_im = Image.new("RGBA", (400, 400), (255, 0, 255, 255))
+        nd = ImageDraw.Draw(normal_im)
+        nd.rounded_rectangle([80, 140, 320, 350], radius=20, fill=(214, 173, 140, 255))
+        nd.rectangle([190, 30, 210, 150], fill=(38, 32, 28, 255))  # tall shaft
+        normal_png = raw_dir / "normal_follicle.png"
+        normal_im.save(normal_png)
+
+        patho_im = Image.new("RGBA", (400, 400), (255, 0, 255, 255))
+        pd = ImageDraw.Draw(patho_im)
+        pd.rounded_rectangle([80, 140, 320, 350], radius=20, fill=(214, 173, 140, 255))
+        pd.rectangle([196, 115, 204, 150], fill=(95, 84, 76, 255))  # short thin shaft
+        patho_png = raw_dir / "patho_follicle.png"
+        patho_im.save(patho_png)
+
+        items = [
+            {
+                "id": "demo_follicle_normal_papercut_v1",
+                "title": "测试正常毛囊",
+                "mode": "single",
+                "medical": True,
+                "source": str(normal_png),
+                "normalize_square": [420, 360],
+                "medical_systems": ["dermatology"],
+                "discovery": {
+                    "category": "anatomy",
+                    "display_title": "测试正常毛囊",
+                    "pair_group_id": "demo_follicle_pair",
+                    "state_role": "normal",
+                    "aliases": ["正常毛囊"],
+                },
+            },
+            {
+                "id": "demo_follicle_patho_papercut_v1",
+                "title": "测试微小化毛囊",
+                "mode": "single",
+                "medical": True,
+                "source": str(patho_png),
+                "normalize_square": [420, 360],
+                "medical_systems": ["dermatology"],
+                "discovery": {
+                    "category": "pathology",
+                    "display_title": "测试微小化毛囊",
+                    "pair_group_id": "demo_follicle_pair",
+                    "state_role": "pathology",
+                    "aliases": ["微小化毛囊", "脱发毛囊"],
+                },
+            },
+        ]
+        packer.prepare_pair_joint_crops(items, raw_dir)
+        self.assertEqual(items[0]["fixed_source_crop_box"], items[1]["fixed_source_crop_box"])
+
+        # Pack only the normal half first -> verify_catalog must catch incomplete pair_group_id
+        packer.register_packed_asset(self.repo, items[0], raw_dir)
+        verify_half = subprocess.run(
+            [sys.executable, str(ROOT / "tools/verify_catalog.py"), "--root", str(self.repo), "--metadata-only"],
+            capture_output=True,
+            text=True,
+        )
+        self.assertNotEqual(verify_half.returncode, 0)
+        half_errs = json.loads(verify_half.stdout)["errors"]
+        self.assertTrue(any("papercut_pair_group_incomplete:demo_follicle_pair" in e for e in half_errs), half_errs)
+
+        # Pack the pathology peer -> verify_catalog passes cleanly and outer width bounds align identically
+        packer.register_packed_asset(self.repo, items[1], raw_dir)
+        verify_full = subprocess.run(
+            [sys.executable, str(ROOT / "tools/verify_catalog.py"), "--root", str(self.repo), "--metadata-only"],
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(verify_full.returncode, 0, verify_full.stdout + verify_full.stderr)
+        rows_pair = query(self.repo, pair_group="demo_follicle_pair")
+        self.assertEqual(rows_pair[0]["content_bounds"][0], rows_pair[1]["content_bounds"][0])
+        self.assertEqual(rows_pair[0]["content_bounds"][2], rows_pair[1]["content_bounds"][2])
 
 
 if __name__ == "__main__":

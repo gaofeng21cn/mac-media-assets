@@ -2210,6 +2210,16 @@
       "reason": "reconcile 保留的未登记本地旁件归档。所属素材已有正式登记版本，旁件不进入默认检索。",
       "replacement_id": "paper:puppet_clinician_generic_papercut_v1@b5889fa86a8b84e70eee",
       "reviewed_on": "2026-12-07"
+    },
+    "paper:hair_follicle_terminal_thick_papercut_v1@03686c98db14795d87c8": {
+      "status": "superseded",
+      "replacement_id": "paper:hair_follicle_terminal_thick_papercut_v1@98f5b90c9be9f01e2c79",
+      "reason": "修复配对独立包围盒缩放导致的画幅错位，改为原图联合包围盒 1:1 锁定配准（Alpha IoU 0.6518 -> 0.9834），保留旧版精确哈希追溯。"
+    },
+    "paper:hair_follicle_miniaturized_thin_papercut_v1@d1047f7d5fb45720e30d": {
+      "status": "superseded",
+      "replacement_id": "paper:hair_follicle_miniaturized_thin_papercut_v1@1cadb1a8951accc52d85",
+      "reason": "修复配对独立包围盒缩放导致的画幅错位，改为原图联合包围盒 1:1 锁定配准（Alpha IoU 0.6518 -> 0.9834），保留旧版精确哈希追溯。"
     }
   }
 }

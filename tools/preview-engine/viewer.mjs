@@ -60,6 +60,7 @@ const papercutShowcases = currentVisualRows
 const allItems = [...assemblyConfig, ...papercutShowcases];
 const styleSelect = document.querySelector('#style');
 const select = document.querySelector('#shot');
+const searchFilter = document.querySelector('#search-filter');
 const categoryFilter = document.querySelector('#category-filter');
 const styleSummary = document.querySelector('#style-summary');
 const galleryGrid = document.querySelector('#gallery-grid');
@@ -379,13 +380,31 @@ function populateShotOptions() {
   select.value = selected;
 }
 
+function matchesKeyword(row, rawQuery) {
+  const terms = String(rawQuery || '').trim().toLowerCase().split(/\s+/).filter(Boolean);
+  if (!terms.length) return true;
+  const meta = discoveryAssets[row.source_id] || row.discovery || {};
+  const haystack = [
+    row.source_id,
+    row.title,
+    meta.display_title,
+    meta.pair_group_id,
+    ...(meta.aliases || []),
+    ...(row.tags || []),
+    ...(meta.medical_systems || []),
+  ].filter(Boolean).join('\n').toLowerCase();
+  return terms.every(term => haystack.includes(term));
+}
+
 function renderGallery() {
   const filteredByStyle = filterRowsByStyle(currentVisualRows, activeStyle, discoveryAssets);
   const wantedCat = categoryFilter.value;
+  const keyword = searchFilter?.value || '';
   const shown = filteredByStyle
     .filter(r => !wantedCat || (discoveryAssets[r.source_id]?.category || r.discovery?.category) === wantedCat)
     .filter(r => matchesSystem(r, systemFilter.value, discoveryAssets))
     .filter(r => matchesPack(r, packFilter.value, discoveryAssets))
+    .filter(r => matchesKeyword(r, keyword))
     .sort((a, b) => (discoveryAssets[a.source_id]?.display_title || a.title).localeCompare(discoveryAssets[b.source_id]?.display_title || b.title, 'zh-CN'));
 
   const ptCount = filterRowsByStyle(currentVisualRows, 'papercut_theatre', discoveryAssets).length;
@@ -393,7 +412,7 @@ function renderGallery() {
   styleSummary.textContent = `当前显示 ${shown.length} 件（剪纸剧场 ${ptCount} · 水彩拼贴 ${pcCount}）`;
 
   galleryGrid.innerHTML = '';
-  for (const row of shown.slice(0, 60)) {
+  for (const row of shown) {
     const card = document.createElement('div');
     card.className = 'asset-card';
     const styles = assetStyles(row, discoveryAssets);
@@ -604,6 +623,7 @@ styleSelect.onchange = async () => {
 categoryFilter.onchange = renderGallery;
 systemFilter.onchange = renderGallery;
 packFilter.onchange = renderGallery;
+if (searchFilter) searchFilter.oninput = renderGallery;
 document.querySelector('#pair-mode').onclick = () => {
   pairOverlay = !pairOverlay;
   const button = document.querySelector('#pair-mode');

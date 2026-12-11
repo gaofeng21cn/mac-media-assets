@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hair_follicle_miniaturized_thin_papercut_v1",
+  "title": "雄激素性脱发毛囊微小化与细软毳毛剖面立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "dermatology",
+    "androgenetic_alopecia"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "雄激素性脱发毛囊微小化与细软毳毛剖面立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "毛囊微小化",
+      "毛囊萎缩",
+      "雄激素性脱发",
+      "雄脱",
+      "脂溢性脱发",
+      "细软毳毛",
+      "DHT脱发"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "pair_group_id": "hair_follicle_miniaturization_pair",
+    "state_role": "pathology",
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    88,
+    231,
+    771,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      88,
+      231,
+      771,
+      820
+    ],
+    "transparent_ratio": 0.5116,
+    "opaque_ratio": 0.4844,
+    "translucent_ratio": 0.0037,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 263,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与健康毛囊 1:1 外轮廓对齐，展示 DHT 作用下毛囊萎缩上移、毛干变细变短的渐进过程。",
+  "asset": {
+    "asset_id": "hair_follicle_miniaturized_thin_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      88,
+      231,
+      771,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "55b2c6cf8ec90a49c97d6540b2b747abc053ce59ce838c636e99ca52d8ae5017",
+      "bytes": 527942
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c97df936abdf9d4494c2ad2f2a1f0cd940fa35445fe5b060c6c9717a7d23b48a",
+      "bytes": 91957
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1e37d42123cffa2db5f1378a28e946421dba4cb7e0813c649e13841ed51e8f19",
+      "bytes": 838
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4da6279865cf977e23d37f92d437bfd08fd05430e2f964ad613083f338e61b60",
+      "bytes": 551
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hair_follicle_miniaturized_thin_papercut_v1@5f959c5f33f7e1fa21d0",
+    "source_record_sha256": "1fe53e1df2435117935227eb56726a9f6cfcbe44c3df2966b80ffab6dd888843",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "92628245dae2017c219cf696609b7621204ccf529fabb9b3160b247bdf746a6f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1cadb1a8951accc52d85"
+}

@@ -516,6 +516,112 @@ def crop_component(rgba: Any, comp: dict[str, Any], pad: int = 4) -> Image.Image
     return im
 
 
+def detect_sprite_sheet_grid(im: Image.Image, *, min_gap: int = 18, min_span: int = 30) -> tuple[int, int]:
+    """Return (col_bands, row_bands) of visible foreground separated by full-axis transparent gaps."""
+    rgba = im.convert("RGBA")
+    if np is None:
+        w, h = rgba.size
+        alpha = list(rgba.getchannel("A").getdata())
+        col_has = [any(alpha[y * w + x] >= 25 for y in range(h)) for x in range(w)]
+        row_has = [any(alpha[y * w + x] >= 25 for x in range(w)) for y in range(h)]
+    else:
+        fg = np.array(rgba)[..., 3] >= 25
+        col_has = fg.any(axis=0).tolist()
+        row_has = fg.any(axis=1).tolist()
+
+    def _count_bands(flags: list[bool]) -> int:
+        idx = [i for i, v in enumerate(flags) if v]
+        if not idx:
+            return 0
+        starts = [idx[0]]
+        ends: list[int] = []
+        for a, b in zip(idx, idx[1:]):
+            if b - a >= min_gap:
+                ends.append(a)
+                starts.append(b)
+        ends.append(idx[-1])
+        return sum((e - s + 1) >= min_span for s, e in zip(starts, ends))
+
+    return _count_bands(col_has), _count_bands(row_has)
+
+
+def extract_fullframe_defringed(
+    src_path: Path,
+    *,
+    trim_px: int = 1,
+    keep_all_components: bool = False,
+    min_area: int = 600,
+    clear_interior_magenta: bool = True,
+    flood_start_thresh: float = 0.26,
+    flood_step_thresh: float = 0.20,
+) -> tuple[Image.Image, tuple[int, int, int, int]]:
+    """Clean and defringe in original full-frame coordinates, returning (defringed_full, tight_bbox)."""
+    raw_image = Image.open(src_path).convert("RGBA")
+    raw = raw_image if np is None else np.array(raw_image)
+    rgba, fg = extract_foreground_mask_and_clean(
+        raw,
+        clear_interior_magenta=clear_interior_magenta,
+        flood_start_thresh=flood_start_thresh,
+        flood_step_thresh=flood_step_thresh,
+    )
+    if np is None:
+        fg_image = Image.new("L", raw_image.size)
+        fg_image.putdata([255 if active else 0 for active in fg])
+        comps = connected_components(fg_image, min_area=min_area)
+    else:
+        comps = connected_components(fg, min_area=min_area)
+    if not comps:
+        raise ValueError(f"未检测到有效前景主体: {src_path}")
+    selected = comps if keep_all_components else [max(comps, key=lambda c: c["area"])]
+    if np is None:
+        keep_global = bytearray(raw_image.width * raw_image.height)
+        for c in selected:
+            bx0, by0, bx1, by1 = c["bbox"]
+            mask, mask_width, _ = c["mask"]
+            for y in range(by1 - by0):
+                for x in range(bx1 - bx0):
+                    if mask[y * mask_width + x]:
+                        keep_global[(by0 + y) * raw_image.width + bx0 + x] = 1
+        dil = bytearray(keep_global)
+        for y in range(raw_image.height):
+            for x in range(raw_image.width):
+                if keep_global[y * raw_image.width + x]:
+                    for dy in range(-2, 3):
+                        for dx in range(-2, 3):
+                            nx, ny = x + dx, y + dy
+                            if 0 <= nx < raw_image.width and 0 <= ny < raw_image.height:
+                                dil[ny * raw_image.width + nx] = 1
+        pixels = list(rgba.getdata())
+        full_im = Image.new("RGBA", raw_image.size)
+        full_im.putdata([pixel if dil[i] else (0, 0, 0, 0) for i, pixel in enumerate(pixels)])
+    else:
+        keep_global = np.zeros_like(fg)
+        for c in selected:
+            bx0, by0, bx1, by1 = c["bbox"]
+            keep_global[by0:by1, bx0:bx1] |= c["mask"]
+        dil = keep_global.copy()
+        h_g, w_g = dil.shape
+        for dy in (-2, -1, 0, 1, 2):
+            for dx in (-2, -1, 0, 1, 2):
+                sy0, sy1 = max(0, -dy), min(h_g, h_g - dy)
+                sx0, sx1 = max(0, -dx), min(w_g, w_g - dx)
+                dy0, dx0 = max(0, dy), max(0, dx)
+                dil[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)] |= keep_global[sy0:sy1, sx0:sx1]
+        cleaned_rgba = rgba.copy()
+        cleaned_rgba[~dil] = 0
+        full_im = Image.fromarray(cleaned_rgba, "RGBA")
+    defringed = defringe_cutout_edge(full_im, trim_px=trim_px)
+    if np is None:
+        bbox = defringed.getchannel("A").point(lambda alpha: 255 if alpha >= 25 else 0).getbbox()
+    else:
+        arr = np.array(defringed)
+        ys, xs = np.where(arr[..., 3] >= 25)
+        bbox = (int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1) if len(xs) else None
+    if bbox is None:
+        raise ValueError(f"去紫边后无可见像素: {src_path}")
+    return defringed, bbox
+
+
 def extract_clean_cutout(
     src_path: Path,
     *,
@@ -528,8 +634,39 @@ def extract_clean_cutout(
     flood_step_thresh: float = 0.20,
     target_max_side: int | None = 860,
     normalize_square: tuple[int, int] | None = None,
+    fixed_source_crop_box: tuple[int, int, int, int] | None = None,
 ) -> Image.Image:
     """Extract clean cutout from `#FF00FF` or RGBA image with tight transparent margin."""
+    if fixed_source_crop_box is not None:
+        defringed_full, _ = extract_fullframe_defringed(
+            src_path,
+            trim_px=trim_px,
+            keep_all_components=keep_all_components,
+            min_area=min_area,
+            clear_interior_magenta=clear_interior_magenta,
+            flood_start_thresh=flood_start_thresh,
+            flood_step_thresh=flood_step_thresh,
+        )
+        tight = defringed_full.crop(fixed_source_crop_box)
+        if normalize_square is not None:
+            canvas_size, target_span = normalize_square
+            w, h = tight.size
+            scale = target_span / max(1, max(w, h))
+            nw = max(1, int(round(w * scale)))
+            nh = max(1, int(round(h * scale)))
+            resized = tight.resize((nw, nh), Image.Resampling.LANCZOS)
+            out = Image.new("RGBA", (canvas_size, canvas_size), (0, 0, 0, 0))
+            out.paste(resized, ((canvas_size - nw) // 2, (canvas_size - nh) // 2))
+            return clamp_stray_alpha(out)
+        if target_max_side and max(tight.size) > target_max_side - pad * 2:
+            span = target_max_side - pad * 2
+            scale = span / max(tight.size)
+            nw = max(1, int(round(tight.width * scale)))
+            nh = max(1, int(round(tight.height * scale)))
+            tight = tight.resize((nw, nh), Image.Resampling.LANCZOS)
+        canvas = Image.new("RGBA", (tight.width + pad * 2, tight.height + pad * 2), (0, 0, 0, 0))
+        canvas.paste(tight, (pad, pad))
+        return clamp_stray_alpha(canvas)
     raw_image = Image.open(src_path).convert("RGBA")
     raw = raw_image if np is None else np.array(raw_image)
     rgba, fg = extract_foreground_mask_and_clean(
@@ -1032,8 +1169,8 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> d
     is_medical = bool(item.get("medical", kind == "medical_cutout"))
     discovery = dict(item["discovery"])
     discovery["style"] = ["papercut_theatre"]
-    for field in ("pack_tier", "medical_systems", "pair_group_id", "state_role"):
-        if field in item:
+    for field in ("pack_tier", "medical_systems", "pair_group_id", "state_role", "aliases"):
+        if field in item and field not in discovery:
             discovery[field] = item[field]
     if not discovery.get("pack_tier"):
         discovery["pack_tier"] = item.get("pack_tier", "papercut-core")
@@ -1041,6 +1178,12 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> d
         discovery["medical_systems"] = item.get("medical_systems", [])
     if "medium" not in discovery:
         discovery["medium"] = ["puppet_rig", "cutout"] if mode == "puppet_rig" else ["cutout"]
+    if not discovery.get("aliases"):
+        auto_aliases: list[str] = []
+        for cand in [discovery.get("display_title"), item.get("title"), identifier.replace("_papercut_v1", "").replace("_", " ")]:
+            if isinstance(cand, str) and cand.strip() and cand.strip() not in auto_aliases:
+                auto_aliases.append(cand.strip())
+        discovery["aliases"] = auto_aliases
 
     taxonomy = json.loads((root / "collections/taxonomy.json").read_text(encoding="utf-8"))
     valid_categories = {c["id"] for c in taxonomy.get("categories", [])}
@@ -1095,6 +1238,7 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> d
             if not src_raw.is_absolute():
                 src_raw = (base_dir / src_raw).resolve()
             norm_sq = tuple(item["normalize_square"]) if item.get("normalize_square") else None
+            fixed_crop = tuple(item["fixed_source_crop_box"]) if item.get("fixed_source_crop_box") else None
             cutout = extract_clean_cutout(
                 src_raw,
                 trim_px=int(item.get("trim_px", 1)),
@@ -1104,7 +1248,12 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> d
                 clear_interior_magenta=bool(item.get("clear_interior_magenta", True)),
                 target_max_side=item.get("target_max_side", 860),
                 normalize_square=norm_sq,  # type: ignore[arg-type]
+                fixed_source_crop_box=fixed_crop,  # type: ignore[arg-type]
             )
+            if not item.get("allow_multi_cell_grid", False):
+                gx, gy = detect_sprite_sheet_grid(cutout)
+                if gx >= 2 and gy >= 2:
+                    raise ValueError(f"{identifier}: 检测到 {gx}x{gy} 多宫格分离精灵图，严禁作为单主体剪纸道具入库")
             payload_desc, alpha_meta = add_png_as_webp("files/payload.png", cutout, "payload")
             entry_rel = payload_desc["path"]
             content_bounds = alpha_meta["visible_bbox_alpha_ge_25"]
@@ -1457,11 +1606,35 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> d
             "canonical_series_id": None,
         }
 
-        # Update catalog/assets.jsonl (replace any prior revision of same source_id unless keep_history)
+        # Update catalog/assets.jsonl (supports keep_history=True to mark prior revisions superseded)
         from query_assets import all_catalog_rows, effective_row, load_curation
 
+        keep_history = bool(item.get("keep_history", False))
+        curation_path = root / "collections/curation.json"
+        if keep_history and curation_path.is_file():
+            curation_doc = json.loads(curation_path.read_text(encoding="utf-8"))
+            cur_assets = curation_doc.setdefault("assets", {})
+            changed_curation = False
+            for old_row in all_catalog_rows(root):
+                if old_row.get("source_id") == identifier and old_row.get("id") != exact_id:
+                    cur_assets[old_row["id"]] = {
+                        "status": "superseded",
+                        "replacement_id": exact_id,
+                        "reason": item.get("supersede_reason", "外轮廓联合包围盒 1:1 锁定重配准升级，保留旧版精确哈希追溯。"),
+                    }
+                    changed_curation = True
+            if changed_curation:
+                write(curation_path, curation_doc)
+
         curation = load_curation(root)
-        existing_rows = [r for r in all_catalog_rows(root) if r.get("source_id") != identifier]
+        if keep_history:
+            existing_rows = [
+                effective_row(r, curation)
+                for r in all_catalog_rows(root)
+                if r.get("id") != exact_id
+            ]
+        else:
+            existing_rows = [r for r in all_catalog_rows(root) if r.get("source_id") != identifier]
         existing_rows.append(effective_row(catalog_row, curation))
         existing_rows.sort(key=lambda r: r["id"])
         (root / "catalog/assets.jsonl").write_text(
@@ -1517,9 +1690,47 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> d
         }
 
 
+def prepare_pair_joint_crops(items: list[dict[str, Any]], base_dir: Path) -> None:
+    """Compute shared full-frame union crop boxes and real Alpha IoU for paired single cutouts."""
+    by_pair: dict[str, list[dict[str, Any]]] = {}
+    for it in items:
+        pg = it.get("pair_group_id") or (it.get("discovery") or {}).get("pair_group_id")
+        if pg and it.get("mode", "single") == "single" and not it.get("fixed_source_crop_box"):
+            by_pair.setdefault(str(pg), []).append(it)
+    for pg, members in by_pair.items():
+        if len(members) < 2:
+            continue
+        extracted: list[tuple[dict[str, Any], Image.Image, tuple[int, int, int, int]]] = []
+        sizes: set[tuple[int, int]] = set()
+        for it in members:
+            src_raw = Path(it["source"])
+            if not src_raw.is_absolute():
+                src_raw = (base_dir / src_raw).resolve()
+            defringed_full, bbox = extract_fullframe_defringed(
+                src_raw,
+                trim_px=int(it.get("trim_px", 1)),
+                keep_all_components=bool(it.get("keep_all_components", False)),
+                min_area=int(it.get("min_area", 600)),
+                clear_interior_magenta=bool(it.get("clear_interior_magenta", True)),
+            )
+            sizes.add(defringed_full.size)
+            extracted.append((it, defringed_full, bbox))
+        if len(sizes) != 1:
+            continue
+        joint_box = (
+            min(b[0] for _, _, b in extracted),
+            min(b[1] for _, _, b in extracted),
+            max(b[2] for _, _, b in extracted),
+            max(b[3] for _, _, b in extracted),
+        )
+        for it, _, _ in extracted:
+            it["fixed_source_crop_box"] = list(joint_box)
+
+
 def pack_batch(root: Path, spec_path: Path) -> dict[str, Any]:
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
-    items = spec.get("assets", [spec])
+    items = [dict(it) for it in spec.get("assets", [spec])]
+    prepare_pair_joint_crops(items, spec_path.parent)
     packed = []
     for item in items:
         packed.append(register_packed_asset(root, item, spec_path.parent))

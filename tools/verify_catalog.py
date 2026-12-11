@@ -422,6 +422,39 @@ def main() -> int:
         summary = pcov.get("summary") or {}
         if summary.get("total_slots") != counted_total or summary.get("covered_slots") != counted_covered:
             errors.append(f"papercut_coverage_summary_stale:{summary.get('covered_slots')}/{summary.get('total_slots')}!={counted_covered}/{counted_total}")
+        active_papercut_sids = {
+            sid for sid, mrow in active_rows_by_source.items()
+            if "papercut_theatre" in seq((mrow.get("discovery") or {}).get("style"))
+        }
+        if summary.get("active_papercut_assets") is not None and summary.get("active_papercut_assets") != len(active_papercut_sids):
+            errors.append(f"papercut_coverage_active_count_stale:{summary.get('active_papercut_assets')}!={len(active_papercut_sids)}")
+
+    # Verify active papercut_theatre pair_group_id closure, identical canvas size, and non-empty aliases
+    papercut_pair_groups: dict[str, list[dict]] = {}
+    for sid, mrow in active_rows_by_source.items():
+        mdisc = mrow.get("discovery") or {}
+        if "papercut_theatre" not in seq(mdisc.get("style")):
+            continue
+        aliases_list = mdisc.get("aliases")
+        if not isinstance(aliases_list, list) or not any(isinstance(a, str) and a.strip() for a in aliases_list):
+            errors.append(f"papercut_missing_aliases:{mrow.get('id')}")
+        pg_id = mdisc.get("pair_group_id")
+        if pg_id:
+            papercut_pair_groups.setdefault(str(pg_id), []).append(mrow)
+    for pg_id, members in sorted(papercut_pair_groups.items()):
+        roles = {(m.get("discovery") or {}).get("state_role") for m in members}
+        if len(members) < 2 or "pathology" not in roles or not ({"normal", "relieved"} & roles):
+            errors.append(f"papercut_pair_group_incomplete:{pg_id}:{sorted(str(x) for x in roles)}")
+        canvas_sizes: set[tuple[int, int]] = set()
+        for m in members:
+            rec_rel = m.get("portable_record")
+            if rec_rel and (root / rec_rel).is_file():
+                rec_obj = json.loads((root / rec_rel).read_text(encoding="utf-8"))
+                img_sz = (rec_obj.get("alpha_measurement") or {}).get("image_size")
+                if isinstance(img_sz, list) and len(img_sz) == 2:
+                    canvas_sizes.add((int(img_sz[0]), int(img_sz[1])))
+        if len(canvas_sizes) > 1:
+            errors.append(f"papercut_pair_group_canvas_size_mismatch:{pg_id}:{sorted(canvas_sizes)}")
     for filename, field in [('assemblies.json', 'assemblies'), ('event-kits.json', 'kits')]:
         source = root / 'collections' / filename
         if not source.is_file():
