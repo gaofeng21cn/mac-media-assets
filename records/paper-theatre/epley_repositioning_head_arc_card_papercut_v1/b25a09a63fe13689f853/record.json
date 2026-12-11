@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "epley_repositioning_head_arc_card_papercut_v1",
+  "title": "耳石症 Epley 手法复位圆弧导轨头位旋转示意卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures",
+    "ent_eye_dental",
+    "epley_maneuver"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "耳石症 Epley 手法复位圆弧导轨头位旋转示意卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "耳石复位",
+      "Epley复位",
+      "手法复位",
+      "耳石症复位",
+      "变位试验",
+      "转头复位"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    701
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      713
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      701
+    ],
+    "transparent_ratio": 0.1428,
+    "opaque_ratio": 0.8513,
+    "translucent_ratio": 0.0053,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2153,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "一体连通圆弧导轨展示板，配合动画箭头演示耳石手法复位按特定角度连续转头将脱落耳石导回椭圆囊，不可当作患者自行盲练教程。",
+  "asset": {
+    "asset_id": "epley_repositioning_head_arc_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      701
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f412d30dcced94fa7ad56b07d3ee182520a11f736fc9dd0fb9589c7bba61256c",
+      "bytes": 641236
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7a09145818820ccc7d21117c89f169d2b775465d45690701902776eeb143f2db",
+      "bytes": 56825
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "fad7c759a339b9e5003cb961aac60b04fc7063b9c4c409fd35fd676935bdb1fa",
+      "bytes": 551
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "47064fcec356ed78c0047848851b3a697b2b2062dda1873019c202790260faf2",
+      "bytes": 620
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:epley_repositioning_head_arc_card_papercut_v1@209c7404b1c6ea696a90",
+    "source_record_sha256": "be9e8971a5f8fa17a51e030b8507d136ca215d5fa063470bd40c7217045aa636",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "56fa37ce7cfe78fc27c9bdedbccbee0ae0765c7bd92470920b65522e3506c677",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 713,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b25a09a63fe13689f853"
+}

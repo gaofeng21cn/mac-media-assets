@@ -1,0 +1,153 @@
+{
+  "schema": "animation_element/v1",
+  "id": "contrast_breastfeeding_safe_shield_papercut_v1",
+  "title": "增强造影剂哺乳期安全不断奶护盾与 30 分钟留观计时徽章立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "obgyn_breast",
+    "oncology_screening",
+    "contrast_media_safety"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "增强造影剂哺乳期安全不断奶护盾与 30 分钟留观计时徽章立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "oncology_screening",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "造影剂哺乳",
+      "增强CT不断奶",
+      "造影留观30分钟",
+      "造影剂安全",
+      "碘造影剂母乳"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    608,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      620,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      608,
+      848
+    ],
+    "transparent_ratio": 0.2699,
+    "opaque_ratio": 0.7235,
+    "translucent_ratio": 0.0061,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "一体护盾徽章，传达造影安全两大循证结论：注射后保留留置针留观 30 分钟防迟发过敏，以及碘/钆造影剂婴儿经母乳吸收低于 0.01% 无需暂停母乳。",
+  "asset": {
+    "asset_id": "contrast_breastfeeding_safe_shield_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      608,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "deae21f7b98ea6a996ff558d9c9bc266f60f01e84cf49181cafe25dd72f72003",
+      "bytes": 481590
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7bb820dad3db166eb82612ed88831274f2e49d31e12c0006239b7d93308f631e",
+      "bytes": 65572
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "703bf5f9d32fa05f7a64d495392cb9a598252cf09e4de19b295b03f3aa165b14",
+      "bytes": 549
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "42f80802d9ecd351e7f45bd3e493a1e6fb7fe3a2c082d20baa37a04e74adbc6c",
+      "bytes": 653
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:contrast_breastfeeding_safe_shield_papercut_v1@9c46701618298636e890",
+    "source_record_sha256": "c3cd45fbae2fd50edb7ff4f3d3b8a2025a3efb6ed1ef0d94ce8e6507dc66e498",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "cc88270eab77232efc6f70dc087041abb6d351406df2d636b9580bcc43f39960",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 620,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6ba853764245a9437fa8"
+}

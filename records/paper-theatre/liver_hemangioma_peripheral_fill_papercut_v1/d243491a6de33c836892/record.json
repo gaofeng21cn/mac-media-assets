@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "liver_hemangioma_peripheral_fill_papercut_v1",
+  "title": "肝良性血管瘤增强扫描边缘结节状向中心渐进填充剖面立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "gi_hepatobiliary",
+    "hepatic_hemangioma",
+    "contrast_ct"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "肝良性血管瘤增强扫描边缘结节状向中心渐进填充剖面立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "oncology_screening"
+    ],
+    "pair_group_id": "liver_contrast_enhancement_pair",
+    "state_role": "normal",
+    "aliases": [
+      "肝血管瘤",
+      "渐进性填充",
+      "慢进慢出",
+      "良性肝占位",
+      "肝脏增强显影"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    174,
+    820,
+    686
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      174,
+      820,
+      686
+    ],
+    "transparent_ratio": 0.603,
+    "opaque_ratio": 0.3929,
+    "translucent_ratio": 0.0036,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2402,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与肝恶性病灶快进快出图 1:1 共享外框对齐，展示增强 CT/MRI 下良性肝血管瘤典型的边缘结节状强化并向中心缓慢渐进填充特征。",
+  "asset": {
+    "asset_id": "liver_hemangioma_peripheral_fill_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      174,
+      820,
+      686
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1b0c893dec8cd40ea335043f8df84038c91545f1ba3ae6de64c24543e1cd9587",
+      "bytes": 359796
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e0d444bfe6682cbf3644434ee329d2d11ce4f34096453aea66e14d089c2cfc86",
+      "bytes": 57797
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "730d88a0c6c34788854a24448995ac7877069cc448e0f4826d7e491679ec1f8d",
+      "bytes": 875
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "00b6f258c3845655ce8bc9fac6fecc9dba6ef432e8b3e9e4c0d6d562878eb512",
+      "bytes": 623
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:liver_hemangioma_peripheral_fill_papercut_v1@10d9f55cd4b0d6f383fd",
+    "source_record_sha256": "c9b524769ee086342a83f8a11cba04f6f5ef0b49680548078639715dbe086aa4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "965f83f1228cd0eb1cb40ceab9b1197594e9d237a503c4d82feaf7c98b02b096",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d243491a6de33c836892"
+}

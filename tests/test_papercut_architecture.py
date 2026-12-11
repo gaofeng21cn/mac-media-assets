@@ -24,10 +24,10 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
     def test_pack_pair_and_chinese_system_queries(self):
         cov_doc = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))
         coverage = cov_doc['summary']
-        self.assertEqual(coverage['total_slots'], 196)
-        self.assertEqual(coverage['covered_slots'], 196)
+        self.assertEqual(coverage['total_slots'], 212)
+        self.assertEqual(coverage['covered_slots'], 212)
         self.assertEqual(coverage['pending_slots'], 0)
-        self.assertEqual(coverage['active_papercut_assets'], 250)
+        self.assertEqual(coverage['active_papercut_assets'], 270)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
 
@@ -50,6 +50,23 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         self.assertIn('wedge_elevation_pillow_papercut_v1', {r['source_id'] for r in query(ROOT, text='反流枕', style='papercut_theatre')})
         self.assertIn('toenail_onychomycosis_thick_crumbly_papercut_v1', {r['source_id'] for r in query(ROOT, text='灰指甲', style='papercut_theatre')})
         self.assertIn('wisdom_tooth_horizontal_impacted_papercut_v1', {r['source_id'] for r in query(ROOT, text='阻生智齿', style='papercut_theatre')})
+        self.assertIn('inner_ear_canal_otolith_dislodged_papercut_v1', {r['source_id'] for r in query(ROOT, text='耳石症', style='papercut_theatre')})
+        self.assertIn('standing_lower_limb_blood_pooling_hypoperfusion_papercut_v1', {r['source_id'] for r in query(ROOT, text='眼前发黑', style='papercut_theatre')})
+        self.assertIn('foamy_urine_vs_uacr_dual_cup_card_papercut_v1', {r['source_id'] for r in query(ROOT, text='泡沫尿', style='papercut_theatre')})
+        self.assertIn('liver_malignant_washin_washout_papercut_v1', {r['source_id'] for r in query(ROOT, text='快进快出', style='papercut_theatre')})
+        self.assertIn('tumor_marker_benign_confounders_radar_papercut_v1', {r['source_id'] for r in query(ROOT, text='肿标假阳性', style='papercut_theatre')})
+
+        for n21_n22_pg in (
+            'semicircular_canal_otolith_pair',
+            'cerebral_perfusion_venus_pooling_pair',
+            'renal_cyst_bosniak_pair',
+            'liver_contrast_enhancement_pair',
+        ):
+            pg_rows = query(ROOT, pair_group=n21_n22_pg)
+            self.assertEqual([r['discovery']['state_role'] for r in pg_rows], ['normal', 'pathology'])
+            for member in pg_rows:
+                rec = json.loads((ROOT / member['portable_record']).read_text(encoding='utf-8'))
+                self.assertEqual(rec['alpha_measurement']['image_size'], [860, 860])
 
         # hair_follicle_miniaturization_pair joint crop alignment + superseded historical revision traceability
         follicle_pair = query(ROOT, pair_group='hair_follicle_miniaturization_pair')
@@ -125,7 +142,7 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         taxonomy = json.loads((ROOT / "collections/taxonomy.json").read_text(encoding="utf-8"))
         valid_categories = {c["id"] for c in taxonomy["categories"]}
         self.assertEqual(len(valid_categories), 17)
-        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 16)
+        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 17)
         self.assertCountEqual(
             [row['source_id'] for row in query(ROOT, category='triage_maps')],
             [
@@ -138,6 +155,8 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
                 'carotid_stenosis_50_70_triage_map_papercut_v1',
                 'palpitation_four_triggers_triage_map_papercut_v1',
                 'rehab_three_step_staircase_papercut_v1',
+                'vertigo_duration_four_zone_triage_dial_papercut_v1',
+                'four_imaging_modalities_radiation_scale_papercut_v1',
             ],
         )
         self.assertEqual(len(taxonomy["medical_systems"]), 14)

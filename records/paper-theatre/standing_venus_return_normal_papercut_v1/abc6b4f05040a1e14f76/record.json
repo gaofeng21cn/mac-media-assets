@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "standing_venus_return_normal_papercut_v1",
+  "title": "站立位小腿肌肉泵收缩托举静脉回心与脑供血充盈剖面立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "cardiovascular",
+    "venous_return",
+    "cerebral_perfusion"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "站立位小腿肌肉泵收缩托举静脉回心与脑供血充盈剖面立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "cardiovascular",
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "cerebral_perfusion_venus_pooling_pair",
+    "state_role": "normal",
+    "aliases": [
+      "正常脑供血",
+      "小腿肌肉泵",
+      "静脉回心",
+      "直立血压调节",
+      "脑灌注正常"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    279,
+    40,
+    581,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      279,
+      40,
+      581,
+      820
+    ],
+    "transparent_ratio": 0.6944,
+    "opaque_ratio": 0.3027,
+    "translucent_ratio": 0.0028,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1853,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与直立下肢淤血低灌注图 1:1 共享外框对齐，展示正常起立时小腿肌肉泵与交感血管收缩迅速托举血液回心、保障脑部红润充盈供血。",
+  "asset": {
+    "asset_id": "standing_venus_return_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      279,
+      40,
+      581,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4b940066578ad3c9261c985fc96300a1dedde250cc7b0d0e29e148fa27681a72",
+      "bytes": 298820
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6524b2ce68ba55de3078d9525d009f3f2b4152f8600041b3b42fc1cc380b6bd1",
+      "bytes": 52141
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "11b1efa907476fcac86ded904d063d15e8efddacd6cbbc42de08c32e1cac21f0",
+      "bytes": 891
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "621e07172317cd369adfd05a0ef0e67f0654dbef3a003724fa06427e6a30a744",
+      "bytes": 630
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:standing_venus_return_normal_papercut_v1@545cca481e02812dc8e8",
+    "source_record_sha256": "7c134b4a48a2cf1b8e5aa20a116e60855e85d267e38f921f7e1b37592a3fac9a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "58893eb445979ffa626ffd1326a2ab28c6147d13cfb3102861710b686ec717b0",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "abc6b4f05040a1e14f76"
+}

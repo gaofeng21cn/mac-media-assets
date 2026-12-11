@@ -1,0 +1,155 @@
+{
+  "schema": "animation_element/v1",
+  "id": "inner_ear_canal_otolith_dislodged_papercut_v1",
+  "title": "耳石微晶脱落滑入后半规管搅动内淋巴液触发眩晕病理立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "ent_eye_dental",
+    "bppv",
+    "vertigo"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "耳石微晶脱落滑入后半规管搅动内淋巴液触发眩晕病理立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "semicircular_canal_otolith_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "耳石症",
+      "耳石脱落",
+      "良性阵发性位置性眩晕",
+      "BPPV",
+      "半规管落石",
+      "翻身眩晕"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    52,
+    40,
+    808,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      52,
+      40,
+      808,
+      820
+    ],
+    "transparent_ratio": 0.4252,
+    "opaque_ratio": 0.5707,
+    "translucent_ratio": 0.0037,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与正常内耳椭圆囊基线 1:1 原位叠化揭示，展示耳石症（BPPV）碳酸钙微晶脱落掉进后半规管、翻身时带动液体冲击嵴顶引发几十秒天旋地转。",
+  "asset": {
+    "asset_id": "inner_ear_canal_otolith_dislodged_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      52,
+      40,
+      808,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8e621b7ac258b0bcabb6abc16607ecbabce8f52e250348cc7fa315d29d77631c",
+      "bytes": 651058
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "71f1c679ea25cd564a6219d629f7da5c84901fbf7aa16095af0864c6bad6ae3b",
+      "bytes": 93400
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "24ea067857ba58d16ba9fcdcaec78a779157f2db3f75bf9a2e9cc05576da8874",
+      "bytes": 876
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "82e4bcdaea2b6f04df4e067d483e6a671f303ae2f6aa63f7be05bc447b7358aa",
+      "bytes": 640
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:inner_ear_canal_otolith_dislodged_papercut_v1@852b642a00525e129f5e",
+    "source_record_sha256": "98bc29c94cc49c4a5dac100257fa6e608751049e97ffc5ba25003c76b768ab8c",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "038d9be64da9eae5ee519024291729e62041e1353a8df2470b7199495661a123",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "800747363d54562138dd"
+}

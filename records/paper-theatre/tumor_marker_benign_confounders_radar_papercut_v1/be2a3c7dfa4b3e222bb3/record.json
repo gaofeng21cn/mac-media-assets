@@ -1,0 +1,153 @@
+{
+  "schema": "animation_element/v1",
+  "id": "tumor_marker_benign_confounders_radar_papercut_v1",
+  "title": "血清肿瘤标志物吸烟炎症生理期结石溶血五大良性干扰雷达盘立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism",
+    "oncology_screening",
+    "tumor_markers",
+    "false_positive"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "血清肿瘤标志物吸烟炎症生理期结石溶血五大良性干扰雷达盘立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "肿瘤标志物升高",
+      "肿标假阳性",
+      "CEA偏高",
+      "CA125升高",
+      "NSE溶血假阳性",
+      "肿标箭头"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    823,
+    829
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      835,
+      841
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      823,
+      829
+    ],
+    "transparent_ratio": 0.2622,
+    "opaque_ratio": 0.7316,
+    "translucent_ratio": 0.0062,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2065,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "一体五瓣良性干扰雷达圆盘，解析体检肿瘤标志物轻度箭头常见假阳性诱因：吸烟（CEA）、炎症胃炎、经期孕期（CA125）、胆胰结石（CA19-9）与抽血溶血（NSE）。",
+  "asset": {
+    "asset_id": "tumor_marker_benign_confounders_radar_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      823,
+      829
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "24c3961790df7d7ac33887aece69903044cd5d9d61fe9334f993051f66386a07",
+      "bytes": 636274
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9f70b2d7323608ec32286eaf8b2f06b80638d9e4472f2920d388e95a63aa41d0",
+      "bytes": 75916
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c51d057187e0badc2d56a56e1ff36d0b99c4e2c2eeb449a491e87f5eb03c9dd8",
+      "bytes": 555
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f753096489c5bb7c91d3dc935edc464926f385d764ce2f867fbe523fe47d3ca6",
+      "bytes": 675
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:tumor_marker_benign_confounders_radar_papercut_v1@92179410fb915ded6b5d",
+    "source_record_sha256": "7f1ea9a13df1cc44bc686b6e73cf954f2e5b085da2d6391a77b9a54d17fad254",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e29ef82d2748218f9c8203de35fed8cac03fa8ba3f918c2afae58ebe263e4d8e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 835,
+        "height": 841,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "be2a3c7dfa4b3e222bb3"
+}

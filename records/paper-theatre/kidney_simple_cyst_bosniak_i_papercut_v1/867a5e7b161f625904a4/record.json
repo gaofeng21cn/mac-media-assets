@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "kidney_simple_cyst_bosniak_i_papercut_v1",
+  "title": "肾皮质边缘薄壁光滑清亮单纯性肾囊肿（Bosniak I 级）立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "renal_urology",
+    "simple_renal_cyst",
+    "bosniak"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "肾皮质边缘薄壁光滑清亮单纯性肾囊肿（Bosniak I 级）立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "renal_urology",
+      "oncology_screening"
+    ],
+    "pair_group_id": "renal_cyst_bosniak_pair",
+    "state_role": "normal",
+    "aliases": [
+      "单纯性肾囊肿",
+      "Bosniak I级",
+      "良性肾囊肿",
+      "肾水泡",
+      "肾脏小囊肿"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    186,
+    41,
+    673,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      186,
+      41,
+      673,
+      820
+    ],
+    "transparent_ratio": 0.5788,
+    "opaque_ratio": 0.4161,
+    "translucent_ratio": 0.0045,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1797,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与复杂分隔肾囊肿 1:1 共享外框对齐，展示体检最常见的 Bosniak I 级单纯性肾囊肿（壁薄光滑、内液清亮均匀、无分隔钙化，良性免穿刺）。",
+  "asset": {
+    "asset_id": "kidney_simple_cyst_bosniak_i_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      186,
+      41,
+      673,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5bfd1b8fbdcd643ce2c5473b396e3a04f5d8ed87a7e55188332eb7f3115f032d",
+      "bytes": 371034
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d2d5ee468790621164e3864973dce6fc3e0fbd6c156fe933e8c1914d058dccad",
+      "bytes": 52633
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f044ac37a90d449bd079251c3d798870b51b3b4f846104cc4cf4f4a679d05113",
+      "bytes": 870
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "049bebdd1b2ea117b4f6f185e276299493b9cb5c34ce9055c76ac9d0a863ce5c",
+      "bytes": 636
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:kidney_simple_cyst_bosniak_i_papercut_v1@2f661cc1e6c1fa6d2358",
+    "source_record_sha256": "a22a9858c97ca985fb1edb4d8593b3263594b2a6a8d41290b4944dbc6b9530ec",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4c36d72b68c5389d8a3b29618b435d6e0aac0f8797be3d3dec01753e4d4d9c1c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "867a5e7b161f625904a4"
+}

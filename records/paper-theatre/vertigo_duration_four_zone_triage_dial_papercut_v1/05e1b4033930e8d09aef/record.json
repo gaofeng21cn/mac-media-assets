@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "vertigo_duration_four_zone_triage_dial_papercut_v1",
+  "title": "眩晕发作时长四区段病因分诊罗盘卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps",
+    "ent_eye_dental",
+    "neuro_sleep_mental",
+    "vertigo_triage"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "眩晕发作时长四区段病因分诊罗盘卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "眩晕时长罗盘",
+      "头晕分诊地图",
+      "TiTrATE分诊",
+      "梅尼埃时长",
+      "眩晕鉴别盘"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    758,
+    784
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      770,
+      796
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      758,
+      784
+    ],
+    "transparent_ratio": 0.2747,
+    "opaque_ratio": 0.7183,
+    "translucent_ratio": 0.007,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1762,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "无字四扇区时长罗盘底板，供上屏叠加几十秒（耳石症）、20分钟至12小时（梅尼埃病）、数小时（前庭性偏头痛）与连晕数天（前庭神经炎/后循环卒中）分流标签。",
+  "asset": {
+    "asset_id": "vertigo_duration_four_zone_triage_dial_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      758,
+      784
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0e71652f6c7fa884e5e1a52636b53e8040d94639a97af7d704b773470c868404",
+      "bytes": 521324
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ec37fccdc3e12035dc054d811b2a7bc5f9599af6ba8ef711ad59867a2d09361a",
+      "bytes": 56166
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "dc6ca03470c5bd6d3c035e72a7fa9e3cfbd1cc8759b5c1c760a7864f5ab7304c",
+      "bytes": 555
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0231efdb4e266d43f05b359bbd44deaa3b218df855b094730588312ef08a3d79",
+      "bytes": 648
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:vertigo_duration_four_zone_triage_dial_papercut_v1@0d3533fef93e955d31b2",
+    "source_record_sha256": "b4ee1c8b70fc46ff90b720f97bdedf87f87c862c8917c8f9164d70663e395ed9",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "cf7ee996458eb1b5f691d29c7cf29ed022e0526c364f51e62b312fcd4fe4f1ee",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 770,
+        "height": 796,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "05e1b4033930e8d09aef"
+}

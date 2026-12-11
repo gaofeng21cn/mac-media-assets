@@ -1,0 +1,155 @@
+{
+  "schema": "animation_element/v1",
+  "id": "inner_ear_utricle_otolith_normal_papercut_v1",
+  "title": "内耳椭圆囊耳石微晶稳固附着与半规管清亮基线剖面立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "ent_eye_dental",
+    "bppv",
+    "otolith"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "内耳椭圆囊耳石微晶稳固附着与半规管清亮基线剖面立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "ent_eye_dental",
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "semicircular_canal_otolith_pair",
+    "state_role": "normal",
+    "aliases": [
+      "正常内耳",
+      "椭圆囊耳石",
+      "正常半规管",
+      "前庭迷路",
+      "耳石稳固",
+      "内耳平衡器官"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    52,
+    40,
+    808,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      52,
+      40,
+      808,
+      820
+    ],
+    "transparent_ratio": 0.4252,
+    "opaque_ratio": 0.5707,
+    "translucent_ratio": 0.0037,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 96,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与耳石脱落病理图 1:1 共享外框包围盒对齐，展示健康椭圆囊内耳石微晶稳固附着于耳石膜、三条半规管清亮无碎石的生理基线。",
+  "asset": {
+    "asset_id": "inner_ear_utricle_otolith_normal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      52,
+      40,
+      808,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c2b73d109d04b2e7bf3a4f69dfad647e0b983ae6b11a8be06425768232c0e485",
+      "bytes": 700910
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9631bbae5fbe6308e89d06daa203b6f1285f241cec7e1885a40ae5095a5a0c6b",
+      "bytes": 92302
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "809459f96b2a78d304b59c7048f2b57aa1aaf16b873bc5c65375c4fc87352a9d",
+      "bytes": 876
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "af71351796794cf1ba4de564791a1f6d81c36920469544d4bfb05baac097d956",
+      "bytes": 621
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:inner_ear_utricle_otolith_normal_papercut_v1@e74e310de717b41ef257",
+    "source_record_sha256": "5244117e8596a374b6d809082eb1fa7f53193fdee2f24d5497ba7a41fbdd93d5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fb899248c0b222c7becf8ddf9b3eb6b06ba3509f588787b2ff53bf99372fc15a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a26cfa31d8006ccffb59"
+}

@@ -1,0 +1,153 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dipstick_occult_blood_vs_microscopy_rbc_card_papercut_v1",
+  "title": "尿干化学潜血试纸条对比显微镜高倍红细胞与畸形红细胞双窗卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "renal_urology",
+    "hematuria",
+    "dysmorphic_rbc"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "尿干化学潜血试纸条对比显微镜高倍红细胞与畸形红细胞双窗卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "尿潜血",
+      "镜下血尿",
+      "尿隐血加号",
+      "畸形红细胞",
+      "肾小球源性血尿",
+      "尿红细胞形态"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    587
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      599
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      587
+    ],
+    "transparent_ratio": 0.113,
+    "opaque_ratio": 0.8809,
+    "translucent_ratio": 0.0055,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1878,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "一体双窗对照板，讲解体检尿潜血加号（干化学试纸易受肌红蛋白或维 C 干扰）不等于真血尿，须看显微镜沉渣 >=3 RBC/HPF 及红细胞形态追源。",
+  "asset": {
+    "asset_id": "dipstick_occult_blood_vs_microscopy_rbc_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      587
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "35106929d841879bc167eb266854535a3fd37fdf3551c10857803bea2da0f7a6",
+      "bytes": 544068
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c8e9871e02245390797e55cb4c32fab4f5577c770525f8c1a26ba92a6d518730",
+      "bytes": 62866
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "2c723bd46d4426e7b03d31c8c622e5343ac95b693e4b524e91e864b9a0e98ad0",
+      "bytes": 561
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f93300bac7a3bbc78439b7e490cf92b765dc36ad7a9d55d22b7568e048900872",
+      "bytes": 653
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dipstick_occult_blood_vs_microscopy_rbc_card_papercut_v1@8af77c677ffc52c912d9",
+    "source_record_sha256": "67629101142424ab89ebf8a2ba37ce19eac79b84bc1db31f4b51c3f6051d3ab7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "eee18287981d758d53a00f56af68242ae13963724486361a88629e81ea3b7c52",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 599,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fb23d0f698c9e5b02d3a"
+}

@@ -1,0 +1,155 @@
+{
+  "schema": "animation_element/v1",
+  "id": "kidney_complex_septated_cyst_bosniak_iii_papercut_v1",
+  "title": "肾囊肿壁增厚伴粗大分隔及附壁强化结节（Bosniak III/IV 级）立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "renal_urology",
+    "oncology_screening",
+    "complex_renal_cyst"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "肾囊肿壁增厚伴粗大分隔及附壁强化结节（Bosniak III/IV 级）立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology",
+      "oncology_screening"
+    ],
+    "pair_group_id": "renal_cyst_bosniak_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "复杂性肾囊肿",
+      "Bosniak III级",
+      "Bosniak IV级",
+      "囊性肾癌排查",
+      "肾囊肿分隔钙化",
+      "附壁结节"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    186,
+    41,
+    673,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      186,
+      41,
+      673,
+      820
+    ],
+    "transparent_ratio": 0.5788,
+    "opaque_ratio": 0.4161,
+    "translucent_ratio": 0.0045,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2345,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与单纯性肾囊肿 1:1 原位叠化揭示，展示需增强 CT/MRI 及泌尿外科评估的 Bosniak III/IV 级复杂囊性肾病变（囊壁不规则增厚、粗分隔与实性附壁结节）。",
+  "asset": {
+    "asset_id": "kidney_complex_septated_cyst_bosniak_iii_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      186,
+      41,
+      673,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9ae46d97a4097c163a95791c5425e716cbed494b6dcf2aceb46a558490421c0d",
+      "bytes": 359382
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3f9d7feadf1a45c28f2b73a22c42ed70bf20f7ee6b00a57d392b69f68415502d",
+      "bytes": 54708
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d968b03db3e2e0569dbcdf9f25e81d15bf3e2e00613eaff59f96e724f0570726",
+      "bytes": 882
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6607959af1874b76bcb3066d910dfcd6ab361eaeb73d487b5b5d686e98e2bd6e",
+      "bytes": 657
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:kidney_complex_septated_cyst_bosniak_iii_papercut_v1@bae42600840d1775ada4",
+    "source_record_sha256": "61079b95d6fceecb2f4ae779292dd6197cee691c71e7e8f9321104818ed673ca",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "da2ffc8a5d63e936d00cb589cb55cf65eb3c0667a0f132263842cfc792b2e91b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fe49d856bca21a85d728"
+}

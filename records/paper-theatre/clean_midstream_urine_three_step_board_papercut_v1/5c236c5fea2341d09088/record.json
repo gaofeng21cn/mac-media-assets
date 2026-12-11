@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "clean_midstream_urine_three_step_board_papercut_v1",
+  "title": "清洁中段晨尿弃前段接中段与及时送检三步导流板立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures",
+    "renal_urology",
+    "midstream_urine"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "清洁中段晨尿弃前段接中段与及时送检三步导流板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology",
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "清洁中段尿",
+      "中段晨尿",
+      "留尿步骤",
+      "尿检防污染",
+      "尿常规留样"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    298
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      310
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      298
+    ],
+    "transparent_ratio": 0.1109,
+    "opaque_ratio": 0.8754,
+    "translucent_ratio": 0.0136,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1338,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "一体三格递进导流指示板，直观演示留取清洁中段晨尿三铁律：避开经期剧烈运动、冲掉前段尿接中段尿、1–2 小时内新鲜送检防假阳性。",
+  "asset": {
+    "asset_id": "clean_midstream_urine_three_step_board_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      298
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "70ccaded5da7c89df02d0c4a7d561f15ff5a615a6d9ec4a2283fd4e263d9e3de",
+      "bytes": 258864
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "cc2731fd38dbb32e9ce765d05309731c87ae7760425e7d92a79300f883eb95cf",
+      "bytes": 45003
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "194af8bfe3f86c9fa6fc5276bfd90c5206f50694ed0175bb1571e4e222d88590",
+      "bytes": 556
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d9946e3cfaf1a637cf719f075e3edb70efc59fb8727e0f0bedb7f698c4e61eea",
+      "bytes": 631
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:clean_midstream_urine_three_step_board_papercut_v1@4e8a27e550d2080b7463",
+    "source_record_sha256": "674675405a9206a2da19514409865b1a3fe1db27f9f42bc9c42b4a517674e87a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "584f8a0fb05ae33764d1dabdb95322169791007f9f23925da542e9056525da16",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 310,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5c236c5fea2341d09088"
+}

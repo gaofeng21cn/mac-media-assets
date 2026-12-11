@@ -1,0 +1,153 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cervical_vertebral_artery_dissection_warning_papercut_v1",
+  "title": "颈椎横突孔椎动脉走行与暴力旋颈内膜撕裂夹层警示立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "neuro_sleep_mental",
+    "ortho_rheum",
+    "vertebral_artery_dissection"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "颈椎横突孔椎动脉走行与暴力旋颈内膜撕裂夹层警示立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "ortho_rheum",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "椎动脉夹层",
+      "暴力正骨风险",
+      "扳脖子中风",
+      "颈动脉夹层",
+      "颈源性头晕辟谣"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    737,
+    848
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      749,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      737,
+      848
+    ],
+    "transparent_ratio": 0.1739,
+    "opaque_ratio": 0.8206,
+    "translucent_ratio": 0.005,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1179,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于纠偏一头晕就去暴力正骨扳脖子的高危误区，直观展示椎动脉穿行颈椎横突孔及猛烈旋颈诱发动脉内膜撕裂夹层的解剖风险。",
+  "asset": {
+    "asset_id": "cervical_vertebral_artery_dissection_warning_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      737,
+      848
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "849713feede7d74d746ac562273fe500f3c84c5e4aed1907221033acf0279488",
+      "bytes": 701606
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0403e8ae052c87d3abfbb16ce1fa1f5da351c0cacb43b7db83b5cd40a781364d",
+      "bytes": 82141
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0685c8774fa5c7f2c1f0428ae518e2273749df6e4c6fd2bdea6b6baf55d13263",
+      "bytes": 561
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "cee4d8b207793bab85da70bc9dddc7b90660760b913c122298549c8f3265129b",
+      "bytes": 622
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cervical_vertebral_artery_dissection_warning_papercut_v1@d6aec17354f227bd80fb",
+    "source_record_sha256": "22836f11ec364cb701e54c20f34f33b86b731e0adca1cac37957e6fddfeeb7a4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8bf4cd472f4f624b1a6905bf92ae41e4c3638cbf9843ae537c2275dc7386e77e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 749,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3539c3e0ee4b3505e759"
+}

@@ -1,0 +1,153 @@
+{
+  "schema": "animation_element/v1",
+  "id": "foamy_urine_vs_uacr_dual_cup_card_papercut_v1",
+  "title": "易散物理大泡尿杯对比细密持久蛋白泡沫尿杯与 UACR 底座卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "renal_urology",
+    "proteinuria",
+    "uacr"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "易散物理大泡尿杯对比细密持久蛋白泡沫尿杯与 UACR 底座卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "泡沫尿",
+      "蛋白尿",
+      "尿微量白蛋白",
+      "UACR",
+      "尿白蛋白肌酐比",
+      "小便泡沫多"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    637
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      649
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      637
+    ],
+    "transparent_ratio": 0.1294,
+    "opaque_ratio": 0.8653,
+    "translucent_ratio": 0.0052,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1048,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "一体双杯对照托盘，区分浓缩冲力导致的稀疏易散大气泡与真性蛋白尿绵密不散细沫，引导以晨尿尿白蛋白肌酐比（UACR >=30 mg/g）定量金标准核验。",
+  "asset": {
+    "asset_id": "foamy_urine_vs_uacr_dual_cup_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      637
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1035be57af42193cd6cc38ee525e741c92c0bb9b1fa9e324d4f9acf1341166b4",
+      "bytes": 577126
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3e1b0b86410cc47a049be2b7aa3e8d7c2e6eee55f53fed1a750e980496fc3c15",
+      "bytes": 57423
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7bf91825bef26509cd26462f9941adf0fb0d3ba6ff1cc50f3005dafa2ff3b5c4",
+      "bytes": 551
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b432c33a66dcccec230c5da0a182cbaf60b9739a53f568c4f5475316956ac758",
+      "bytes": 654
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:foamy_urine_vs_uacr_dual_cup_card_papercut_v1@156020dc69a7da800065",
+    "source_record_sha256": "7dd4c7be9603b759d1398542652a8591f4091869dab83d5898f67a52af00d6eb",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e5d75b379606537680274b67aa4600cc56d0f426f2186f53b12691363184d534",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 649,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8b0f585edf07dfed31ae"
+}

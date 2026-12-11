@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "supine_leg_elevation_first_aid_papercut_v1",
+  "title": "晕厥现场平卧并垫高双小腿 30 度促脑供血急救姿势立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures",
+    "cardiovascular",
+    "syncope_first_aid"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "晕厥现场平卧并垫高双小腿 30 度促脑供血急救姿势立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "平躺抬腿",
+      "晕厥急救姿势",
+      "垫高双腿30度",
+      "休克平卧位",
+      "晕倒急救"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    848,
+    250
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      262
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      848,
+      250
+    ],
+    "transparent_ratio": 0.4818,
+    "opaque_ratio": 0.5075,
+    "translucent_ratio": 0.0101,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 26,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "用于晕厥急症集正确施救教学：立即协助有呼吸脉搏的患者平躺并垫高双腿约 30 度利用重力回血，严禁强行扶坐或架起硬走。",
+  "asset": {
+    "asset_id": "supine_leg_elevation_first_aid_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      848,
+      250
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "25ad4500a1bd9c99dda7558d8a8969fb099c0a6cc62556ba691329ff7642969c",
+      "bytes": 136076
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1f3ba9265506364a436c0b2f49d700a81c5032d1a17af1e227ceb7ab73946967",
+      "bytes": 39757
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "da146aaecb52ef06cf97b422c4c67046de23158e0fb240aca8f6e24626819136",
+      "bytes": 546
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "05232ecad6128f04089e4fd645134079b5e1d44a7ae93da5780a839c556e6e92",
+      "bytes": 615
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:supine_leg_elevation_first_aid_papercut_v1@a4ee493723f401fc90ea",
+    "source_record_sha256": "77620194a1486334dd640f50ffaf82f4c04b37fcf6ef372b9a8a2dc35aab803e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2a7019b3261dfbc84da8b005784946c1efddd3ebedc36275608d4f0f09e17844",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 262,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a118db59dfd9c7a5577f"
+}

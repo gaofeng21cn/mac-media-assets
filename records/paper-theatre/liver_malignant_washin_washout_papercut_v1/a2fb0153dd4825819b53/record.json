@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "liver_malignant_washin_washout_papercut_v1",
+  "title": "肝恶性病灶增强扫描动脉期高亮快进门脉延迟期变暗快出剖面立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "gi_hepatobiliary",
+    "oncology_screening",
+    "washin_washout"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "肝恶性病灶增强扫描动脉期高亮快进门脉延迟期变暗快出剖面立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "oncology_screening"
+    ],
+    "pair_group_id": "liver_contrast_enhancement_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "快进快出",
+      "增强CT鉴别",
+      "肝脏恶性结节",
+      "动脉期强化",
+      "门脉期廓清"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    174,
+    820,
+    686
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      174,
+      820,
+      686
+    ],
+    "transparent_ratio": 0.603,
+    "opaque_ratio": 0.3929,
+    "translucent_ratio": 0.0036,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2265,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "与良性肝血管瘤渐进填充图 1:1 原位叠化揭示，直观解释为何平扫发现不明结节需要做增强影像：通过动脉期快进、门脉延迟期快出血流动力学鉴别恶性病灶。",
+  "asset": {
+    "asset_id": "liver_malignant_washin_washout_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      174,
+      820,
+      686
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a6f2243bd04f86f706b9abf5d5b4c26e4bad428386bbced727c17ea40c03f5ef",
+      "bytes": 376922
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "bcf5a3091a41386682bb6105f49366f9267fbd1aee8c2ec6e2ba3d48d2adcafa",
+      "bytes": 64612
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "089e60f8e58e7defbc73e274035e69bed670cb725a18bf0ea5c1b77071cdd2cf",
+      "bytes": 873
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f1e76e81e930e1aab99fb9169d3eb27b047e92619c3c3d86320ea08d73239219",
+      "bytes": 672
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:liver_malignant_washin_washout_papercut_v1@1a4f8802e53591590ada",
+    "source_record_sha256": "27b847890bf94fb47cd014baf968b242c8653922833b3aa3b152cb7fb6fad7c0",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "aa8a4d8f88959d435d1a2b523b4c5a6f9d087f801f9a61f0613b73b6410eaae7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a2fb0153dd4825819b53"
+}

@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "orthostatic_bp_3min_delta_card_papercut_v1",
+  "title": "卧位与站立 3 分钟体位性低血压差值对照标尺卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "cardiovascular",
+    "orthostatic_bp"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "卧位与站立 3 分钟体位性低血压差值对照标尺卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "卧立位血压",
+      "体位性低血压测量",
+      "起立3分钟血压",
+      "20比10血压差",
+      "直立低血压标尺"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    843,
+    479
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      855,
+      491
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      843,
+      479
+    ],
+    "transparent_ratio": 0.1495,
+    "opaque_ratio": 0.8393,
+    "translucent_ratio": 0.0111,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1413,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "无字卧立位血压落差对照标尺卡，供镜头叠加平卧 5 分钟与起立 1 分钟、3 分钟血压下降 >=20/10 mmHg 的体位性低血压居家测压标准。",
+  "asset": {
+    "asset_id": "orthostatic_bp_3min_delta_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      843,
+      479
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b9e20ff0d4a131201f8290e21b7f1ffde509c2fa6a1725ea106e9f2804806ef6",
+      "bytes": 416002
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9bb1b14c7976b6e24493bcd207cbb080b94bb336e7c8591a08597a8a2bd8d2c0",
+      "bytes": 50687
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "fafd43483209b55712ede2eca3a46c726e70d8d8672af2174d49729dbc279f4f",
+      "bytes": 548
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2cc34f2f64b365de75856f072407d10481b042cb73d4d7a50abf14c0c3ad6836",
+      "bytes": 617
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:orthostatic_bp_3min_delta_card_papercut_v1@3aa2272fffa9084f210d",
+    "source_record_sha256": "cd08ab0f7ad48cc8ff676c342c4ed895db4a1573f86e0e4e657a7975b69d8534",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c78f2bf6c6c09d3c4c9991e048bbf6b42ff45d6846851c5e7ff8e53e5b68b2f0",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 855,
+        "height": 491,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6bb2ff8fd60a78641a1b"
+}
