@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "acne_mark_pie_pih_atrophic_scar_trio_card_papercut_v1",
+  "title": "血管扩张红痘印、黑素沉积黑痘印与冰锥厢车滚轮真皮凹痘坑三联剖面卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "dermatology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "血管扩张红痘印、黑素沉积黑痘印与冰锥厢车滚轮真皮凹痘坑三联剖面卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "红痘印黑痘印痘坑对照",
+      "红黑痘印三联剖面",
+      "冰锥厢车滚轮凹痘坑",
+      "炎症后红斑与色沉",
+      "痘印与真皮凹坑区别",
+      "按压鉴别红黑痘印图"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    804,
+    365
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      816,
+      377
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      804,
+      365
+    ],
+    "transparent_ratio": 0.0912,
+    "opaque_ratio": 0.9088,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N24-A 专科立体剪纸（替换原代用 sunscreen_lotion_tube + folder（防晒霜与文件夹代用红黑痘印与三型凹陷痘坑解剖）），用于 03_red_marks_brown_spots_and_acne_scar_types。",
+  "asset": {
+    "asset_id": "acne_mark_pie_pih_atrophic_scar_trio_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      804,
+      365
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "540a43373a2c0f6b3bd98bec741f69d6e5fb0ee28a181cddda63e08b20d58c27",
+      "bytes": 354908
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2cc743e55e943a169da17f5fad7edd314cdc1382454c225e30006fe76bac4189",
+      "bytes": 67428
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3abf0adf93f30676b3182ad8eb4b140060e723f73a8f38554009eb7f2ce652c0",
+      "bytes": 1424
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "91bb1fbc96d5d00ed29a443dd0f709e1264d08d0ffb3ede249345873ebd9ef55",
+      "bytes": 688
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:acne_mark_pie_pih_atrophic_scar_trio_card_papercut_v1@3a0dafc388e1bb0f6d32",
+    "source_record_sha256": "974f4eab9aef01e5a051b3cdcffcc1c847563d9d6f416d521c97b9d0e3af4050",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "49d7bf0ebc54852d4fbf9eadb9afc742901867380ead5859d4d6ee5e153f1f14",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 816,
+        "height": 377,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a74d363572960efab06f"
+}

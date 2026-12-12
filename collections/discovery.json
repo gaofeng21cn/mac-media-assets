@@ -26121,6 +26121,475 @@
       "medium": [
         "cutout"
       ]
+    },
+    "pharynx_sagittal_airway_patent_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "仰卧头颈矢状面软腭舌根位置正常与上气道畅通基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "respiratory_allergy",
+        "ent_eye_dental",
+        "neuro_sleep_mental"
+      ],
+      "aliases": [
+        "上气道畅通",
+        "正常咽腔矢状面",
+        "软腭舌根不塌陷",
+        "顺畅鼻咽气流",
+        "正常睡眠呼吸通道",
+        "咽喉气道基线"
+      ],
+      "pair_group_id": "pharyngeal_airway_osa_collapse_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "pharynx_sagittal_tongue_collapse_osa_papercut_v1": {
+      "category": "pathology",
+      "display_title": "睡眠呼吸暂停软腭与舌根后坠贴死咽后壁致气道塌陷封死立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "respiratory_allergy",
+        "ent_eye_dental",
+        "neuro_sleep_mental"
+      ],
+      "aliases": [
+        "睡眠呼吸暂停塌陷",
+        "舌根后坠堵气道",
+        "咽壁吸瘪封死",
+        "阻塞性呼吸暂停剖面",
+        "软腭塌陷断气",
+        "上气道阻塞"
+      ],
+      "pair_group_id": "pharyngeal_airway_osa_collapse_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "cpap_nasal_mask_humidifier_unit_papercut_v1": {
+      "category": "care",
+      "display_title": "家用正压呼吸机加温湿化水罐主机与柔性硅胶鼻罩软管立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "respiratory_allergy",
+        "neuro_sleep_mental"
+      ],
+      "aliases": [
+        "家用呼吸机",
+        "正压呼吸机鼻罩",
+        "呼吸机加温湿化器",
+        "睡眠呼吸机面罩",
+        "无创正压通气机",
+        "CPAP呼吸机道具"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "mandibular_advancement_oral_splint_papercut_v1": {
+      "category": "care",
+      "display_title": "口腔科定制双层可调式下颌前移止鼾牙套矫治器立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental",
+        "neuro_sleep_mental"
+      ],
+      "aliases": [
+        "下颌前移矫治器",
+        "止鼾牙套",
+        "口腔呼吸暂停牙套",
+        "下巴前拉矫治牙托",
+        "睡眠口腔矫治器",
+        "定制止鼾牙托"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "pediatric_adenoid_hypertrophy_nasopharynx_papercut_v1": {
+      "category": "pathology",
+      "display_title": "儿童鼻咽部腺样体与扁桃体双肥大堵塞后鼻道伴张口呼吸剖面立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "pediatrics",
+        "ent_eye_dental",
+        "respiratory_allergy"
+      ],
+      "aliases": [
+        "腺样体肥大",
+        "儿童张口呼吸剖面",
+        "扁桃体腺样体堵塞",
+        "腺样体面容气道",
+        "后鼻道堵塞",
+        "儿童打鼾鼻咽剖面"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "eyelid_meibomian_gland_clear_lipid_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "眼睑睑板腺管通畅与泪膜脂质水液黏蛋白三明治完整锁水基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "aliases": [
+        "健康睑板腺",
+        "完整三层泪膜",
+        "泪膜三明治锁水",
+        "睑板腺清油通畅",
+        "正常眼表油膜",
+        "眼睑油管基线"
+      ],
+      "pair_group_id": "meibomian_gland_mgd_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "eyelid_meibomian_gland_inspissated_mgd_papercut_v1": {
+      "category": "pathology",
+      "display_title": "睑板腺功能障碍牙膏状脂栓堵死管口伴腺体萎缩与泪水速发干眼立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "aliases": [
+        "睑板腺堵塞",
+        "缺油性干眼剖面",
+        "牙膏状脂栓堵眼皮",
+        "泪膜破裂蒸发过快",
+        "睑板腺萎缩",
+        "干眼症蒸发过强"
+      ],
+      "pair_group_id": "meibomian_gland_mgd_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "crystalline_lens_cataract_vs_clear_iol_card_papercut_v1": {
+      "category": "procedures",
+      "display_title": "白内障乳白混浊晶状体散射对比折叠人工晶状体清亮聚焦双窗卡立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "aliases": [
+        "白内障混浊晶状体",
+        "人工晶状体IOL",
+        "白内障换晶体对照",
+        "超声乳化人工晶体",
+        "单焦多焦人工晶体",
+        "晶状体混浊对比清亮"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "preservative_free_single_dose_vial_strip_papercut_v1": {
+      "category": "care",
+      "display_title": "无防腐剂单支日抛连排人工泪液小滴管条立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "aliases": [
+        "无防腐剂人工泪液",
+        "日抛单支眼药水",
+        "连排小支玻璃酸钠",
+        "单剂量滴眼液条",
+        "无防腐剂润眼液",
+        "小支装人工泪液"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "constant_temp_42c_steam_eye_compress_papercut_v1": {
+      "category": "care",
+      "display_title": "恒温热敷蒸汽护眼罩与睑缘清洁棉片重叠护理板立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "aliases": [
+        "恒温热敷眼罩",
+        "睑板腺热敷眼罩",
+        "睑缘清洁湿巾组",
+        "四十度热敷护眼罩",
+        "干眼温敷清洁工具",
+        "蒸汽热敷眼罩"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "follicle_sebaceous_clear_pore_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "毛囊皮脂腺导管开口畅通与真皮胶原平整健康剖面立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "aliases": [
+        "通畅毛囊皮脂腺",
+        "健康毛孔剖面",
+        "无粉刺毛囊基线",
+        "正常皮脂排泄通道",
+        "平整真皮胶原层",
+        "健康毛囊漏斗部"
+      ],
+      "pair_group_id": "pilosebaceous_acne_comedo_pustule_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "follicle_acne_pustule_collagen_pit_papercut_v1": {
+      "category": "pathology",
+      "display_title": "角质栓闭口堵孔致毛囊炎性红肿脓疱破裂与真皮胶原塌陷痘坑立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "aliases": [
+        "微粉刺与红肿脓疱",
+        "痤疮毛囊发炎破裂",
+        "真皮胶原啃塌痘坑",
+        "闭口粉刺变脓包",
+        "毛囊角质栓堵塞",
+        "炎性痤疮剖面"
+      ],
+      "pair_group_id": "pilosebaceous_acne_comedo_pustule_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "facial_danger_triangle_cavernous_vein_map_papercut_v1": {
+      "category": "triage_maps",
+      "display_title": "鼻根至双侧口角面部危险三角区与无瓣膜面静脉逆流通颅海绵窦警示板立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology",
+        "neuro_sleep_mental",
+        "cardiovascular"
+      ],
+      "aliases": [
+        "面部危险三角区",
+        "挤痘逆流海绵窦",
+        "鼻根口角无瓣膜静脉",
+        "危险三角区颅内感染",
+        "面静脉海绵窦通路",
+        "严禁挤痘警示图"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "acne_mark_pie_pih_atrophic_scar_trio_card_papercut_v1": {
+      "category": "pathology",
+      "display_title": "血管扩张红痘印、黑素沉积黑痘印与冰锥厢车滚轮真皮凹痘坑三联剖面卡立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "aliases": [
+        "红痘印黑痘印痘坑对照",
+        "红黑痘印三联剖面",
+        "冰锥厢车滚轮凹痘坑",
+        "炎症后红斑与色沉",
+        "痘印与真皮凹坑区别",
+        "按压鉴别红黑痘印图"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "rosacea_neurovascular_flushing_cheek_papercut_v1": {
+      "category": "pathology",
+      "display_title": "玫瑰痤疮面中部对称潮红树枝状毛细血管扩张与神经热敏脉冲剖面立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "aliases": [
+        "玫瑰痤疮潮红血管",
+        "红血丝毛细血管扩张",
+        "激素脸薄屏障红血丝",
+        "面中部阵发发烫潮红",
+        "血管神经高敏反应",
+        "玫瑰痤疮无黑头剖面"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "facial_layer_periosteal_micro_bolus_papercut_v1": {
+      "category": "procedures",
+      "display_title": "面部软组织与骨膜四层纵剖：深贴骨膜微量铆钉支撑紧致自然基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "aliases": [
+        "骨膜深层微量支撑",
+        "科学分层玻尿酸复位",
+        "深层铆钉抗衰剖面",
+        "自然骨相支撑基线",
+        "面部韧带脂肪垫层次",
+        "规范深层填充"
+      ],
+      "pair_group_id": "facial_filler_periosteal_vs_overfill_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "facial_layer_superficial_overfill_migration_papercut_v1": {
+      "category": "pathology",
+      "display_title": "浅层脂肪大剂量玻尿酸吸水膨胀移位下垂致面部过度填充馒化立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "aliases": [
+        "玻尿酸过度填充馒化",
+        "浅层填充吸水移位",
+        "发面馒头脸剖面",
+        "面部过度填充综合征",
+        "胶体横向弥散下垂",
+        "医美浅层乱填踩雷"
+      ],
+      "pair_group_id": "facial_filler_periosteal_vs_overfill_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "facial_four_vascular_danger_zones_ophthalmic_map_papercut_v1": {
+      "category": "triage_maps",
+      "display_title": "眉间鼻梁鼻翼法令纹四大动脉高危红区与逆流眼动脉失明栓塞警示图板立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology",
+        "ent_eye_dental",
+        "cardiovascular"
+      ],
+      "aliases": [
+        "面部四大血管高危区",
+        "玻尿酸眼动脉栓塞图",
+        "眉间鼻梁鼻翼法令纹血管",
+        "医美注射失明警戒图",
+        "眼动脉逆流栓塞通路",
+        "面部动脉高危分布板"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "skin_depth_four_energy_beams_diagram_papercut_v1": {
+      "category": "procedures",
+      "display_title": "光子表浅维稳、皮秒震碎黑素、点阵真皮微孔与射频超声提拉筋膜四层深度图板立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "aliases": [
+        "光电抗衰四层深度图",
+        "光子皮秒点阵射频超声层次",
+        "表皮真皮筋膜层光电靶点",
+        "医美仪器作用深度剖面",
+        "点阵微孔与超声提筋膜",
+        "科学选光电层次板"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "medical_aesthetics_three_credentials_qr_shield_papercut_v1": {
+      "category": "communication",
+      "display_title": "正规医美机构执业证、美容主诊医师徽章与药监扫码验真药盒三联护盾立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology",
+        "primary_nutrition"
+      ],
+      "aliases": [
+        "医美三证验真护盾",
+        "机构医生药械三本证",
+        "当面拆封扫码验真",
+        "正规医美资质核查卡",
+        "三类械字号验真盾",
+        "拒绝黑医美三证"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
     }
   },
   "policy": "人工策展的发现层；不改原资产版本，不替代当前镜头审查，不限制新创。"

@@ -1,0 +1,142 @@
+{
+  "schema": "animation_element/v1",
+  "id": "medical_aesthetics_three_credentials_qr_shield_papercut_v1",
+  "title": "正规医美机构执业证、美容主诊医师徽章与药监扫码验真药盒三联护盾立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "communication",
+    "dermatology",
+    "primary_nutrition"
+  ],
+  "discovery": {
+    "category": "communication",
+    "display_title": "正规医美机构执业证、美容主诊医师徽章与药监扫码验真药盒三联护盾立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "医美三证验真护盾",
+      "机构医生药械三本证",
+      "当面拆封扫码验真",
+      "正规医美资质核查卡",
+      "三类械字号验真盾",
+      "拒绝黑医美三证"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    736,
+    844
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      748,
+      856
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      736,
+      844
+    ],
+    "transparent_ratio": 0.3122,
+    "opaque_ratio": 0.6817,
+    "translucent_ratio": 0.0057,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1444,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N24-B 专科立体剪纸（替换原代用 tonometer_slit_lamp + folder（裂隙灯与普通文件夹代用医美机构医师药械三证验真）），用于 01_verify_clinic_doctor_and_nmpa_device_credentials, 03_botulinum_toxin_mechanism_dosing_and_contraindications。",
+  "asset": {
+    "asset_id": "medical_aesthetics_three_credentials_qr_shield_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      736,
+      844
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "bf1c1c1a96143b3bb2f8fb30be0b261c0015a49006c2d17cba7672ae15b5dec0",
+      "bytes": 573840
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4383b9be6653e4f0b22f89a7d17b13f346e4ee3d18158604b15a5f090ccfdc60",
+      "bytes": 87424
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "599ac978c19aea149c61703edc5b407e5a967fc3064adbc8724dbabcce4896a5",
+      "bytes": 1349
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:medical_aesthetics_three_credentials_qr_shield_papercut_v1@772ee2a7b3cae6de55fd",
+    "source_record_sha256": "2b6ad61b0dbf9b95a57383f660b31dc244b75f03a683a29d2c5927c7f9a1ce2e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1ccd62aa5e422ec7cfa220f1bc456dd541d66403de6e88355e779213e927dc80",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 748,
+        "height": 856,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2a7bcf4940e5c8860006"
+}

@@ -1,0 +1,142 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cpap_nasal_mask_humidifier_unit_papercut_v1",
+  "title": "家用正压呼吸机加温湿化水罐主机与柔性硅胶鼻罩软管立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "respiratory_allergy",
+    "neuro_sleep_mental"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "家用正压呼吸机加温湿化水罐主机与柔性硅胶鼻罩软管立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "家用呼吸机",
+      "正压呼吸机鼻罩",
+      "呼吸机加温湿化器",
+      "睡眠呼吸机面罩",
+      "无创正压通气机",
+      "CPAP呼吸机道具"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    810,
+    545
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      822,
+      557
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      810,
+      545
+    ],
+    "transparent_ratio": 0.3958,
+    "opaque_ratio": 0.5881,
+    "translucent_ratio": 0.016,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 614,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N23-A 专科立体剪纸（替换原代用 sleep_eye_mask（普通遮光眼罩代用呼吸机面罩）），用于 02_psg_gold_standard_vs_home_sleep_test, 03_home_cpap_mask_leak_and_adherence_guide。",
+  "asset": {
+    "asset_id": "cpap_nasal_mask_humidifier_unit_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      810,
+      545
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d15fbbde8f750ab6acdc773136349664bea5a98dec2d5a8360fc7ea4f6fe17c0",
+      "bytes": 357646
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1bfdec383abb69da58227ec8d05b4175f2b384658dbc21e3581ef49a103cafa8",
+      "bytes": 65449
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "87b0ebbad354284314db45fbaaa1019bcdc3be285638706aeadd81baac41995d",
+      "bytes": 1267
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cpap_nasal_mask_humidifier_unit_papercut_v1@405cc393b941a9cae6e3",
+    "source_record_sha256": "c628094ace581e751dcf90c1bbffa8402e0538c7d6a0d5f0ec21ac95ca6591ae",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ee96c48814a5462e73eda01106dd7fd4a2925371d16d9769d9d01051b2694d3c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 822,
+        "height": 557,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9073de5bb5a78edcc83c"
+}

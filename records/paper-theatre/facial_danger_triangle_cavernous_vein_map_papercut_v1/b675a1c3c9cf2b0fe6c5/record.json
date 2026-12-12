@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "facial_danger_triangle_cavernous_vein_map_papercut_v1",
+  "title": "鼻根至双侧口角面部危险三角区与无瓣膜面静脉逆流通颅海绵窦警示板立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps",
+    "dermatology",
+    "neuro_sleep_mental",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "鼻根至双侧口角面部危险三角区与无瓣膜面静脉逆流通颅海绵窦警示板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "neuro_sleep_mental",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "面部危险三角区",
+      "挤痘逆流海绵窦",
+      "鼻根口角无瓣膜静脉",
+      "危险三角区颅内感染",
+      "面静脉海绵窦通路",
+      "严禁挤痘警示图"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    547,
+    772
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      559,
+      784
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      547,
+      772
+    ],
+    "transparent_ratio": 0.2905,
+    "opaque_ratio": 0.6987,
+    "translucent_ratio": 0.0108,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 69,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N24-A 专科立体剪纸（替换原代用 brain_stroke + artery_plaque（脑卒中与动脉斑块代用面部危险三角区海绵窦静脉逆流）），用于 00_danger_triangle_pimple_squeezing_cavernous_sinus_red_flags。",
+  "asset": {
+    "asset_id": "facial_danger_triangle_cavernous_vein_map_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      547,
+      772
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0e91f572a32377d1034f9c8cc1f2c9b8a55cef557ecc7a418ff76c3f3d5b66d3",
+      "bytes": 439586
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0c66f2d67bc309f9e8b59db78810b8e3a43425c5ea40f003f1e207c1b0ea0657",
+      "bytes": 71447
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "151c51b03a90a642115dd75bcf1242b616b0cb136f359c9efd558560c833841c",
+      "bytes": 1336
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a19809e8176c2af43a5729933302bffc7b207711cf79147e74a5fa4b0bc5858a",
+      "bytes": 706
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:facial_danger_triangle_cavernous_vein_map_papercut_v1@a86a3cf98ae32f7321ef",
+    "source_record_sha256": "19fb0c3d20921e619803b59239019427ed01a57d348516c798bd65f67399701f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "18bf9ca52770632ad72ffffb20775eef7c855ce90522aa866062bcd9404d0d34",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 559,
+        "height": 784,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b675a1c3c9cf2b0fe6c5"
+}

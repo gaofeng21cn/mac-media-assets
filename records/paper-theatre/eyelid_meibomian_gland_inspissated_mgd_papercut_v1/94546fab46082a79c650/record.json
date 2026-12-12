@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "eyelid_meibomian_gland_inspissated_mgd_papercut_v1",
+  "title": "睑板腺功能障碍牙膏状脂栓堵死管口伴腺体萎缩与泪水速发干眼立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "ent_eye_dental"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "睑板腺功能障碍牙膏状脂栓堵死管口伴腺体萎缩与泪水速发干眼立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "睑板腺堵塞",
+      "缺油性干眼剖面",
+      "牙膏状脂栓堵眼皮",
+      "泪膜破裂蒸发过快",
+      "睑板腺萎缩",
+      "干眼症蒸发过强"
+    ],
+    "pair_group_id": "meibomian_gland_mgd_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    71,
+    820,
+    788
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      71,
+      820,
+      788
+    ],
+    "transparent_ratio": 0.3224,
+    "opaque_ratio": 0.6714,
+    "translucent_ratio": 0.0059,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1425,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N23-B 专科立体剪纸（替换原代用 eye_anterior_angle_open（青光眼房角代用干眼泪膜）），用于 01_tear_film_layers_and_redness_drop_rebound, 02_mgd_warm_compress_blinking_and_lid_hygiene, 03_preservative_free_tears_and_punctal_occlusion。",
+  "asset": {
+    "asset_id": "eyelid_meibomian_gland_inspissated_mgd_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      71,
+      820,
+      788
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "87af5c264d54094e50b9a19d68da004120a338bf35bddda186b3389a0f0e58dc",
+      "bytes": 791638
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "cde39e0348ba391fe0ac0c64eb5cd8ecd70583669b83699de5ad2bb4306b5745",
+      "bytes": 105363
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b614c512b5aae0222e0af2b9b94fb9465404096396604736af06c35866bb5e13",
+      "bytes": 1342
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "35c6271d5571f8e1a6e76f906e38dc384f0118203a0c8474e3a379edac927139",
+      "bytes": 733
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:eyelid_meibomian_gland_inspissated_mgd_papercut_v1@3b73590961a222099862",
+    "source_record_sha256": "bd3136bb9e2a480fad7e4a721dd84c302475372337aa88925b712b12adf57a99",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2886b5ce5c43ff1a2ef141010417379d5bac5214e23ee51dc77f1969a9baafbf",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "94546fab46082a79c650"
+}

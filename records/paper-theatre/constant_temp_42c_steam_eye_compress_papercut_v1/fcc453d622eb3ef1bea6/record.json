@@ -1,0 +1,140 @@
+{
+  "schema": "animation_element/v1",
+  "id": "constant_temp_42c_steam_eye_compress_papercut_v1",
+  "title": "恒温热敷蒸汽护眼罩与睑缘清洁棉片重叠护理板立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "ent_eye_dental"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "恒温热敷蒸汽护眼罩与睑缘清洁棉片重叠护理板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "恒温热敷眼罩",
+      "睑板腺热敷眼罩",
+      "睑缘清洁湿巾组",
+      "四十度热敷护眼罩",
+      "干眼温敷清洁工具",
+      "蒸汽热敷眼罩"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    699
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      711
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      699
+    ],
+    "transparent_ratio": 0.06,
+    "opaque_ratio": 0.94,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N23-B 专科立体剪纸（替换原代用 sleep_eye_mask + water_cup（普通遮光眼罩与水杯代用恒温热敷与睑缘清洁）），用于 02_mgd_warm_compress_blinking_and_lid_hygiene。",
+  "asset": {
+    "asset_id": "constant_temp_42c_steam_eye_compress_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      699
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "72671f40a717a37bad6f80e89b936c85da03bf64f5fca6f597a174498abd86a6",
+      "bytes": 643238
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d81aa4743f7b3101235548c2ecab3c93c80d20abb433831c6ac0e8b51c7c58c3",
+      "bytes": 76269
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3a7bdb1821692e179ea4b1503f4474c514572c5051ea4566128d545e2e0a148b",
+      "bytes": 1253
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:constant_temp_42c_steam_eye_compress_papercut_v1@d0419bec21c99762ae2a",
+    "source_record_sha256": "826cd1371cd108829070f17ee281e75d8d9f1792d0ae9b3bc875a986cddec4b7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "306519f49a3ed505946ab4b0b759da7026b615f6b5c2aa7a6ea19f1f45eb4f15",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 711,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fcc453d622eb3ef1bea6"
+}

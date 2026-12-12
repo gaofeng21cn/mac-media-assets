@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "eyelid_meibomian_gland_clear_lipid_papercut_v1",
+  "title": "眼睑睑板腺管通畅与泪膜脂质水液黏蛋白三明治完整锁水基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "ent_eye_dental"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "眼睑睑板腺管通畅与泪膜脂质水液黏蛋白三明治完整锁水基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "健康睑板腺",
+      "完整三层泪膜",
+      "泪膜三明治锁水",
+      "睑板腺清油通畅",
+      "正常眼表油膜",
+      "眼睑油管基线"
+    ],
+    "pair_group_id": "meibomian_gland_mgd_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    71,
+    820,
+    788
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      71,
+      820,
+      788
+    ],
+    "transparent_ratio": 0.3224,
+    "opaque_ratio": 0.6714,
+    "translucent_ratio": 0.0059,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1425,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N23-B 专科立体剪纸（替换原代用 eyeball_normal（整颗眼球横截面无法呈现眼皮内睑板腺油管与三层泪膜）），用于 01_tear_film_layers_and_redness_drop_rebound, 02_mgd_warm_compress_blinking_and_lid_hygiene, 03_preservative_free_tears_and_punctal_occlusion。",
+  "asset": {
+    "asset_id": "eyelid_meibomian_gland_clear_lipid_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      71,
+      820,
+      788
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "46a371e33388a5f3bc196ba711ec4a8043f7a883e1d6852fb4571e7e40e549cf",
+      "bytes": 803484
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4f093832d54000ac53b530e6d5aecb596ba5c5f8e59b48fbfc21c42720206a76",
+      "bytes": 106113
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "85e75c25db63a547e03a6e3c04b6d553d279815d78861ad35802c968585ef2e0",
+      "bytes": 1724
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "95df75723005d7a207e5e78b7811844e693e6006d6c3b2d9b05eafd4fcf3e805",
+      "bytes": 760
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:eyelid_meibomian_gland_clear_lipid_papercut_v1@1de0f37b06a51c889fd2",
+    "source_record_sha256": "2614cfc4d80b9d7a2b1719048387cacb62d5ea9cff331c0cd3ba907be785d3a1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "44e78ff72528b5e0782b2de6b3cccf5a70914b96dd3e72fa73ff794503a898cf",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2b6b8e7f3a2eb14c459a"
+}

@@ -24,10 +24,10 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
     def test_pack_pair_and_chinese_system_queries(self):
         cov_doc = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))
         coverage = cov_doc['summary']
-        self.assertEqual(coverage['total_slots'], 212)
-        self.assertEqual(coverage['covered_slots'], 212)
+        self.assertEqual(coverage['total_slots'], 228)
+        self.assertEqual(coverage['covered_slots'], 228)
         self.assertEqual(coverage['pending_slots'], 0)
-        self.assertEqual(coverage['active_papercut_assets'], 270)
+        self.assertEqual(coverage['active_papercut_assets'], 290)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
 
@@ -55,6 +55,23 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         self.assertIn('foamy_urine_vs_uacr_dual_cup_card_papercut_v1', {r['source_id'] for r in query(ROOT, text='泡沫尿', style='papercut_theatre')})
         self.assertIn('liver_malignant_washin_washout_papercut_v1', {r['source_id'] for r in query(ROOT, text='快进快出', style='papercut_theatre')})
         self.assertIn('tumor_marker_benign_confounders_radar_papercut_v1', {r['source_id'] for r in query(ROOT, text='肿标假阳性', style='papercut_theatre')})
+
+        self.assertIn('cpap_nasal_mask_humidifier_unit_papercut_v1', {r['source_id'] for r in query(ROOT, text='家用呼吸机', style='papercut_theatre')})
+        self.assertIn('eyelid_meibomian_gland_inspissated_mgd_papercut_v1', {r['source_id'] for r in query(ROOT, text='睑板腺堵塞', style='papercut_theatre')})
+        self.assertIn('facial_danger_triangle_cavernous_vein_map_papercut_v1', {r['source_id'] for r in query(ROOT, text='危险三角区', style='papercut_theatre')})
+        self.assertIn('facial_layer_superficial_overfill_migration_papercut_v1', {r['source_id'] for r in query(ROOT, text='馒化', style='papercut_theatre')})
+
+        for n23_n24_pg in (
+            'pharyngeal_airway_osa_collapse_pair',
+            'meibomian_gland_mgd_pair',
+            'pilosebaceous_acne_comedo_pustule_pair',
+            'facial_filler_periosteal_vs_overfill_pair',
+        ):
+            pg_rows = query(ROOT, pair_group=n23_n24_pg)
+            self.assertEqual([r['discovery']['state_role'] for r in pg_rows], ['normal', 'pathology'])
+            for member in pg_rows:
+                rec = json.loads((ROOT / member['portable_record']).read_text(encoding='utf-8'))
+                self.assertEqual(rec['alpha_measurement']['image_size'], [860, 860])
 
         for n21_n22_pg in (
             'semicircular_canal_otolith_pair',
@@ -157,6 +174,8 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
                 'rehab_three_step_staircase_papercut_v1',
                 'vertigo_duration_four_zone_triage_dial_papercut_v1',
                 'four_imaging_modalities_radiation_scale_papercut_v1',
+                'facial_danger_triangle_cavernous_vein_map_papercut_v1',
+                'facial_four_vascular_danger_zones_ophthalmic_map_papercut_v1',
             ],
         )
         self.assertEqual(len(taxonomy["medical_systems"]), 14)

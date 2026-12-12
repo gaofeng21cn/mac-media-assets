@@ -1,0 +1,140 @@
+{
+  "schema": "animation_element/v1",
+  "id": "preservative_free_single_dose_vial_strip_papercut_v1",
+  "title": "无防腐剂单支日抛连排人工泪液小滴管条立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "ent_eye_dental"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "无防腐剂单支日抛连排人工泪液小滴管条立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "无防腐剂人工泪液",
+      "日抛单支眼药水",
+      "连排小支玻璃酸钠",
+      "单剂量滴眼液条",
+      "无防腐剂润眼液",
+      "小支装人工泪液"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    825
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      837
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      825
+    ],
+    "transparent_ratio": 0.055,
+    "opaque_ratio": 0.945,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N23-B 专科立体剪纸（替换原代用 med_teal（通用口服药盒代用无防腐剂单支滴眼液）），用于 01_tear_film_layers_and_redness_drop_rebound, 03_preservative_free_tears_and_punctal_occlusion。",
+  "asset": {
+    "asset_id": "preservative_free_single_dose_vial_strip_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      825
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e29d59dcf91491802ce25cc1ccac4cab4cb6d0c19d41268c97268ded76b92412",
+      "bytes": 641678
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c3ad32662111afdf051380fc593ba1a2f5ecee3ed0e009bb2189e87c387eaa41",
+      "bytes": 76934
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "71d151496d0a9616e400b00ea78c278275539dc12cdb0bb0b21dbfc17b3d55b4",
+      "bytes": 1234
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:preservative_free_single_dose_vial_strip_papercut_v1@1551bf64092f1f400edf",
+    "source_record_sha256": "8b990ae93b460ecf4e1de4877bbb0de68159512bb231056758b46b4a03634d10",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "48b864424a745b72717c0236736b0c1c25fe121faafd64ffb79e872d06201872",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 837,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8f754ae7ad2f9668c799"
+}

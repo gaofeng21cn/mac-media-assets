@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "facial_layer_superficial_overfill_migration_papercut_v1",
+  "title": "浅层脂肪大剂量玻尿酸吸水膨胀移位下垂致面部过度填充馒化立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "dermatology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "浅层脂肪大剂量玻尿酸吸水膨胀移位下垂致面部过度填充馒化立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "玻尿酸过度填充馒化",
+      "浅层填充吸水移位",
+      "发面馒头脸剖面",
+      "面部过度填充综合征",
+      "胶体横向弥散下垂",
+      "医美浅层乱填踩雷"
+    ],
+    "pair_group_id": "facial_filler_periosteal_vs_overfill_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    174,
+    820,
+    685
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      174,
+      820,
+      685
+    ],
+    "transparent_ratio": 0.5065,
+    "opaque_ratio": 0.4891,
+    "translucent_ratio": 0.0039,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 459,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N24-B 专科立体剪纸（替换原代用 artery_plaque（动脉脂质斑块代用面部玻尿酸浅层馒化移位）），用于 04_ha_filler_overfilling_migration_and_vascular_anatomy。",
+  "asset": {
+    "asset_id": "facial_layer_superficial_overfill_migration_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      174,
+      820,
+      685
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d4287249d09263e998f1de5046f11f9a1bd206f4751cb3cb4fb578a08f10c314",
+      "bytes": 502806
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4f91e12cadceb498218a90ff9661cf6a0f716498ca2a36c69782267f6a6edfbd",
+      "bytes": 74165
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ec63564c2079610950c9c9a17377cc6d7541ff977b841f7f7ec3f7cde2ad5c2f",
+      "bytes": 1321
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "230d22f7b13fcd452bfda9310a7772065796177092a2d9c39f10a6ecb8349ec4",
+      "bytes": 658
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:facial_layer_superficial_overfill_migration_papercut_v1@fe919d1d8194bf174a8d",
+    "source_record_sha256": "c0c2b077a99bfb65a0441ffe2d8f661f8fab68cc37bfa9f3b14db63779468d1f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7a6d03a7d396fe5e64028824b201219ee457b36da7bc4f26aa1c7009b011da52",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "796c4043b16a1dfb60c6"
+}

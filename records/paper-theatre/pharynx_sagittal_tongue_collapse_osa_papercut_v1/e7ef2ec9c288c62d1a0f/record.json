@@ -1,0 +1,156 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pharynx_sagittal_tongue_collapse_osa_papercut_v1",
+  "title": "睡眠呼吸暂停软腭与舌根后坠贴死咽后壁致气道塌陷封死立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "respiratory_allergy",
+    "ent_eye_dental",
+    "neuro_sleep_mental"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "睡眠呼吸暂停软腭与舌根后坠贴死咽后壁致气道塌陷封死立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "ent_eye_dental",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "睡眠呼吸暂停塌陷",
+      "舌根后坠堵气道",
+      "咽壁吸瘪封死",
+      "阻塞性呼吸暂停剖面",
+      "软腭塌陷断气",
+      "上气道阻塞"
+    ],
+    "pair_group_id": "pharyngeal_airway_osa_collapse_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    47,
+    820,
+    812
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      47,
+      820,
+      812
+    ],
+    "transparent_ratio": 0.4004,
+    "opaque_ratio": 0.5934,
+    "translucent_ratio": 0.0059,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1170,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N23-A 专科立体剪纸（替换原代用 airway_narrow（支气管痉挛横截面代用）），用于 00_sleep_apnea_hypoxia_and_drowsy_driving_red_flags, 01_benign_snoring_vs_osa_airway_collapse, 03_home_cpap_mask_leak_and_adherence_guide, 04_oral_appliance_weight_loss_and_surgery_limits。",
+  "asset": {
+    "asset_id": "pharynx_sagittal_tongue_collapse_osa_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      47,
+      820,
+      812
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e7964ee59a4f8a264df3c1a3d8488a2605a46a2d84b85ddff1c6482351804749",
+      "bytes": 564070
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8ed17c68902932acab8bf836d256ff9e02a2a44218b0b682986a97aef196e9ad",
+      "bytes": 77301
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ab0c10c334984fd57c4711ced7e9fa6c964e81501e14fc4f96a1cda11037f3b4",
+      "bytes": 1335
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "558c0b474f3e342ed7b2e21a536e9d89a1430fcfad308d5c158ed7449806c4c4",
+      "bytes": 757
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pharynx_sagittal_tongue_collapse_osa_papercut_v1@6a0568805fcbac39a917",
+    "source_record_sha256": "1ed8f726f1db09bb893c47d7f2e6998777cd3cbca9cd3ec1d71e52523e19b4b1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9fb55c63c550e6debaa95449e17a4adffe495abf9c669e84c109d44d72f5c456",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e7ef2ec9c288c62d1a0f"
+}

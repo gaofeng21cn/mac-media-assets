@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "facial_four_vascular_danger_zones_ophthalmic_map_papercut_v1",
+  "title": "眉间鼻梁鼻翼法令纹四大动脉高危红区与逆流眼动脉失明栓塞警示图板立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps",
+    "dermatology",
+    "ent_eye_dental",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "眉间鼻梁鼻翼法令纹四大动脉高危红区与逆流眼动脉失明栓塞警示图板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "ent_eye_dental",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "面部四大血管高危区",
+      "玻尿酸眼动脉栓塞图",
+      "眉间鼻梁鼻翼法令纹血管",
+      "医美注射失明警戒图",
+      "眼动脉逆流栓塞通路",
+      "面部动脉高危分布板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    509,
+    804
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      521,
+      816
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      509,
+      804
+    ],
+    "transparent_ratio": 0.2181,
+    "opaque_ratio": 0.7719,
+    "translucent_ratio": 0.01,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 65,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N24-B 专科立体剪纸（替换原代用 artery_plaque + brain_stroke（通用动脉斑块与脑卒中代用眼动脉逆流栓塞）），用于 00_filler_blindness_and_botulism_emergency_red_flags, 04_ha_filler_overfilling_migration_and_vascular_anatomy。",
+  "asset": {
+    "asset_id": "facial_four_vascular_danger_zones_ophthalmic_map_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      509,
+      804
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "6ce0e0396dedf7ccbb3732e1be829aedc7f85fdaf6d4babf6d30e50a46fb47e4",
+      "bytes": 489876
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "052c779719b906a7f194d6d687c655b1e0af1c347bad604abaf939de99f72f27",
+      "bytes": 71920
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "bd793f5f3230e4587b3a9ec42d9ba91a9c124a4b70e2500ef3533d3c3d34c0d9",
+      "bytes": 1385
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "15ea3af8bbee30112e58821e91704353fd0f7c4023b06bd2eb9279bec0dad2fe",
+      "bytes": 739
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:facial_four_vascular_danger_zones_ophthalmic_map_papercut_v1@e26c06d28a97d670fac3",
+    "source_record_sha256": "7297ae4d14c5ee7316d9b35a97e973b24ab544287b9459bd6f5f2e7caaf66d6f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "00259213d7211fef1dddbb395084f090aa64a935756bff00972ffb6b215200b0",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 521,
+        "height": 816,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8386ca447d566a842e56"
+}

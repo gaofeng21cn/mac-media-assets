@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "facial_layer_periosteal_micro_bolus_papercut_v1",
+  "title": "面部软组织与骨膜四层纵剖：深贴骨膜微量铆钉支撑紧致自然基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures",
+    "dermatology"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "面部软组织与骨膜四层纵剖：深贴骨膜微量铆钉支撑紧致自然基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "骨膜深层微量支撑",
+      "科学分层玻尿酸复位",
+      "深层铆钉抗衰剖面",
+      "自然骨相支撑基线",
+      "面部韧带脂肪垫层次",
+      "规范深层填充"
+    ],
+    "pair_group_id": "facial_filler_periosteal_vs_overfill_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    174,
+    820,
+    685
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      174,
+      820,
+      685
+    ],
+    "transparent_ratio": 0.5065,
+    "opaque_ratio": 0.4891,
+    "translucent_ratio": 0.0039,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 459,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N24-B 专科立体剪纸（替换原代用 artery_normal（通用动脉横截面代用面部骨膜与脂肪垫层次）），用于 03_botulinum_toxin_mechanism_dosing_and_contraindications, 04_ha_filler_overfilling_migration_and_vascular_anatomy。",
+  "asset": {
+    "asset_id": "facial_layer_periosteal_micro_bolus_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      174,
+      820,
+      685
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "10ad80ca7dea766364cffc4ea7945ff1305a50466bced71821e36ef45a01e2a6",
+      "bytes": 502296
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "fc4113bf8d84bf90eb47a390ffdbf31219b389a6e3a7a3a18fef3bd6cfff1f40",
+      "bytes": 71372
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "12c1eb243d2d187fb084f103e2b0122ab71c9352edfd31916593bfbbe944a971",
+      "bytes": 1776
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "03bb040369c2905372595c6306ec136a8114795e29888e12eef5c535e6f421f2",
+      "bytes": 723
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:facial_layer_periosteal_micro_bolus_papercut_v1@df7ec939e02abc0e1a6b",
+    "source_record_sha256": "bfd4d17ba5ce2e0a1916a69692de4f78d4f4fcdd82a37db25bef8480f5008684",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f9aca8ea66d4f8891f2918a179c086141251600f9cdb379d5df5abe8b41e0367",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2c292122df3c7a44e46e"
+}

@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "follicle_sebaceous_clear_pore_papercut_v1",
+  "title": "毛囊皮脂腺导管开口畅通与真皮胶原平整健康剖面立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "dermatology"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "毛囊皮脂腺导管开口畅通与真皮胶原平整健康剖面立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "通畅毛囊皮脂腺",
+      "健康毛孔剖面",
+      "无粉刺毛囊基线",
+      "正常皮脂排泄通道",
+      "平整真皮胶原层",
+      "健康毛囊漏斗部"
+    ],
+    "pair_group_id": "pilosebaceous_acne_comedo_pustule_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    85,
+    40,
+    775,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      85,
+      40,
+      775,
+      820
+    ],
+    "transparent_ratio": 0.3835,
+    "opaque_ratio": 0.6101,
+    "translucent_ratio": 0.0058,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2019,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N24-A 专科立体剪纸（替换原代用 skin_barrier_intact（无毛囊皮脂腺结构的纯角质砖墙代用）），用于 01_microcomedo_to_scar_and_glycemic_dairy_triggers, 02_adapalene_bpo_tolerance_and_antibiotic_rules。",
+  "asset": {
+    "asset_id": "follicle_sebaceous_clear_pore_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      85,
+      40,
+      775,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0afcee9ba34c1588bc128e9bd3cf43aea9673fb9e8454b4516278cb55c502cc5",
+      "bytes": 646780
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c724c8fdd3b877381e28e0d60ed8f8d452c705ca58e56aacd6fba31a6b2aedf6",
+      "bytes": 80928
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "aa8ef3517db08e90af07dc4446da2b3b80cfd0f6b8b6f7bfe0f4236a24cf2c3b",
+      "bytes": 1674
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6d7451f40a2d33a7420aaeafb41eb1a507fae5d2bd2a7543462729d190c30cf0",
+      "bytes": 684
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:follicle_sebaceous_clear_pore_papercut_v1@2c4b77f734740154ed6e",
+    "source_record_sha256": "9c75bf6e8ead7023e9f893719eed3f65f5fd62d0de4f1d377d54b5958edd5bff",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "56897351f3989048a850420e7a7354f2e515265910e3cbcaddd57a25a2cb5861",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "066431743abe3f8e8330"
+}

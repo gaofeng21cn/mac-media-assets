@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "crystalline_lens_cataract_vs_clear_iol_card_papercut_v1",
+  "title": "白内障乳白混浊晶状体散射对比折叠人工晶状体清亮聚焦双窗卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures",
+    "ent_eye_dental"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "白内障乳白混浊晶状体散射对比折叠人工晶状体清亮聚焦双窗卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "白内障混浊晶状体",
+      "人工晶状体IOL",
+      "白内障换晶体对照",
+      "超声乳化人工晶体",
+      "单焦多焦人工晶体",
+      "晶状体混浊对比清亮"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    802,
+    442
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      814,
+      454
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      802,
+      442
+    ],
+    "transparent_ratio": 0.2361,
+    "opaque_ratio": 0.754,
+    "translucent_ratio": 0.0099,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N23-B 专科立体剪纸（替换原代用 eye_anterior_angle_closed（闭角型青光眼代用白内障过熟晶状体与人工晶体）），用于 04_cataract_timing_and_eye_drop_cure_myths, 05_iol_selection_and_preop_macular_checklist。",
+  "asset": {
+    "asset_id": "crystalline_lens_cataract_vs_clear_iol_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      802,
+      442
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "18902ae44a129105b4c89186ca186cf3723313e7bb56124eef977f46b3125f43",
+      "bytes": 355270
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "db30255e00c2fd976807a602a4a08f8ca53d3b3d21e67abd07177749530864d4",
+      "bytes": 70076
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "84b66a0ed74de5916fe8e49515ccb03027912c9b8fceb24d8742c138b4772a2d",
+      "bytes": 1414
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e6ab362c812b23abb04679177b106121e31193ff6c536647a067079e8b856e5b",
+      "bytes": 712
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:crystalline_lens_cataract_vs_clear_iol_card_papercut_v1@5e32e8cbcbfe4410b737",
+    "source_record_sha256": "fe349e7b4b4e2f40538c160b625e04fdbb80da29af9de4b0aad6304f4f2270fe",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "290691354925f6dec9c0a9894f0672ff7f70421d25db589c397dcca6c8ce8f29",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 814,
+        "height": 454,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e4a737544412c211659f"
+}

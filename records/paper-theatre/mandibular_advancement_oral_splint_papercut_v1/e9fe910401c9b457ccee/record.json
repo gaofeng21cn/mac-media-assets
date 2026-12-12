@@ -1,0 +1,142 @@
+{
+  "schema": "animation_element/v1",
+  "id": "mandibular_advancement_oral_splint_papercut_v1",
+  "title": "口腔科定制双层可调式下颌前移止鼾牙套矫治器立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "ent_eye_dental",
+    "neuro_sleep_mental"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "口腔科定制双层可调式下颌前移止鼾牙套矫治器立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "下颌前移矫治器",
+      "止鼾牙套",
+      "口腔呼吸暂停牙套",
+      "下巴前拉矫治牙托",
+      "睡眠口腔矫治器",
+      "定制止鼾牙托"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    797,
+    810
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      809,
+      822
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      797,
+      810
+    ],
+    "transparent_ratio": 0.3028,
+    "opaque_ratio": 0.6892,
+    "translucent_ratio": 0.008,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 799,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N23-A 专科立体剪纸（替换原代用 folder（病历夹代用口腔下颌前移牙套）），用于 04_oral_appliance_weight_loss_and_surgery_limits。",
+  "asset": {
+    "asset_id": "mandibular_advancement_oral_splint_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      797,
+      810
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "217846d1e5e3b0e935149af2bd5fea1ab82fff34896755c095bf1fd8e192b6c2",
+      "bytes": 597164
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3b1c81c4e42c9877057e953a8ea7bc6f18a37f3ee89f7a52af1de5c1fff5f766",
+      "bytes": 72333
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5b2215f8305d947904042971f32690be5331784dffe2f0deb3027f655192ccf7",
+      "bytes": 1282
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:mandibular_advancement_oral_splint_papercut_v1@6dad7cd283be139aa551",
+    "source_record_sha256": "1a48653c2c20fc02cf92c349efd999b32e5db036a2acd973c24e7f9140cba946",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5bdb91afb3e8c17f658f0799fc36b70c5e955f462fa52bffdc92e5afa9d3022b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 809,
+        "height": 822,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e9fe910401c9b457ccee"
+}
