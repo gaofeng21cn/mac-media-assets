@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "fasted_empty_stomach_closed_les_safe_papercut_v1",
+  "title": "术前规范禁食排空胃腔伴食管下括约肌紧闭与声门气道清爽安全麻醉基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "gi_hepatobiliary",
+    "respiratory_allergy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "术前规范禁食排空胃腔伴食管下括约肌紧闭与声门气道清爽安全麻醉基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "术前空胃安全麻醉基线",
+      "规范禁食胃排空与气道清爽",
+      "食管下括约肌紧闭防反流",
+      "麻醉诱导前空腹胃与气管对照",
+      "无胃内容物残留安全气道",
+      "术前禁食达标空胃剖面"
+    ],
+    "pair_group_id": "stomach_empty_fasted_vs_full_regurgitation_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    192,
+    40,
+    667,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      192,
+      40,
+      667,
+      820
+    ],
+    "transparent_ratio": 0.5188,
+    "opaque_ratio": 0.4778,
+    "translucent_ratio": 0.0032,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 296,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N29-A 专科立体剪纸（替换原代用 airway_wide（单纯支气管横截面无法体现术前胃排空、食管下括约肌阀门与气管声门毗邻防误吸结构）），用于 00_hidden_eating_aspiration_and_postop_pe_flags, 02_preop_fasting_642_and_glp1_bp_med_checklist, 03_pca_pain_pump_healing_myth_multimodal_analgesia。",
+  "asset": {
+    "asset_id": "fasted_empty_stomach_closed_les_safe_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      192,
+      40,
+      667,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e58bb106e574c7c19c2fbea0c619abdbb4285ed36bd6ebd7a7eb63c8803cf2e4",
+      "bytes": 456452
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "421e0b792ef1197ee41b3cfccda19e41f30d4a9772892fd8b17920916d3de7e9",
+      "bytes": 67452
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b52ae7638b2146a75ec632b7c491165a9f4674945ce0586f8a475b6462afcbee",
+      "bytes": 1886
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c659315dbc4403ed0f9b84d54e1000ff3809034c544d564e06ba768ee3ff2ea4",
+      "bytes": 820
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:fasted_empty_stomach_closed_les_safe_papercut_v1@75e495f02c42ca0181cf",
+    "source_record_sha256": "6bc988b1e64f560bdd2ba4149b696069b3ef3726e5494deee62498fd43fe6424",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "cc49de59bfdf736a85207159ed5f696f1c219c314c5e1c1486347179fcc6bcf1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d7067cc402a8dd6849e7"
+}

@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "psoriatic_arthritis_nail_and_tb_hbv_biologic_shield_papercut_v1",
+  "title": "银屑病顶针样甲凹陷与腊肠指关节预警配生物制剂启用前肺结核与乙肝双筛查安全护盾板立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures",
+    "dermatology",
+    "ortho_rheum",
+    "hematology"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "银屑病顶针样甲凹陷与腊肠指关节预警配生物制剂启用前肺结核与乙肝双筛查安全护盾板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "ortho_rheum",
+      "hematology"
+    ],
+    "aliases": [
+      "银屑病甲凹陷腊肠指与生物制剂双筛板",
+      "打生物制剂前查潜伏结核与乙肝护盾",
+      "银屑病关节炎早期预警与靶向针安全卡",
+      "顶针样指甲小坑配肺肝绿勾筛查板",
+      "IL-17/IL-23靶向治疗前必查清单图",
+      "皮肤风湿联动与生物制剂筛查剪纸"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    689
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      701
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      689
+    ],
+    "transparent_ratio": 0.0605,
+    "opaque_ratio": 0.9395,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N30-A 专科立体剪纸（替换原代用 lung_copd_nodule + vaccine_syringe（慢阻肺结节与普通疫苗针筒代用银屑病甲凹陷腊肠指预警及生物制剂前结核/乙肝双筛护盾）），用于 01_psoriasis_4day_turnover_never_contagious, 05_itch_scratch_cycle_bath_fabric_daily_shield。",
+  "asset": {
+    "asset_id": "psoriatic_arthritis_nail_and_tb_hbv_biologic_shield_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      689
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "36f0d03c2c67b61e28014e17cd3892cd27bda7e0fb7e050a51d3b70eecf7bf3f",
+      "bytes": 635412
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5ed6a22445974ceb2687eda7580d95f29631b1d85ae7302be8565247b5e98422",
+      "bytes": 82679
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "794a429a7722ca9ac8cee1df6017b74c3e66a42fa249ea90651d6f0f3d097a57",
+      "bytes": 1486
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "8afd72f1264b27b61368746ddb86d987d13789004003c0369519687bc24e0fac",
+      "bytes": 812
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:psoriatic_arthritis_nail_and_tb_hbv_biologic_shield_papercut_v1@38100e6d8070b5fe6fc0",
+    "source_record_sha256": "6beb989ccab35e90c2079305cd662270c8c46bb81b37bb3aa3cec355948da9db",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "612ef8fc1399bd51877de820feb838a8bdf59cfd3ddde6ba24e242e303c337ca",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 701,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5e37765f6a03edf445cf"
+}

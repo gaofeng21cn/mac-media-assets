@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "psoriasis_4day_hyperproliferation_silvery_plaque_papercut_v1",
+  "title": "银屑病3至4天表皮狂飙增殖病理：棘层肥厚延长、真皮乳头迂曲红血管与表面层叠银白鳞屑斑块立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "dermatology",
+    "hematology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "银屑病3至4天表皮狂飙增殖病理：棘层肥厚延长、真皮乳头迂曲红血管与表面层叠银白鳞屑斑块立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "hematology"
+    ],
+    "aliases": [
+      "银屑病4天狂飙增殖银白鳞屑斑块",
+      "牛皮癣非传染免疫增生皮肤剖面",
+      "表皮棘层肥厚与薄膜点状出血血管",
+      "IL-17/IL-23驱动角质堆叠病理",
+      "红斑基础上厚积银白色鳞屑图",
+      "银屑病斑块病理对照剪纸"
+    ],
+    "pair_group_id": "epidermal_turnover_psoriasis_plaque_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    66,
+    820,
+    794
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      66,
+      820,
+      794
+    ],
+    "transparent_ratio": 0.2516,
+    "opaque_ratio": 0.742,
+    "translucent_ratio": 0.0063,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N30-A 专科立体剪纸（替换原代用 skin_barrier_inflamed（通用表皮裂隙发红图未呈现银屑病特征性的厚层银白云母状鳞屑与棒状真皮乳头血管）），用于 00_erythrodermic_psoriasis_and_arsenic_folk_flags, 01_psoriasis_4day_turnover_never_contagious, 03_topical_steroid_vitd3_tci_sequential_taper。",
+  "asset": {
+    "asset_id": "psoriasis_4day_hyperproliferation_silvery_plaque_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      66,
+      820,
+      794
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d89defa512148d6dcc748a780142ec5f7564083f8f6c9443dbc097768461f680",
+      "bytes": 795050
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f6b8de1566c9251302f69bb6ce3c8c09e2bcf85724aec70f8a8bb5ce9f16b1df",
+      "bytes": 112066
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9c063eb51c4f7abfc2275e3651ab2698b3790d378a355a506c63326f2df96147",
+      "bytes": 1511
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b013be699e9f6b6419e6bc4b06a4814092da57915a72f14df675bcb79a90ba90",
+      "bytes": 850
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:psoriasis_4day_hyperproliferation_silvery_plaque_papercut_v1@4bb2a8f14adaaa7a1358",
+    "source_record_sha256": "64a9c3b35e5f353319af2cee8e6027b6d4652c31942778a8043c56160b8f84c6",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b55b5f0c398ae693fb1dd751b56d5fad058e837ced1de16f22d5eaadc78f4319",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7e3f3ca7f1726b00b8c6"
+}

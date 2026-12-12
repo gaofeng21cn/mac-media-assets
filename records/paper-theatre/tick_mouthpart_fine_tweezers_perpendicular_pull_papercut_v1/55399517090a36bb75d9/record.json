@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "tick_mouthpart_fine_tweezers_perpendicular_pull_papercut_v1",
+  "title": "蜱虫叮咬急救标准操作：尖头镊子紧贴皮肤夹住倒刺口器垂直匀速上拔并严禁火烫涂油拍打立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "dermatology",
+    "hematology",
+    "ortho_rheum"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "蜱虫叮咬急救标准操作：尖头镊子紧贴皮肤夹住倒刺口器垂直匀速上拔并严禁火烫涂油拍打立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "hematology",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "尖头镊贴皮夹口器垂直拔蜱虫图",
+      "蜱虫叮咬严禁火烧涂油捏肚子急救卡",
+      "防发热伴血小板减少综合征拔蜱规范",
+      "倒刺口器匀速垂直提拉示范剪纸",
+      "户外草丛被蜱虫钻皮标准取虫法",
+      "蜱虫规范拔除操作板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    800
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      812
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      800
+    ],
+    "transparent_ratio": 0.2879,
+    "opaque_ratio": 0.7035,
+    "translucent_ratio": 0.0081,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1360,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N30-B 专科立体剪纸（替换原代用 micro_bacteria_hpylori + brown_bag（带鞭毛的胃幽门螺杆菌与棕纸袋错代钻入皮肤的八足蜱虫及尖头镊垂直拔除操作）），用于 05_tick_bite_tweezers_pull_sfts_fever_platelet。",
+  "asset": {
+    "asset_id": "tick_mouthpart_fine_tweezers_perpendicular_pull_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      800
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5c408fcafd46a7c9f66be5cb0489d9272f49add5f9c39b1ba34fa97e3ac62db7",
+      "bytes": 702882
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5ead32c76624c65bf177047851843dce89f175f6983590e4b05ac5d1c0a6959b",
+      "bytes": 89206
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9509670c5b8388196317547afd1f74bb7272a9134fdfd71573dc65078e3eb940",
+      "bytes": 1489
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:tick_mouthpart_fine_tweezers_perpendicular_pull_papercut_v1@fda76f9318469fa96a38",
+    "source_record_sha256": "9cffae1a5091699314f481b42216afcd5fcf7c5ce4993b5933614ff68725f15e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "848bfd6c1ecdd5e89bd61e3c88015390de7255520fe5daaec4a066d8fdbb4d4e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 812,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "55399517090a36bb75d9"
+}

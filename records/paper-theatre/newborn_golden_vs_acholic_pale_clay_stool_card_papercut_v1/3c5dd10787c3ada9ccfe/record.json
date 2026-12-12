@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "newborn_golden_vs_acholic_pale_clay_stool_card_papercut_v1",
+  "title": "新生儿大便色卡急诊鉴别板：健康金黄糊状便对比胆道闭锁灰白陶土样白便及胆汁性黄绿呕吐红旗立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "pediatrics",
+    "gi_hepatobiliary"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "新生儿大便色卡急诊鉴别板：健康金黄糊状便对比胆道闭锁灰白陶土样白便及胆汁性黄绿呕吐红旗立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "新生儿金黄便与灰白陶土便比色卡",
+      "胆道闭锁白陶土大便急诊筛查板",
+      "婴儿尿布大便色卡与胆汁绿吐警示",
+      "满月黄疸不退查灰白便红旗卡",
+      "正常母乳金黄便对比无胆汁白便",
+      "新生儿粪便比色分诊板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    580
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      592
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      580
+    ],
+    "transparent_ratio": 0.0666,
+    "opaque_ratio": 0.9334,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N29-B 专科立体剪纸（替换原代用 liver_fatty（成人重度脂肪肝错代新生儿胆道闭锁灰白陶土便与胆红素脑病红旗）），用于 00_kernicterus_bilious_vomit_pale_stool_flags, 03_spit_up_burping_vs_cmpa_avoid_blind_diet_ban。",
+  "asset": {
+    "asset_id": "newborn_golden_vs_acholic_pale_clay_stool_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      580
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "160ff84ce34b79a18ed6a1b4ec19d5ead2b06b5855cca55439db53466d2e8bae",
+      "bytes": 562148
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "71477e666aa909d911d56064727cec1fe45efb1adf10721ad324705e22a22624",
+      "bytes": 77441
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "01f7b72f69d1bd99eca1f323de57f83ffba3b265641cf8e6c32c52e8c83e3ba8",
+      "bytes": 1471
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9adac07a2dda208650da1e731f39ffd8988f016ecea55672080b1c2abfa10869",
+      "bytes": 773
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:newborn_golden_vs_acholic_pale_clay_stool_card_papercut_v1@661ac0cc0b1e4e558705",
+    "source_record_sha256": "986039beb550c1de09fcdf63c587c4ee5ad065a69d02e372f683a65f44a242ef",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c1c88f1dcea7002334a34a9d087e56705f6b10f7ae5376bb925e0224879931f7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 592,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3c5dd10787c3ada9ccfe"
+}

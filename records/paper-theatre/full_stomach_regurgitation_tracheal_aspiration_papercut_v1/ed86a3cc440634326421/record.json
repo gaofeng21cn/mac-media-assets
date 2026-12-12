@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "full_stomach_regurgitation_tracheal_aspiration_papercut_v1",
+  "title": "隐瞒进食或饱胃麻醉松弛致酸性食糜涌上食管倒灌气管引发吸入性肺炎高危病理立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "gi_hepatobiliary",
+    "respiratory_allergy"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "隐瞒进食或饱胃麻醉松弛致酸性食糜涌上食管倒灌气管引发吸入性肺炎高危病理立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "饱胃麻醉反流误吸病理",
+      "隐瞒偷吃胃酸倒灌气管",
+      "全麻松弛胃内容物误吸肺炎",
+      "饱胃反流淹没声门气道图",
+      "术前未禁食反流窒息高危剖面",
+      "麻醉诱导期胃食管反流误吸"
+    ],
+    "pair_group_id": "stomach_empty_fasted_vs_full_regurgitation_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    192,
+    40,
+    667,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      192,
+      40,
+      667,
+      820
+    ],
+    "transparent_ratio": 0.5188,
+    "opaque_ratio": 0.4778,
+    "translucent_ratio": 0.0032,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 295,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N29-A 专科立体剪纸（替换原代用 airway_narrow / lung_copd_nodule（哮喘支气管狭窄与慢阻肺结节错代饱胃麻醉胃酸反流误吸）），用于 00_hidden_eating_aspiration_and_postop_pe_flags, 02_preop_fasting_642_and_glp1_bp_med_checklist, 03_pca_pain_pump_healing_myth_multimodal_analgesia。",
+  "asset": {
+    "asset_id": "full_stomach_regurgitation_tracheal_aspiration_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      192,
+      40,
+      667,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d33473a8a251a073e85a6a9df39f3c31dd945f5e178da3628b3fb1f4282fea6a",
+      "bytes": 432986
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c83fafceaffe8bdd52f45460bd72182ce4326b8f7be12c4794435344dc244821",
+      "bytes": 75061
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "56bce1b9ccc3f8300510c8b750c88b55fe3800250e9e5a5b0120f003e08b7391",
+      "bytes": 1478
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9135cc68f52487cd7a6ce32a188d15a83e016b37d8cb28e0c1c82fa5bc774d27",
+      "bytes": 811
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:full_stomach_regurgitation_tracheal_aspiration_papercut_v1@920b22d49cb5671f4a97",
+    "source_record_sha256": "5aab35d0dff579639786e3566edf947e7e0bf8d28c722ff4f2831a6db6f43fcd",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "aa0d3249901aaefa0256f09b06bfdc7f01223cbff22feeda5690929c78d56dc7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ed86a3cc440634326421"
+}

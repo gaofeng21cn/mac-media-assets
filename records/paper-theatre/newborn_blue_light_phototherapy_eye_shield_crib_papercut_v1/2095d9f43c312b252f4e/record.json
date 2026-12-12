@@ -1,0 +1,142 @@
+{
+  "schema": "animation_element/v1",
+  "id": "newborn_blue_light_phototherapy_eye_shield_crib_papercut_v1",
+  "title": "新生儿高胆红素血症医用窄谱蓝光治疗箱配戴柔软护眼罩与护会阴尿布规范退黄照护立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "pediatrics",
+    "gi_hepatobiliary"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "新生儿高胆红素血症医用窄谱蓝光治疗箱配戴柔软护眼罩与护会阴尿布规范退黄照护立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "新生儿医用蓝光灯箱与护眼罩",
+      "病理性黄疸住院照蓝光透明婴儿舱",
+      "窄谱蓝光分解胆红素治疗箱",
+      "告别隔玻璃晒太阳规范蓝光退黄图",
+      "戴眼罩穿尿布蓝光光疗摇篮",
+      "新生儿光疗退黄道具剪纸"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    606,
+    844
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      618,
+      856
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      606,
+      844
+    ],
+    "transparent_ratio": 0.3529,
+    "opaque_ratio": 0.6382,
+    "translucent_ratio": 0.0076,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 930,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N29-B 专科立体剪纸（替换原代用 uv_sun_umbrella（防晒遮阳伞错代医院新生儿窄谱蓝光光疗箱与护眼罩）），用于 00_kernicterus_bilious_vomit_pale_stool_flags, 01_physiological_vs_pathological_jaundice_blue_light。",
+  "asset": {
+    "asset_id": "newborn_blue_light_phototherapy_eye_shield_crib_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      606,
+      844
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e6a08c58728337361389cfdc60d286f738ee4d32eaf74f138dea3bbdcca4ee41",
+      "bytes": 452592
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c61a32a40dd9a9bbe90096537f612c93d5425b689e9df915d000ff9596b6ab43",
+      "bytes": 71444
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7d000f11c424afe67b906969d156a05a55fdd3fe5a9fa234ebaa5153fe69f804",
+      "bytes": 1417
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:newborn_blue_light_phototherapy_eye_shield_crib_papercut_v1@639675ac27ed4932a6ac",
+    "source_record_sha256": "6a1b5e412de706e31bc2e404f2a973aaffc0df9ab2cecf389b83d212deb66edd",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5c7c89806dcdbb6c1e84c3452931c7762ffcd3a18e33c0b69e174dcb53c43931",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 618,
+        "height": 856,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2095d9f43c312b252f4e"
+}

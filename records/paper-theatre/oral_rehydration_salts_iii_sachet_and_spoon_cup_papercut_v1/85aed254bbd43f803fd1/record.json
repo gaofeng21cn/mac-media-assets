@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "oral_rehydration_salts_iii_sachet_and_spoon_cup_papercut_v1",
+  "title": "急性呕吐腹泻一线低渗口服补液盐III冲调杯与少量多次喂服小勺配剩饭冷藏防蜡样芽孢盒立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "gi_hepatobiliary",
+    "pediatrics",
+    "primary_nutrition"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "急性呕吐腹泻一线低渗口服补液盐III冲调杯与少量多次喂服小勺配剩饭冷藏防蜡样芽孢盒立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "pediatrics",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "低渗口服补液盐III冲调量杯与小勺",
+      "诺如病毒腹泻防脱水少量多次补液套组",
+      "电解质水配比杯对比禁强行止泻",
+      "食源性胃肠炎居家补液与冷藏保鲜盒",
+      "钠钾葡萄糖黄金比例补液杯剪纸",
+      "急性腹泻口服补液道具板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    802
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      814
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      802
+    ],
+    "transparent_ratio": 0.2952,
+    "opaque_ratio": 0.6993,
+    "translucent_ratio": 0.0051,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 274,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N30-B 专科立体剪纸（替换原代用 water_cup + med_coral（普通白水杯与红药瓶代用低渗口服补液盐III标准整袋冲调与少量多次小勺补液）），用于 01_norovirus_vs_bacterial_diarrhea_ors_no_loperamide, 02_leftover_rice_listeria_kitchen_temp_danger_zone, 05_tick_bite_tweezers_pull_sfts_fever_platelet。",
+  "asset": {
+    "asset_id": "oral_rehydration_salts_iii_sachet_and_spoon_cup_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      802
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "6d85d72d9113ea3a65b4da242ac4188eb62a8953b9478460e951aa45461e57c0",
+      "bytes": 590118
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d87577ff1e7ee44afc0b4cbf10fe86e6153927139141ebe48883ff1485cc7466",
+      "bytes": 72668
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "62facbfc3d0b30c10a243899932496dcf8c8880aef881d659c62598f5c8fb122",
+      "bytes": 1567
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:oral_rehydration_salts_iii_sachet_and_spoon_cup_papercut_v1@284e2b8200441b7c7065",
+    "source_record_sha256": "964eefdb46dabd11a4880c1ccce6a458427b5146e623ccc949f343f279ae7d94",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4037b290eb5a15f3cdf5219dcceb89af7e7054674c7b2c889bef693511d6397c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 814,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "85aed254bbd43f803fd1"
+}

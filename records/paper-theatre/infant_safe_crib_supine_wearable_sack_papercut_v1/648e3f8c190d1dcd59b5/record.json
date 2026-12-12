@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "infant_safe_crib_supine_wearable_sack_papercut_v1",
+  "title": "婴儿睡眠安全ABC标准独立婴儿床：硬实平整床垫、穿合身睡袋仰卧、零枕头零床围清爽气道基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "pediatrics",
+    "respiratory_allergy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "婴儿睡眠安全ABC标准独立婴儿床：硬实平整床垫、穿合身睡袋仰卧、零枕头零床围清爽气道基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "pediatrics",
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "婴儿安全睡眠ABC仰卧独立小床",
+      "硬实平床垫穿睡袋无枕头婴儿床",
+      "预防婴儿猝死SIDS标准睡眠环境",
+      "同室不同床清爽无杂物婴儿床",
+      "新生儿不垫定型枕畅通鼻口基线",
+      "安全婴儿床俯视对照图"
+    ],
+    "pair_group_id": "infant_safe_crib_vs_pillow_hazard_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    118,
+    40,
+    742,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      118,
+      40,
+      742,
+      820
+    ],
+    "transparent_ratio": 0.4765,
+    "opaque_ratio": 0.5196,
+    "translucent_ratio": 0.0036,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N29-B 专科立体剪纸（替换原代用 sleep_clock + airway_wide（作息闹钟与成人支气管无法直观呈现独立硬床垫、穿睡袋仰卧、无枕头无床围安全婴儿床）），用于 02_infant_safe_sleep_abc_no_pillow_bumper_sids, 03_spit_up_burping_vs_cmpa_avoid_blind_diet_ban。",
+  "asset": {
+    "asset_id": "infant_safe_crib_supine_wearable_sack_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      118,
+      40,
+      742,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5bff1b60c51573b5093df494df17d18ac8e3af49f18679c496e952598928fcff",
+      "bytes": 528330
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "93a2be6c4cb6e45f44efa191b527a637d26d75422e3a0962febf2e0fd277c947",
+      "bytes": 78196
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7ad3ff55cad5867933f69367da03a5969ed85a87fd03f8382f474e5f143e04e6",
+      "bytes": 1861
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "537b1b676451f2d7f14867fb5e603d2f29d1b6d6c441f9afbaf4781e29505e75",
+      "bytes": 815
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:infant_safe_crib_supine_wearable_sack_papercut_v1@1e73353ceb676b460876",
+    "source_record_sha256": "4fd3bbb118cfc51e2c9d268ba96c3ed59fada1c931b77eb2dedc7f16f1f63f62",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ca5a4ac18ad15eb383b2a9736e1700445325dab2e0dfd31b5a4059e9f3b86d88",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "648e3f8c190d1dcd59b5"
+}

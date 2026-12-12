@@ -24,10 +24,10 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
     def test_pack_pair_and_chinese_system_queries(self):
         cov_doc = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))
         coverage = cov_doc['summary']
-        self.assertEqual(coverage['total_slots'], 260)
-        self.assertEqual(coverage['covered_slots'], 260)
+        self.assertEqual(coverage['total_slots'], 276)
+        self.assertEqual(coverage['covered_slots'], 276)
         self.assertEqual(coverage['pending_slots'], 0)
-        self.assertEqual(coverage['active_papercut_assets'], 330)
+        self.assertEqual(coverage['active_papercut_assets'], 350)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
 
@@ -70,6 +70,23 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         self.assertIn('kidney_adrenal_aldosteronoma_sodium_retention_papercut_v1', {r['source_id'] for r in query(ROOT, text='原发性醛固酮增多症', style='papercut_theatre')})
         self.assertIn('raynaud_triphasic_white_blue_red_hand_papercut_v1', {r['source_id'] for r in query(ROOT, text='雷诺现象', style='papercut_theatre')})
         self.assertIn('somatization_brain_visceral_pain_amplifier_map_papercut_v1', {r['source_id'] for r in query(ROOT, text='躯体化疼痛放大器', style='papercut_theatre')})
+
+        self.assertIn('fasted_empty_stomach_closed_les_safe_papercut_v1', {r['source_id'] for r in query(ROOT, text='术前空胃安全麻醉基线', style='papercut_theatre')})
+        self.assertIn('newborn_golden_vs_acholic_pale_clay_stool_card_papercut_v1', {r['source_id'] for r in query(ROOT, text='胆道闭锁白陶土大便', style='papercut_theatre')})
+        self.assertIn('nb_uvb_311nm_follicular_melanocyte_repigmentation_papercut_v1', {r['source_id'] for r in query(ROOT, text='311nm窄谱UVB光疗', style='papercut_theatre')})
+        self.assertIn('hape_altitude_pulmonary_edema_pink_froth_alveolus_papercut_v1', {r['source_id'] for r in query(ROOT, text='高原肺水肿', style='papercut_theatre')})
+
+        for n29_n30_pg in (
+            'stomach_empty_fasted_vs_full_regurgitation_pair',
+            'infant_safe_crib_vs_pillow_hazard_pair',
+            'epidermal_turnover_psoriasis_plaque_pair',
+            'alveolus_dry_vs_hape_pink_froth_pair',
+        ):
+            pg_rows = query(ROOT, pair_group=n29_n30_pg)
+            self.assertEqual([r['discovery']['state_role'] for r in pg_rows], ['normal', 'pathology'])
+            for member in pg_rows:
+                rec = json.loads((ROOT / member['portable_record']).read_text(encoding='utf-8'))
+                self.assertEqual(rec['alpha_measurement']['image_size'], [860, 860])
 
         for n27_n28_pg in (
             'arterial_platelet_vs_venous_fibrin_thrombus_pair',
@@ -193,7 +210,7 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         taxonomy = json.loads((ROOT / "collections/taxonomy.json").read_text(encoding="utf-8"))
         valid_categories = {c["id"] for c in taxonomy["categories"]}
         self.assertEqual(len(valid_categories), 17)
-        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 18)
+        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 19)
         self.assertCountEqual(
             [row['source_id'] for row in query(ROOT, category='triage_maps')],
             [
@@ -212,6 +229,8 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
                 'facial_four_vascular_danger_zones_ophthalmic_map_papercut_v1',
                 'hypertensive_target_organ_vs_cliff_drop_triage_papercut_v1',
                 'somatization_brain_visceral_pain_amplifier_map_papercut_v1',
+                'preop_fasting_8642_four_tier_clock_dial_papercut_v1',
+                'heatstroke_golden_30min_cold_immersion_ice_pack_map_papercut_v1',
             ],
         )
         self.assertEqual(len(taxonomy["medical_systems"]), 14)

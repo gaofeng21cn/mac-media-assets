@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "preop_fasting_8642_four_tier_clock_dial_papercut_v1",
+  "title": "术前禁食禁饮8-6-4-2四象限阶梯分诊盘：油炸肥肉、米饭牛奶、母乳与术前清亮水梯次排空立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps",
+    "gi_hepatobiliary",
+    "primary_nutrition"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "术前禁食禁饮8-6-4-2四象限阶梯分诊盘：油炸肥肉、米饭牛奶、母乳与术前清亮水梯次排空立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "术前8642阶梯禁食禁饮分诊盘",
+      "油炸肉米饭牛奶母乳清水四档表盘",
+      "现代麻醉术前2小时清饮料规则盘",
+      "告别盲目饿到低血糖禁食阶梯图",
+      "择期手术禁食时间四象限卡",
+      "麻醉前饮食排空梯度盘"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    838
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      850
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      838
+    ],
+    "transparent_ratio": 0.2591,
+    "opaque_ratio": 0.7359,
+    "translucent_ratio": 0.0046,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 8,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N29-A 专科立体剪纸（替换原代用 healthy_plate + sleep_clock（普通餐盘与闹钟无法直观呈现油炸肉、淀粉牛奶、母乳、清亮水四级阶梯排空）），用于 01_general_anesthesia_memory_intelligence_truth, 02_preop_fasting_642_and_glp1_bp_med_checklist。",
+  "asset": {
+    "asset_id": "preop_fasting_8642_four_tier_clock_dial_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      838
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e5dcfc3d8acea6ada1d7714675a271a314c31ed590feafc71ab239aaa4f354c3",
+      "bytes": 691312
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a9509e9b514b756e584e37ed00b2c3191c8dd31d91c59deea65f4dccc802059c",
+      "bytes": 84368
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8766fa5f569fee624455c76e86da94cabb8b712b5056b2181f2e4134094918cf",
+      "bytes": 1551
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "5c12b075425f2e0c0485da92de40d60206e786033a88896c3e57e8decce6d06d",
+      "bytes": 794
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:preop_fasting_8642_four_tier_clock_dial_papercut_v1@6e361b8998b1fd0d7b5f",
+    "source_record_sha256": "d8c8d8ed340c6318a5ab8f80a2c9fdf0d329b8ca477684d27efc666caa4a5626",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2abfac3cf429466e14a26ba2fc20b8d3dda965a6581eb6aac9b92613e97afa09",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 850,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f53f07a87e4740e9f3d8"
+}

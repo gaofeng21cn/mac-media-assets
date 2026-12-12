@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "heatstroke_golden_30min_cold_immersion_ice_pack_map_papercut_v1",
+  "title": "热射病黄金30分钟极速物理降温急救图：冷水浸泡喷雾扇风配颈部腋窝腹股沟大血管冰敷及禁喂退烧药立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps",
+    "neuro_sleep_mental",
+    "ortho_rheum",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "热射病黄金30分钟极速物理降温急救图：冷水浸泡喷雾扇风配颈部腋窝腹股沟大血管冰敷及禁喂退烧药立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "ortho_rheum",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "热射病黄金30分钟冷水浴与三处大血管冰敷图",
+      "颈部腋窝腹股沟冰袋降温与禁吃退烧药板",
+      "核心体温超40度极速物理降温分诊卡",
+      "热射病对比热衰竭急救降温地图",
+      "禁用藿香正气水酒精擦浴中暑急救板",
+      "热射病现场救命降温图"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    830,
+    844
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      842,
+      856
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      830,
+      844
+    ],
+    "transparent_ratio": 0.2043,
+    "opaque_ratio": 0.7897,
+    "translucent_ratio": 0.0056,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2443,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N30-B 专科立体剪纸（替换原代用 liver_fatty + uv_sun_umbrella（成人脂肪肝与遮阳伞错代热射病黄金30分钟冷水浸泡与颈腋腹股沟大血管冰敷图）），用于 00_botulism_mushroom_heatstroke_hape_red_flags, 03_heat_exhaustion_vs_heatstroke_30min_ice_cooling。",
+  "asset": {
+    "asset_id": "heatstroke_golden_30min_cold_immersion_ice_pack_map_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      830,
+      844
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "056552ba51f1b0684b300c25b5b64584ee7285dcb10befdb1f7d49e14e5acd03",
+      "bytes": 719802
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ca6f0b5e2c591e683b25aeb07a68353bf27e0c2a4c003a7c2cf78679ce6d3683",
+      "bytes": 96329
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "2de7c2594c47dd0ea8c1302d531c251c0844d50eb756e37fb8d12862909d3952",
+      "bytes": 1581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "49ec6bcd357bc8de5b86c12a9be68847317aafdd6058be16fc4f084cf160bd35",
+      "bytes": 817
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:heatstroke_golden_30min_cold_immersion_ice_pack_map_papercut_v1@9c12eaba710b6ab19962",
+    "source_record_sha256": "ba6e2721b7c4ca826ded791911f85ffe885eac227d27f6e054ed996f46476af7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d8436cfa2631acfb383ff873166df44255f49ca662eb38153a4a1bb1b133c1d8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 842,
+        "height": 856,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e8c4427fe011fa38bb25"
+}

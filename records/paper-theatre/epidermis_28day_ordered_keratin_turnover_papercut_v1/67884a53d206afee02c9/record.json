@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "epidermis_28day_ordered_keratin_turnover_papercut_v1",
+  "title": "健康表皮28天有序更替纵剖：平整基底嵴、致密砖墙神经酰胺角质屏障与安静真皮毛细血管基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "dermatology"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "健康表皮28天有序更替纵剖：平整基底嵴、致密砖墙神经酰胺角质屏障与安静真皮毛细血管基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "健康表皮28天有序角质更替基线",
+      "平整表皮砖墙结构与安静真皮血管",
+      "正常皮肤屏障角质层成熟剖面",
+      "银屑病缓解期平滑表皮对照",
+      "致密锁水角质砖墙横截面",
+      "正常皮肤角质细胞更替图"
+    ],
+    "pair_group_id": "epidermal_turnover_psoriasis_plaque_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    66,
+    820,
+    794
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      66,
+      820,
+      794
+    ],
+    "transparent_ratio": 0.2516,
+    "opaque_ratio": 0.742,
+    "translucent_ratio": 0.0063,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N30-A 专科立体剪纸（替换原代用 skin_barrier_intact（通用薄层皮肤示意图缺少28天对比3至4天银白色鳞屑斑块与真皮乳头血管迂曲扩张的1:1银屑病特征）），用于 00_erythrodermic_psoriasis_and_arsenic_folk_flags, 01_psoriasis_4day_turnover_never_contagious, 03_topical_steroid_vitd3_tci_sequential_taper。",
+  "asset": {
+    "asset_id": "epidermis_28day_ordered_keratin_turnover_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      66,
+      820,
+      794
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "20121fd2228f21c652bbbbce7f7ac49f891626d230c6c5ab9fd3b4cd96446898",
+      "bytes": 684850
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1ec0a477ac69d3544c6c37571107beafa1510b011e2312165155400c53acde6b",
+      "bytes": 90036
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "12bd17c574f359d31c5597c01e03ec3decd696e27b4f2d9237b384cdd57ce34e",
+      "bytes": 1813
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9944bac9c1e1103548d88eb54bc8320974adef3e18c21b7d044ab8deb7cb1405",
+      "bytes": 864
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:epidermis_28day_ordered_keratin_turnover_papercut_v1@92be9d7b4f00589098c0",
+    "source_record_sha256": "2e21c46f8fd4922dab3344cf341c6297b3cd8912a905a98d78a2db22023f8f45",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2920500eb59db2fdb425febe743c744670ce5f2ecdc0959d94b67b4a0a44d346",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "67884a53d206afee02c9"
+}

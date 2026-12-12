@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hape_altitude_pulmonary_edema_pink_froth_alveolus_papercut_v1",
+  "title": "急进高原缺氧致肺动脉高压挤破毛细血管：粉红色泡沫液体淹没肺泡腔高原肺水肿（HAPE）病理立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "respiratory_allergy",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "急进高原缺氧致肺动脉高压挤破毛细血管：粉红色泡沫液体淹没肺泡腔高原肺水肿（HAPE）病理立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "高原肺水肿HAPE粉红泡沫淹没肺泡",
+      "高反静息气促咳粉红色泡沫痰病理",
+      "缺氧性肺血管收缩毛细血管渗漏肺泡",
+      "必须立即吸氧下撤的高原肺水肿剖面",
+      "肺泡积液冒泡缺氧窒息警示图",
+      "高原肺水肿病理对照剪纸"
+    ],
+    "pair_group_id": "alveolus_dry_vs_hape_pink_froth_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    49,
+    40,
+    811,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      49,
+      40,
+      811,
+      820
+    ],
+    "transparent_ratio": 0.3274,
+    "opaque_ratio": 0.668,
+    "translucent_ratio": 0.0042,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 3,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N30-B 专科立体剪纸（替换原代用 lung_copd_nodule（慢阻肺结节宏观肺叶错代高原肺水肿粉红色泡沫液淹没肺泡腔）），用于 00_botulism_mushroom_heatstroke_hape_red_flags, 04_altitude_sickness_ascent_acetazolamide_vs_myth。",
+  "asset": {
+    "asset_id": "hape_altitude_pulmonary_edema_pink_froth_alveolus_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      49,
+      40,
+      811,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d8eedcfd862b8d1f1af343496430a3973ebd9414c7c425839de308aa5de9578e",
+      "bytes": 672884
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2c9d2b449dc88b67a903812af1a4f1af4edf44fc5fa731c6795b381814e7def9",
+      "bytes": 98651
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "2597bb100214573f4a3263ec74e7a700fad5117da216580018f8d4899937cf25",
+      "bytes": 1444
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c893ae5e43602cf9c25046f900454e6b097d9ceb9822018b1b1f1e2dab1bec46",
+      "bytes": 770
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hape_altitude_pulmonary_edema_pink_froth_alveolus_papercut_v1@292503ce151b3964e6ad",
+    "source_record_sha256": "c67442469efc6335e9a83a4f26510a5496658b5f135b25ae56d12b6a004f60e8",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "72cc942a0d702cf83d0204d9c6ec89033123759542267fadd365373fe1d832b5",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a612ffddfa3be533d94f"
+}

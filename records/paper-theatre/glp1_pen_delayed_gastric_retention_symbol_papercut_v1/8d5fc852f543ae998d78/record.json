@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "glp1_pen_delayed_gastric_retention_symbol_papercut_v1",
+  "title": "司美格鲁肽等GLP-1注射笔减慢幽门沙漏致胃潴留预警配清晨一口水续服降压药术前评估微件立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism",
+    "endocrine_metabolic",
+    "gi_hepatobiliary"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "司美格鲁肽等GLP-1注射笔减慢幽门沙漏致胃潴留预警配清晨一口水续服降压药术前评估微件立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "GLP-1减重针胃排空延迟预警微件",
+      "司美格鲁肽幽门缓流胃潴留符号",
+      "术前停用GLP-1与SGLT2评估卡",
+      "清晨一口水服降压药对比减重针潴留",
+      "围术期慢病用药与胃排空微件",
+      "打减重针术前饱胃风险图"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    585
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      597
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      585
+    ],
+    "transparent_ratio": 0.256,
+    "opaque_ratio": 0.7375,
+    "translucent_ratio": 0.0058,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1305,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N29-A 专科立体剪纸（替换原代用 brown_bag + pill_box（普通棕纸袋与分装药盒无法表达GLP-1注射笔延迟胃排空导致空腹仍胃潴留的核心机制）），用于 02_preop_fasting_642_and_glp1_bp_med_checklist, 03_pca_pain_pump_healing_myth_multimodal_analgesia。",
+  "asset": {
+    "asset_id": "glp1_pen_delayed_gastric_retention_symbol_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      585
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c33a9f275ac6df1b66f04e60aec10edf8a6e5f14c90485189815f4fb30496411",
+      "bytes": 483566
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f8bc85704fcb351621f161d1c7999355652532d06f2cb750c962ccc29bb339c5",
+      "bytes": 72309
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "047959884a755919d64822d8c0d04320f7745fac869e1003dcf5b519493f854a",
+      "bytes": 1457
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "061119bff911cfe2725f94a5353767a92909082268754cc97cb301289ce95588",
+      "bytes": 799
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:glp1_pen_delayed_gastric_retention_symbol_papercut_v1@a499d7507441c43ae353",
+    "source_record_sha256": "c3cf5eb4d9e34548ef3c4f85656c3b54a799604e577427ea9613f50dca530d24",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "62bf5c9ad0d4ae2741a2f9b2413ed5440b46b01d7136026ce36be338f05a998b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 597,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8d5fc852f543ae998d78"
+}

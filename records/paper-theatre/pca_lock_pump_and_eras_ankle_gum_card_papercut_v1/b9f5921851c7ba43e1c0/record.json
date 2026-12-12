@@ -1,0 +1,144 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pca_lock_pump_and_eras_ankle_gum_card_papercut_v1",
+  "title": "术后锁定安全剂量PCA自控镇痛泵手柄配ERAS踝泵勾脚防血栓与无糖口香糖促肠蠕动康复板立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "ortho_rheum",
+    "gi_hepatobiliary",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "术后锁定安全剂量PCA自控镇痛泵手柄配ERAS踝泵勾脚防血栓与无糖口香糖促肠蠕动康复板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "gi_hepatobiliary",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "PCA自控镇痛泵与ERAS加速康复板",
+      "防过量锁定镇痛按钮配踝泵勾脚图",
+      "术后按镇痛泵敢咳嗽早下床卡",
+      "ERAS踝泵运动与嚼口香糖通气道具",
+      "多模式镇痛与术后防肺不张防血栓板",
+      "加速康复外科三件套剪纸"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    661
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      673
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      661
+    ],
+    "transparent_ratio": 0.2613,
+    "opaque_ratio": 0.731,
+    "translucent_ratio": 0.0069,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1883,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N29-A 专科立体剪纸（替换原代用 med_teal + sleep_clock（普通药瓶与小闹钟代用PCA锁定安全镇痛泵手柄与ERAS踝泵勾脚康复）），用于 01_general_anesthesia_memory_intelligence_truth, 04_eras_early_ambulation_coughing_gut_recovery, 05_discharge_incision_signs_and_anesthesia_prep。",
+  "asset": {
+    "asset_id": "pca_lock_pump_and_eras_ankle_gum_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      661
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b388b3c236eac213688fddd9f3e5e2548e303e8fb72d796c2fb1d81ece7ae1dc",
+      "bytes": 551852
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "dc1d5cfc58d2dde334ce0fd0b874c85037bfac5ac968e81fd2817507d106a971",
+      "bytes": 82966
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "aa64ff849d7586b05347f7acd9c7483ea499b27f0632bf7e827fffb774dd5eec",
+      "bytes": 1453
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pca_lock_pump_and_eras_ankle_gum_card_papercut_v1@02e2f627b898c3812774",
+    "source_record_sha256": "79fe2831bfcb0b785e323b0677c90476729058ec16b81a62422efd2373e93fb7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "55d6d23d891c222e44ce5345b7a3e1a8cf1951b684012e9f6e2daf7769451c09",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 673,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b9f5921851c7ba43e1c0"
+}

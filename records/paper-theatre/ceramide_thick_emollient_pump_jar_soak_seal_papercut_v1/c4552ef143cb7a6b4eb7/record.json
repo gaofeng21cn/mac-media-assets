@@ -1,0 +1,142 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ceramide_thick_emollient_pump_jar_soak_seal_papercut_v1",
+  "title": "特应性皮炎基础治疗大容量无香神经酰胺润肤霜按压大罐配沐浴后黄金3分钟锁水护盾立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "dermatology",
+    "pediatrics"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "特应性皮炎基础治疗大容量无香神经酰胺润肤霜按压大罐配沐浴后黄金3分钟锁水护盾立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "pediatrics"
+    ],
+    "aliases": [
+      "大容量无香神经酰胺保湿润肤大罐",
+      "特应性皮炎每周250克足量厚涂润肤霜",
+      "温水浴后3分钟浸泡封包锁水霜罐",
+      "修护砖墙灰浆医用保湿泵头霜",
+      "湿疹银屑病日常封包润肤大白罐",
+      "皮肤屏障修护润肤罐剪纸"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    716,
+    844
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      728,
+      856
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      716,
+      844
+    ],
+    "transparent_ratio": 0.3879,
+    "opaque_ratio": 0.6043,
+    "translucent_ratio": 0.007,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 442,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N30-A 专科立体剪纸（替换原代用 sunscreen_lotion_tube（小支户外防晒霜软管错代特应性皮炎每周250克足量厚涂的大容量无香保湿润肤霜大罐）），用于 02_atopic_dermatitis_soak_seal_proactive_therapy, 03_topical_steroid_vitd3_tci_sequential_taper, 05_itch_scratch_cycle_bath_fabric_daily_shield。",
+  "asset": {
+    "asset_id": "ceramide_thick_emollient_pump_jar_soak_seal_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      716,
+      844
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c8005e543add030e2467221f2955e12eaa7f63864f68de8ec10e198329245602",
+      "bytes": 426502
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "86c7546ef0789b062e34f17ad55c4c360a200888e7778871e027a7624efb40de",
+      "bytes": 58261
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0040fa0c21214a891c625ecc5216c6ac04a183d550cb9344f598f821b4ef4f0d",
+      "bytes": 1335
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ceramide_thick_emollient_pump_jar_soak_seal_papercut_v1@930448409b27c0ea164a",
+    "source_record_sha256": "35b1b6014032ad8b82f90ec3532d18dada23bf8bf45bdbf949cab7ed2f57e743",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4a3d9fdd28a38c1d45ce97ffd15fca296bcbf3a953744d2cf58099dd6cb008aa",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 728,
+        "height": 856,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c4552ef143cb7a6b4eb7"
+}

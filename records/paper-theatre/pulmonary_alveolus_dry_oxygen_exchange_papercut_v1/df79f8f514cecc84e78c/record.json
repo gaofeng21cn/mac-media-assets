@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pulmonary_alveolus_dry_oxygen_exchange_papercut_v1",
+  "title": "循序渐进适应海拔后干爽充气肺泡囊与平稳肺毛细血管顺畅红氧交换健康基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "respiratory_allergy",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "循序渐进适应海拔后干爽充气肺泡囊与平稳肺毛细血管顺畅红氧交换健康基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "respiratory_allergy",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "干爽充气肺泡正常氧交换基线",
+      "高原阶梯适应平稳肺毛细血管剖面",
+      "正常肺泡气血屏障通畅交换图",
+      "无渗出液健康肺泡簇对照",
+      "血氧饱和度正常肺泡微循环",
+      "健康肺泡解剖基线剪纸"
+    ],
+    "pair_group_id": "alveolus_dry_vs_hape_pink_froth_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    49,
+    40,
+    811,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      49,
+      40,
+      811,
+      820
+    ],
+    "transparent_ratio": 0.3274,
+    "opaque_ratio": 0.668,
+    "translucent_ratio": 0.0042,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 3,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N30-B 专科立体剪纸（替换原代用 airway_wide（主支气管圆环无法展示肺泡囊腔与毛细血管网在高原缺氧下的液体渗出机制）），用于 00_botulism_mushroom_heatstroke_hape_red_flags, 04_altitude_sickness_ascent_acetazolamide_vs_myth。",
+  "asset": {
+    "asset_id": "pulmonary_alveolus_dry_oxygen_exchange_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      49,
+      40,
+      811,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "85973c4d77fe93fd5c1fd5f71cba29838adc05d6624ed852cb833957bf9be6fa",
+      "bytes": 665532
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "25c091326016f1fe302863d95796dc38eaa9759bf749504d93be09834b2215f0",
+      "bytes": 87425
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f94d4ce45b2ab27d55f8ca539384722cbad83c9615bddf8218c14e0036130946",
+      "bytes": 1779
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "bda4d2e3bbbb9f8fd53d52cb42c64f0f5f52a7ffd3beb6b4a302d82942a92cac",
+      "bytes": 761
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pulmonary_alveolus_dry_oxygen_exchange_papercut_v1@00144884a625e6f736b3",
+    "source_record_sha256": "0a661f1d38b9705887d2a86d71b7488ee6ad49c6b4bf38443654751182ad1628",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "73c55cfafd713c0e3e12ae9547a9bcd3d9c97b82a078d96efc487adbc6568298",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "df79f8f514cecc84e78c"
+}

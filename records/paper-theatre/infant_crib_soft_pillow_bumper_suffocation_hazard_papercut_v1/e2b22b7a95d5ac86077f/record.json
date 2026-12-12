@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "infant_crib_soft_pillow_bumper_suffocation_hazard_papercut_v1",
+  "title": "高危窒息婴儿床警示：软陷定型枕屈颈压气道、厚软防撞床围、松散厚被与毛绒玩偶蒙面病理对照立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "pediatrics",
+    "respiratory_allergy"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "高危窒息婴儿床警示：软陷定型枕屈颈压气道、厚软防撞床围、松散厚被与毛绒玩偶蒙面病理对照立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "定型枕厚床围松散棉被窒息高危床",
+      "婴儿床软枕头毛绒玩具蒙面隐患",
+      "SIDS婴儿猝死综合征高危睡眠环境",
+      "软床垫趴睡屈颈堵气道警示图",
+      "错误布置婴儿床窒息风险对照",
+      "禁用防撞床围与定型枕警示"
+    ],
+    "pair_group_id": "infant_safe_crib_vs_pillow_hazard_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    118,
+    40,
+    742,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      118,
+      40,
+      742,
+      820
+    ],
+    "transparent_ratio": 0.4765,
+    "opaque_ratio": 0.5196,
+    "translucent_ratio": 0.0036,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N29-B 专科立体剪纸（替换原代用 airway_narrow + folder（支气管痉挛与文件夹错代婴儿床定型枕、软床围与松散厚被窒息隐患）），用于 02_infant_safe_sleep_abc_no_pillow_bumper_sids, 03_spit_up_burping_vs_cmpa_avoid_blind_diet_ban。",
+  "asset": {
+    "asset_id": "infant_crib_soft_pillow_bumper_suffocation_hazard_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      118,
+      40,
+      742,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "52a16b8c9694611a4d1c3e614f3546d874b1b50fec4ecfb9044cc5ef5f5b191d",
+      "bytes": 486890
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e2e7372f61ba01847ad3a3ecb40cacac548af60dc3b286dd4b94ff5b4f3261a9",
+      "bytes": 81977
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ee957f31cbfa6c2de6f14f4782fcb170fe53e3e16541a04eb2096b0fdcbffbe5",
+      "bytes": 1493
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "38569294fcfa17bec5cfc865b7cfd073180f73addd45107e34ef142d9d4b12bd",
+      "bytes": 788
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:infant_crib_soft_pillow_bumper_suffocation_hazard_papercut_v1@f4453b8484538417b518",
+    "source_record_sha256": "3f44f4e0a128a428792b0d6586823a3b7d03f67d55741b7c1a6443aba58f76cd",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2a1c25007fdc6a30b050d09ebd32a84d5f3431b753cb0ff8c1bc6a3cb02e9bdd",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e2b22b7a95d5ac86077f"
+}
