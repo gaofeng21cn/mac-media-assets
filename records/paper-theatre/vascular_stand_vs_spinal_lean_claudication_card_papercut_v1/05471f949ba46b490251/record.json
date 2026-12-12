@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "vascular_stand_vs_spinal_lean_claudication_card_papercut_v1",
+  "title": "血管性间歇性跛行原地站定即缓对比腰椎管狭窄必须弯腰前倾或坐下才减压双窗鉴别卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "cardiovascular",
+    "ortho_rheum"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "血管性间歇性跛行原地站定即缓对比腰椎管狭窄必须弯腰前倾或坐下才减压双窗鉴别卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "血管性与神经性间歇性跛行鉴别卡",
+      "原地站定缓对比弯腰坐下缓",
+      "下肢动脉缺血对比腰椎管狭窄",
+      "走几百米腿肚酸痛两病因对照",
+      "推购物车弯腰减压椎管示意",
+      "跛行分科挂号对照板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    571
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      583
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      571
+    ],
+    "transparent_ratio": 0.0672,
+    "opaque_ratio": 0.9328,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N28-A 专科立体剪纸（替换原代用 ortho_bp_card（平卧转站立测体位性低血压卡错代血管性站立缓解与腰椎管狭窄弯腰缓解鉴别）），用于 01_vascular_vs_neurogenic_claudication, 02_abi_screening_statin_and_walk_training。",
+  "asset": {
+    "asset_id": "vascular_stand_vs_spinal_lean_claudication_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      571
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0c7944bab9f461ec63bce463652a8954daa7f42d4cb5915237141d5f1d7a3455",
+      "bytes": 520280
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6f7059be800c6dbc475755aaac509450e7bb8d14189d8d8e4b62e60625868db1",
+      "bytes": 75263
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ea3d3e7b25c131a1eb2d22f34482bc85d3163935c6754d7faa3cf97044408e4e",
+      "bytes": 1434
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "28291359935f8bc4967b1513259bd21c30cef1dae212af54e7642f00326e1c5a",
+      "bytes": 762
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:vascular_stand_vs_spinal_lean_claudication_card_papercut_v1@cab398580a183f966872",
+    "source_record_sha256": "bb227305d5256e6c97e867aca458301088c0a799fa8ad96214600e5bd668aeb3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "83e4331cb0b1226dd8e3bce1d6ea70492b754e1354b80a928d2473beee75f851",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 583,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "05471f949ba46b490251"
+}

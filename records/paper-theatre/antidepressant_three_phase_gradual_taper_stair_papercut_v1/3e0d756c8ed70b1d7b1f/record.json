@@ -1,0 +1,140 @@
+{
+  "schema": "animation_element/v1",
+  "id": "antidepressant_three_phase_gradual_taper_stair_papercut_v1",
+  "title": "抗抑郁急性巩固维持足疗程与末端缓坡小步阶梯减药对比一夜断崖骤停电击感双轨卡立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "neuro_sleep_mental"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "抗抑郁急性巩固维持足疗程与末端缓坡小步阶梯减药对比一夜断崖骤停电击感双轨卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "抗抑郁药缓坡阶梯减药卡",
+      "急性期巩固期维持期三阶段路线板",
+      "严禁骤停防撤药脑内电击感图",
+      "越近末尾减药越慢阶梯图",
+      "精神科遵医嘱平稳着陆减量板",
+      "抗抑郁防复发疗程阶梯"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    509
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      521
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      509
+    ],
+    "transparent_ratio": 0.2197,
+    "opaque_ratio": 0.772,
+    "translucent_ratio": 0.0082,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N28-B 专科立体剪纸（替换原代用 single_capsule + sleep_clock（普通单粒胶囊与闹钟代用三期足疗程与末端缓坡阶梯减量防电击感）），用于 00_crisis_12356_serotonin_syndrome_and_brain_zaps, 02_ssri_onset_window_and_non_addictive_truth, 03_full_course_phases_and_gradual_tapering。",
+  "asset": {
+    "asset_id": "antidepressant_three_phase_gradual_taper_stair_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      509
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5a670b5897f811dacd9598e3c9f9bb7ce1a6fe2a4697b9a71a8481ab9ef91cc3",
+      "bytes": 392116
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c191539267e250f8fc66e6864ed320ed027e8ab21f31e221f6ad190251ba0e8c",
+      "bytes": 57472
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7c09accb24391a41273ffd52629aea84e62d22da05ca349fe1d7c50b7083f245",
+      "bytes": 1416
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:antidepressant_three_phase_gradual_taper_stair_papercut_v1@04fa44c2bd35f060ec6d",
+    "source_record_sha256": "3bfe0c610bebcebe083faf5c1cc96af7d2bda3e82ab533c6c14cd05c56f1a948",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "03e66b6034096cd02c6e10d0e857a8f3ad90806f41969d6b96232f79128fe7d7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 521,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3e0d756c8ed70b1d7b1f"
+}

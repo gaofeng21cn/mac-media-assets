@@ -1,0 +1,142 @@
+{
+  "schema": "animation_element/v1",
+  "id": "antithrombotic_half_interval_dose_dial_papercut_v1",
+  "title": "抗凝药漏服补救黄金半程分界表盘：前半程绿区单粒可补、过半红区跳过严禁吞双份立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "cardiovascular",
+    "primary_nutrition"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "抗凝药漏服补救黄金半程分界表盘：前半程绿区单粒可补、过半红区跳过严禁吞双份立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "抗凝药漏服半程分界转盘",
+      "12小时6小时漏服补救表盘",
+      "漏吃抗栓药严禁吞双份卡",
+      "给药间隔过半跳过示意盘",
+      "慢病服药半程时间尺",
+      "漏服补服分界钟"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    763,
+    844
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      775,
+      856
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      763,
+      844
+    ],
+    "transparent_ratio": 0.3064,
+    "opaque_ratio": 0.6885,
+    "translucent_ratio": 0.0046,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N27-A 专科立体剪纸（替换原代用 sleep_clock + platelet_star（普通作息小闹钟与血小板代用抗凝漏服半程补救与禁服双倍剂量）），用于 04_missed_dose_rule_and_minor_bruising。",
+  "asset": {
+    "asset_id": "antithrombotic_half_interval_dose_dial_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      763,
+      844
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "785cdeb19346dc7b0faac8c5ff8d09c8fedc4ea4478f52ca69da480443490534",
+      "bytes": 604680
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9e34e36ee01ff9331f224038206bedba2090afa50fe9e6ea5026259fce9d9d1b",
+      "bytes": 76447
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "2a22f94e03d26e1308b6cddd16524ceb1b52539b42b11a493b574619f2976795",
+      "bytes": 1417
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:antithrombotic_half_interval_dose_dial_papercut_v1@ebc605b083a81d3af9cb",
+    "source_record_sha256": "ca6dded6b1cbbfff0f2c660403e25f8774e3ffb94c437deb16ae3a5c8900cd1a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "eeecc1eb22b49a2a81048895378a483760bdf06db8d75a2e2cd8d0292bf364b0",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 775,
+        "height": 856,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "62b2c3db1f5fe6895cd2"
+}

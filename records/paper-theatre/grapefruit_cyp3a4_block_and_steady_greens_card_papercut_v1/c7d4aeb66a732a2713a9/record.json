@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "grapefruit_cyp3a4_block_and_steady_greens_card_papercut_v1",
+  "title": "新型抗凝药遇西柚阻断代谢齿轮蓄积警示对比华法林配每日定量绿叶菜稳态双窗机制微件立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism",
+    "cardiovascular",
+    "hematology",
+    "primary_nutrition"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "新型抗凝药遇西柚阻断代谢齿轮蓄积警示对比华法林配每日定量绿叶菜稳态双窗机制微件立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "hematology",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "西柚抗凝药代谢冲突与绿叶菜稳态",
+      "利伐沙班禁西柚机制卡",
+      "华法林维生素K绿叶菜定量板",
+      "抗凝药食物药物相互作用微件",
+      "西柚阻断肝脏代谢酶示意",
+      "抗栓饮食避雷对照卡"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    508
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      520
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      508
+    ],
+    "transparent_ratio": 0.2509,
+    "opaque_ratio": 0.7421,
+    "translucent_ratio": 0.0063,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1223,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N27-A 专科立体剪纸（替换原代用 blister_sheet + single_capsule（普通泡罩药板代用西柚阻断CYP3A4代谢与华法林绿叶菜稳态）），用于 05_nsaid_grapefruit_warfarin_interactions。",
+  "asset": {
+    "asset_id": "grapefruit_cyp3a4_block_and_steady_greens_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      508
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e23da5652376f3039ee7eddfa73608445ee860eac4a7649ba988611dc19914ed",
+      "bytes": 440252
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ff94b48f4374123969565a011323639b7a80e5bc19ae973cdc61dd985fbc1bae",
+      "bytes": 74706
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a2a780811d71527987bb37b601a25fbc13b8863326181ce52e5f8ab36bfbd58d",
+      "bytes": 1412
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "54cdb4cf29099ed8fe0e810d8ced9a000ce794af6805e05b3e0e909c80c43446",
+      "bytes": 715
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:grapefruit_cyp3a4_block_and_steady_greens_card_papercut_v1@05d47283e889693596a5",
+    "source_record_sha256": "5d1e3b51ad472e8fa8dc8a6e8fcfc266a71723bb89598b91f227c9cbad6bb665",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d775ac2373d90f23c46ed6214ac8df0c6cf208392e5c532ec1f0a6a136ba9d6c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 520,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c7d4aeb66a732a2713a9"
+}

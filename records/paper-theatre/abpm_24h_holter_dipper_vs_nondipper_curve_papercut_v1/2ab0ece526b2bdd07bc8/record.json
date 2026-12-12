@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "abpm_24h_holter_dipper_vs_nondipper_curve_papercut_v1",
+  "title": "随身24小时动态血压记录盒与昼高夜低健康杓型绿线对比夜间反升非杓型红线双曲线板立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "随身24小时动态血压记录盒与昼高夜低健康杓型绿线对比夜间反升非杓型红线双曲线板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "24小时动态血压监测仪",
+      "杓型与非杓型昼夜血压曲线",
+      "夜间隐匿性高血压动态盒",
+      "白大衣高血压动态测压板",
+      "昼夜血压节律双曲线图",
+      "随身动态血压盒"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    681
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      693
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      681
+    ],
+    "transparent_ratio": 0.0608,
+    "opaque_ratio": 0.9392,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N27-B 专科立体剪纸（替换原代用 artery_normal / artery_plaque + ortho_bp_card（通用血管与卧立位卡代用24小时动态血压盒及昼夜杓型/非杓型曲线）），用于 01_white_coat_masked_and_24h_abpm, 04_morning_vs_bedtime_dosing_trials。",
+  "asset": {
+    "asset_id": "abpm_24h_holter_dipper_vs_nondipper_curve_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      681
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c2a0f1e21cd9c0974e933683f9f250d8de2539e0bd5f945f9ba61fc62e194618",
+      "bytes": 654286
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2dc9acb0daa51eba4bf79fa36685ab1ab68214c5ee33ff02f4ef3f6e5f6557de",
+      "bytes": 82275
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b8ffb36df0180e52c7b5f29760c0f8af53be3c236df68dd79d4102abacca57ad",
+      "bytes": 1442
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f969fce55a94ed4d9e2074f82209c00543a089ab09547937aeae20392982229b",
+      "bytes": 767
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:abpm_24h_holter_dipper_vs_nondipper_curve_papercut_v1@09a8e39311ed37724d69",
+    "source_record_sha256": "2d5f64cdbb2e20d8d379c1419173134e428d023154975fef45447dd0c3a0c507",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "006c284fc70d4d8869e7ff09132226a2e7d6268f15ac2a62aaf1af81f57727e4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 693,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2ab0ece526b2bdd07bc8"
+}

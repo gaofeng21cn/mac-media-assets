@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "synaptic_cleft_monoamine_depletion_dim_receptor_papercut_v1",
+  "title": "长期高压过载致突触间隙单胺递质稀疏耗竭伴突触后受体暗淡失调抑郁病理剖面立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "neuro_sleep_mental"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "长期高压过载致突触间隙单胺递质稀疏耗竭伴突触后受体暗淡失调抑郁病理剖面立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "突触间隙单胺递质亏空耗竭",
+      "5-羟色胺递质不足低信号剖面",
+      "抑郁与躯体化突触失衡病理",
+      "大脑过载亏电递质枯竭图",
+      "突触后受体失敏暗淡对照",
+      "神经递质耗竭病理剪纸"
+    ],
+    "pair_group_id": "synaptic_cleft_neurotransmitter_reuptake_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    175,
+    40,
+    685,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      175,
+      40,
+      685,
+      820
+    ],
+    "transparent_ratio": 0.5102,
+    "opaque_ratio": 0.486,
+    "translucent_ratio": 0.0035,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 376,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N28-B 专科立体剪纸（替换原代用 brain_stroke + stomach_duodenum_intact（脑血管血栓卒中与胃壁错代抑郁突触递质耗竭与心理危机）），用于 00_crisis_12356_serotonin_syndrome_and_brain_zaps, 01_somatization_real_pain_normal_tests, 02_ssri_onset_window_and_non_addictive_truth, 03_full_course_phases_and_gradual_tapering。",
+  "asset": {
+    "asset_id": "synaptic_cleft_monoamine_depletion_dim_receptor_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      175,
+      40,
+      685,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e0b9a4b07b8dfaa24749f1382d8525265e110334c50f232e735ec8b5071e0f73",
+      "bytes": 458838
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "69b61f726994423b8bdf84070cf5d3e68dfaa51ee8a4908d0f48b95ddc6b6832",
+      "bytes": 73824
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "de80cc4bf0976d847187acf2e67af9919d55dd36b27f7b418c4e6eaf396d7540",
+      "bytes": 1470
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "1a1d7ad84185016228fb72a69df7e6fa7e098402a8081576652092a169a34a7e",
+      "bytes": 849
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:synaptic_cleft_monoamine_depletion_dim_receptor_papercut_v1@dc8c3640ddc0c64bb469",
+    "source_record_sha256": "e2a0d3123828a621e4c62bee214983d0e5a681a409992b6c3b7a24f4423b8553",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "01e7d459f611e34bd9a08db3360b662322391538d47e6bdaa0a8ea2e1340cc14",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ada5b1554a331976a317"
+}

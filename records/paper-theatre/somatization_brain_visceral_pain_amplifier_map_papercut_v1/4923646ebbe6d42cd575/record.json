@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "somatization_brain_visceral_pain_amplifier_map_papercut_v1",
+  "title": "抑郁焦虑躯体化全身分诊图：中枢下行痛觉消音闸失灵将普通内脏信号放大为胸闷胃胀背痛立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps",
+    "neuro_sleep_mental",
+    "gi_hepatobiliary",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "抑郁焦虑躯体化全身分诊图：中枢下行痛觉消音闸失灵将普通内脏信号放大为胸闷胃胀背痛立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "gi_hepatobiliary",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "躯体化疼痛放大器全身分诊图",
+      "查遍心电胃镜正常顽固胸闷胃痛图",
+      "中枢痛觉消音闸失灵投射图",
+      "抑郁焦虑躯体症状体表地图",
+      "真实痛感非装病心身分诊卡",
+      "脑肠心背躯体化联动图"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    565,
+    844
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      577,
+      856
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      565,
+      844
+    ],
+    "transparent_ratio": 0.2509,
+    "opaque_ratio": 0.7428,
+    "translucent_ratio": 0.0058,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1306,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N28-B 专科立体剪纸（替换原代用 bp_cuff + stomach_duodenum_intact（单只血压袖带与胃壁代用查遍全身正常的躯体化中枢痛觉放大分诊图）），用于 00_crisis_12356_serotonin_syndrome_and_brain_zaps, 01_somatization_real_pain_normal_tests。",
+  "asset": {
+    "asset_id": "somatization_brain_visceral_pain_amplifier_map_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      565,
+      844
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3cf9f2a17556d752955f7ecccb40788659f21139a15e2f9e24c677906e6fde35",
+      "bytes": 521372
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "429403f04ab94441d95f5adb9b3dd638c63f8c0b7fbb0c46840e1754c81e0de4",
+      "bytes": 72730
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7d41a5912a85f6d9afe1ac3f63bb18d1965475ccb566d38f5c1a6267541b9af9",
+      "bytes": 1466
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f3503ac8a53913a0847d1ad47f2a35234a08fc32135d422b11472c1463c5e182",
+      "bytes": 784
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:somatization_brain_visceral_pain_amplifier_map_papercut_v1@bc70d3a7bf2be3038b80",
+    "source_record_sha256": "960f24a9d0ad4424ee96f09b1006c24b5c17179c3fc31e5aefe095532a27dcae",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2ce3a0e5db9e6246d7c623945a90a6cf403e0e79a8258d2404cfa8a8602fd76b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 577,
+        "height": 856,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4923646ebbe6d42cd575"
+}

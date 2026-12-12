@@ -1,0 +1,156 @@
+{
+  "schema": "animation_element/v1",
+  "id": "kidney_adrenal_cortex_normal_baseline_papercut_v1",
+  "title": "健康肾脏纵剖与上方平整金黄三角肾上腺皮质及通畅肾动脉稳态基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "cardiovascular",
+    "endocrine_metabolic",
+    "renal_urology"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "健康肾脏纵剖与上方平整金黄三角肾上腺皮质及通畅肾动脉稳态基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "cardiovascular",
+      "endocrine_metabolic",
+      "renal_urology"
+    ],
+    "aliases": [
+      "健康肾脏与正常肾上腺",
+      "平稳肾上腺皮质与通畅肾动脉",
+      "正常醛固酮水盐平衡基线",
+      "肾上腺与肾血管纵剖基线",
+      "继发性高血压排查阴性对照",
+      "正常肾上腺解剖图"
+    ],
+    "pair_group_id": "kidney_adrenal_aldosteronism_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    195,
+    40,
+    665,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      195,
+      40,
+      665,
+      820
+    ],
+    "transparent_ratio": 0.5693,
+    "opaque_ratio": 0.4272,
+    "translucent_ratio": 0.0032,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 596,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N27-B 专科立体剪纸（替换原代用 carotid_artery_normal（颈部颈动脉分叉错代肾脏上方的肾上腺与肾动脉）），用于 02_resistant_htn_primary_aldosteronism_clues, 03_hidden_bp_raising_drugs_and_foods。",
+  "asset": {
+    "asset_id": "kidney_adrenal_cortex_normal_baseline_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      195,
+      40,
+      665,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "29bf718854733d865685fa7b7ce871b407cf7739917fceb74f1967ca608131f3",
+      "bytes": 468200
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "31660e9e9864b8d2f24fc55ce182b794738ad118fbb6dd7bf39ae9ea97451ac1",
+      "bytes": 67959
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f31018dc8f9a0890483e1209f948758f00fda3b5115e42bceb05bb1c3a6ede7e",
+      "bytes": 1710
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4adcba988ff7dbc5097dc5f912eba8d78877b4da8130369d7dfdb5fbcaa3cd24",
+      "bytes": 708
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:kidney_adrenal_cortex_normal_baseline_papercut_v1@764e48986b8353707ee8",
+    "source_record_sha256": "3ed7103fca3ba2763d53710899d9114d3ebc4dd6d6a38347acd371021cde1619",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "79e7a6444583c20f2f347e9bb485b7ee1788d6dd791de35ff8f39b080d29a097",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "01894a7e0317cfa32a55"
+}

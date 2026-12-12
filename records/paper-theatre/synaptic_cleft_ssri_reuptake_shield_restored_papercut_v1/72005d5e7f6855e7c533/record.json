@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "synaptic_cleft_ssri_reuptake_shield_restored_papercut_v1",
+  "title": "神经元突触间隙SSRI温和封堵回收泵致单胺递质重新充盈并点亮突触后受体稳态基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "neuro_sleep_mental"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "神经元突触间隙SSRI温和封堵回收泵致单胺递质重新充盈并点亮突触后受体稳态基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "突触间隙递质充盈与SSRI稳态",
+      "5-羟色胺再摄取阻滞充盈基线",
+      "神经递质与突触后受体正常传导",
+      "抗抑郁药修复突触信号剖面",
+      "单胺递质充足健康突触",
+      "神经元突触传导基线图"
+    ],
+    "pair_group_id": "synaptic_cleft_neurotransmitter_reuptake_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    175,
+    40,
+    685,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      175,
+      40,
+      685,
+      820
+    ],
+    "transparent_ratio": 0.5102,
+    "opaque_ratio": 0.486,
+    "translucent_ratio": 0.0035,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 381,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N28-B 专科立体剪纸（替换原代用 brain_normal（宏观大脑外观无法呈现5-羟色胺突触间隙递质重塑与回收泵机制）），用于 00_crisis_12356_serotonin_syndrome_and_brain_zaps, 01_somatization_real_pain_normal_tests, 02_ssri_onset_window_and_non_addictive_truth, 03_full_course_phases_and_gradual_tapering。",
+  "asset": {
+    "asset_id": "synaptic_cleft_ssri_reuptake_shield_restored_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      175,
+      40,
+      685,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "311c551b397d5c67832818838a2ddabfb770ca165a43522f5e62ad2e70539402",
+      "bytes": 493916
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5b3cac8daaf3a845201dfc92a5067cb2b7054cf1e4debced6c40a211edc08867",
+      "bytes": 78219
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "278106f12b0a1198d556cbb5e7e76a2ba7669f9ced83f91d484f418c0f6dc8ae",
+      "bytes": 1847
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d870427a43c31b8bccc4bf87899c5341d03d56ec31ea44ac88d614f3178c3110",
+      "bytes": 835
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:synaptic_cleft_ssri_reuptake_shield_restored_papercut_v1@8be8fd46a63836aec2a8",
+    "source_record_sha256": "6416e0cc012cfe55ed711d578fbabb53fac967947c98e1f2ad67ad50bc574a98",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "429eaa3cc11ffb3e43112c6ea93970913fc72347c6f9d7809d7fb09679e35d07",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "72005d5e7f6855e7c533"
+}

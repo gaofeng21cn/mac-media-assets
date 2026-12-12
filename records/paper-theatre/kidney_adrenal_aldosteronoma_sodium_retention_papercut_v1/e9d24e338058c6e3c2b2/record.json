@@ -1,0 +1,156 @@
+{
+  "schema": "animation_element/v1",
+  "id": "kidney_adrenal_aldosteronoma_sodium_retention_papercut_v1",
+  "title": "肾上腺皮质金黄醛固酮腺瘤结节隆起伴水钠潴留充盈与肾小动脉高压收缩病理立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "cardiovascular",
+    "endocrine_metabolic",
+    "renal_urology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "肾上腺皮质金黄醛固酮腺瘤结节隆起伴水钠潴留充盈与肾小动脉高压收缩病理立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "endocrine_metabolic",
+      "renal_urology"
+    ],
+    "aliases": [
+      "原发性醛固酮增多症腺瘤",
+      "肾上腺醛固酮瘤结节",
+      "难治性高血压头号幕后元凶",
+      "肾上腺结节锁水保钠排钾",
+      "继发性高血压肾上腺病变",
+      "原醛症肾上腺剖面"
+    ],
+    "pair_group_id": "kidney_adrenal_aldosteronism_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    195,
+    40,
+    665,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      195,
+      40,
+      665,
+      820
+    ],
+    "transparent_ratio": 0.5693,
+    "opaque_ratio": 0.4272,
+    "translucent_ratio": 0.0032,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 596,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N27-B 专科立体剪纸（替换原代用 carotid_artery_vulnerable_plaque（颈动脉易损斑块错代原发性醛固酮增多症肾上腺腺瘤）），用于 02_resistant_htn_primary_aldosteronism_clues, 03_hidden_bp_raising_drugs_and_foods。",
+  "asset": {
+    "asset_id": "kidney_adrenal_aldosteronoma_sodium_retention_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      195,
+      40,
+      665,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "bd177d7e2ee923c12e9eca529eaa944113d6575f10e7499871d933ff75636c01",
+      "bytes": 452250
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0087276471fcf3727514762692ac00db89d78d116620274e6fcd0f087a6b1b2e",
+      "bytes": 70783
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b6a644518be8caf96d6e7b17aa94386f6e8f9dd54dd0557f1014ed8ba441ff7d",
+      "bytes": 1417
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2edebc04fdf5260424a6fedb4f253730abc22f9ec9eaf128a33fc74eccd9b742",
+      "bytes": 737
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:kidney_adrenal_aldosteronoma_sodium_retention_papercut_v1@9843c792f0ac63cdba7f",
+    "source_record_sha256": "38b0f8178e5eb4a2ad04fbd7cefd8665dcb9e184653468d8c497b8251ed2d0af",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "94639680ba5233bf718ebc5394018876bdd242696086c9b8da0d8e75d0873944",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e9d24e338058c6e3c2b2"
+}

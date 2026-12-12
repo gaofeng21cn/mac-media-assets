@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "unipolar_valley_vs_bipolar_hypomania_peak_wave_papercut_v1",
+  "title": "单向抑郁低谷波形对比双相障碍轻躁狂高耸波峰及童年跨场景注意力发育轨双窗鉴别板立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "neuro_sleep_mental"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "单向抑郁低谷波形对比双相障碍轻躁狂高耸波峰及童年跨场景注意力发育轨双窗鉴别板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "单向抑郁与双相轻躁狂波形对照板",
+      "双相障碍轻躁狂波峰筛查图",
+      "防单用抗抑郁药转躁心境波形卡",
+      "情绪低谷与亢奋波峰鉴别图",
+      "精神专病病史纵向曲线板",
+      "单双相与心境轨鉴别剪纸"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    696
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      708
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      696
+    ],
+    "transparent_ratio": 0.0601,
+    "opaque_ratio": 0.9399,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N28-B 专科立体剪纸（替换原代用 pill_box + brown_bag（普通分装药盒与棕纸袋代用单向抑郁低谷对比双相轻躁狂波峰纵向病程图）），用于 04_unipolar_vs_bipolar_hypomania_screening, 05_adult_adhd_vs_stress_sleep_burnout。",
+  "asset": {
+    "asset_id": "unipolar_valley_vs_bipolar_hypomania_peak_wave_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      696
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "cbf01230573e7cbb723da752b97d6a5d1bac23c4619bf1010812b0029ebaafac",
+      "bytes": 636840
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5b9ba3bbb052282238dc54186ffa7828d6f692c5e6c596589d8e2a3e8f9d9f7a",
+      "bytes": 71116
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0379c13a65b282b1518018987ce0d5a41d50b1d0c9e29f5248faca0f7076cec6",
+      "bytes": 1485
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "8e5df57296db8bace79588df2aae59d788096ac8332b43e1b6b05bbe0e2fcf4b",
+      "bytes": 763
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:unipolar_valley_vs_bipolar_hypomania_peak_wave_papercut_v1@c2ec91131283af712bef",
+    "source_record_sha256": "db21026d221da19b22d13e237615caa33e4feaaf9c1b148948ff4bd1642dd648",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5506ca5256d7cc74e94934cfd5c2f086c4544f9ae9d6b52d79865ef8bae59072",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 708,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4383e70ac5010658d020"
+}

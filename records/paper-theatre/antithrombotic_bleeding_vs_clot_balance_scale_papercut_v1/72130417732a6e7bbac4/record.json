@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "antithrombotic_bleeding_vs_clot_balance_scale_papercut_v1",
+  "title": "抗栓治疗与围术期拔牙内镜评估：手术渗血水滴风险对比心脑支架血栓风险双盘黄铜天平立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "communication",
+    "cardiovascular",
+    "hematology"
+  ],
+  "discovery": {
+    "category": "communication",
+    "display_title": "抗栓治疗与围术期拔牙内镜评估：手术渗血水滴风险对比心脑支架血栓风险双盘黄铜天平立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "hematology"
+    ],
+    "aliases": [
+      "出血与血栓风险双盘天平",
+      "围术期停不停抗凝药天平",
+      "阿司匹林获益与出血平衡秤",
+      "拔牙胃镜前抗栓评估天平",
+      "防血栓与防大出血权衡卡",
+      "抗凝桥接风险天平"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    827
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      839
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      827
+    ],
+    "transparent_ratio": 0.6148,
+    "opaque_ratio": 0.3698,
+    "translucent_ratio": 0.0139,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N27-A 专科立体剪纸（替换原代用 thrombus_clot + stomach_duodenum_intact（单侧血栓或胃壁无法直观呈现围术期出血与血栓双端权衡天平）），用于 00_bleeding_emergency_red_flags, 02_aspirin_primary_vs_secondary_prevention, 03_perioperative_dental_endoscopy_bridging。",
+  "asset": {
+    "asset_id": "antithrombotic_bleeding_vs_clot_balance_scale_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      827
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "18996057a35b74f666a0ca326b789c50b73bce7c1f2880afc255075faeaf424f",
+      "bytes": 471012
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "703a4d0014704fa8c94dc6d5ef8e2350183cc7b1290106e1647da5ebfc126942",
+      "bytes": 82435
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0d4f870b6fc0cc4f74fb07c5aade8ad8c4a848806138b1ffa7e5610eef644265",
+      "bytes": 1378
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "04322f61bd44707170a10dbb4650bc1aa73f0a4d64503e0076d2c366759cdd01",
+      "bytes": 808
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:antithrombotic_bleeding_vs_clot_balance_scale_papercut_v1@5813a209c66e0644d34f",
+    "source_record_sha256": "6e9c44fb57260995a5e7044f9bdb0f9d4ae72cc26d2b2521e21a549da83ef558",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "448161d2408d43db9a4bbe362595adc30ed22e9b4df6d7d597dbab3d51d7eeb8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 839,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "72130417732a6e7bbac4"
+}

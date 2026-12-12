@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "upright_arr_aldosterone_renin_blood_tubes_card_papercut_v1",
+  "title": "清晨立位醛固酮与肾素比值（ARR）双采血管架配低干扰换药平稳护航筛查板立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "cardiovascular",
+    "endocrine_metabolic"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "清晨立位醛固酮与肾素比值（ARR）双采血管架配低干扰换药平稳护航筛查板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "立位ARR醛固酮肾素双采血管",
+      "原醛症ARR抽血筛查卡",
+      "查ARR低干扰降压药过渡板",
+      "清晨立位抽血查继发高血压",
+      "醛固酮肾素比值化验管",
+      "高血压专病ARR采血套组"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    740
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      752
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      740
+    ],
+    "transparent_ratio": 0.3046,
+    "opaque_ratio": 0.6882,
+    "translucent_ratio": 0.0065,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1321,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N27-B 专科立体剪纸（替换原代用 ortho_bp_card + sleep_clock（卧立位低血压卡与小闹钟代用立位ARR双管抽血与安全换药洗脱）），用于 02_resistant_htn_primary_aldosteronism_clues, 05_arr_prep_722_home_bp_clinic_kit。",
+  "asset": {
+    "asset_id": "upright_arr_aldosterone_renin_blood_tubes_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      740
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "cff4c2b4e2bfd2dc56da7cfc33bbd61037f94cb0bad2fcf37ab02ed74624ab18",
+      "bytes": 542518
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8e7573dd67b1d1a52348e3b129e4bede9bdaaf346dbed4c0a18d4ede6f23b386",
+      "bytes": 75959
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "984b461c7c0970c9da4a093d468886b07df83ecc7c45a3d59b8c3258856db05c",
+      "bytes": 1366
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e12afd3442e72af9a916e66308a96f3f7bc85fffd93a04b3a7811bbc42412955",
+      "bytes": 739
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:upright_arr_aldosterone_renin_blood_tubes_card_papercut_v1@d1ae36cd6312b93cca27",
+    "source_record_sha256": "486a930c099fa78da07a2d814d8ec91914c95d358787cd5f21caba850ac8018e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8df7e551e8c0b5a1aa1ac66c9794cedccab2f967bc7c656ecf42b89141f74002",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 752,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b93cdeb579f5d0738e86"
+}

@@ -24,10 +24,10 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
     def test_pack_pair_and_chinese_system_queries(self):
         cov_doc = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))
         coverage = cov_doc['summary']
-        self.assertEqual(coverage['total_slots'], 244)
-        self.assertEqual(coverage['covered_slots'], 244)
+        self.assertEqual(coverage['total_slots'], 260)
+        self.assertEqual(coverage['covered_slots'], 260)
         self.assertEqual(coverage['pending_slots'], 0)
-        self.assertEqual(coverage['active_papercut_assets'], 310)
+        self.assertEqual(coverage['active_papercut_assets'], 330)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
 
@@ -65,6 +65,23 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         self.assertIn('tight_cast_compartment_pressure_ischemia_papercut_v1', {r['source_id'] for r in query(ROOT, text='骨筋膜室综合征', style='papercut_theatre')})
         self.assertIn('levonorgestrel_ius_t_frame_uterine_papercut_v1', {r['source_id'] for r in query(ROOT, text='曼月乐环', style='papercut_theatre')})
         self.assertIn('lactating_breast_stromal_edema_compressed_duct_papercut_v1', {r['source_id'] for r in query(ROOT, text='炎性涨奶', style='papercut_theatre')})
+
+        self.assertIn('arterial_high_flow_white_platelet_plug_papercut_v1', {r['source_id'] for r in query(ROOT, text='高流速动脉白血栓', style='papercut_theatre')})
+        self.assertIn('kidney_adrenal_aldosteronoma_sodium_retention_papercut_v1', {r['source_id'] for r in query(ROOT, text='原发性醛固酮增多症', style='papercut_theatre')})
+        self.assertIn('raynaud_triphasic_white_blue_red_hand_papercut_v1', {r['source_id'] for r in query(ROOT, text='雷诺现象', style='papercut_theatre')})
+        self.assertIn('somatization_brain_visceral_pain_amplifier_map_papercut_v1', {r['source_id'] for r in query(ROOT, text='躯体化疼痛放大器', style='papercut_theatre')})
+
+        for n27_n28_pg in (
+            'arterial_platelet_vs_venous_fibrin_thrombus_pair',
+            'kidney_adrenal_aldosteronism_pair',
+            'diabetic_ischemic_neuropathic_foot_pair',
+            'synaptic_cleft_neurotransmitter_reuptake_pair',
+        ):
+            pg_rows = query(ROOT, pair_group=n27_n28_pg)
+            self.assertEqual([r['discovery']['state_role'] for r in pg_rows], ['normal', 'pathology'])
+            for member in pg_rows:
+                rec = json.loads((ROOT / member['portable_record']).read_text(encoding='utf-8'))
+                self.assertEqual(rec['alpha_measurement']['image_size'], [860, 860])
 
         for n25_n26_pg in (
             'periodontal_calculus_alveolar_bone_pair',
@@ -176,7 +193,7 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         taxonomy = json.loads((ROOT / "collections/taxonomy.json").read_text(encoding="utf-8"))
         valid_categories = {c["id"] for c in taxonomy["categories"]}
         self.assertEqual(len(valid_categories), 17)
-        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 17)
+        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 18)
         self.assertCountEqual(
             [row['source_id'] for row in query(ROOT, category='triage_maps')],
             [
@@ -193,6 +210,8 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
                 'four_imaging_modalities_radiation_scale_papercut_v1',
                 'facial_danger_triangle_cavernous_vein_map_papercut_v1',
                 'facial_four_vascular_danger_zones_ophthalmic_map_papercut_v1',
+                'hypertensive_target_organ_vs_cliff_drop_triage_papercut_v1',
+                'somatization_brain_visceral_pain_amplifier_map_papercut_v1',
             ],
         )
         self.assertEqual(len(taxonomy["medical_systems"]), 14)

@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lower_limb_pedal_artery_intact_sensory_foot_papercut_v1",
+  "title": "下肢踝足矢状解剖：足背与胫后动脉红润充盈伴完整金黄保护性痛温觉神经健康足基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "cardiovascular",
+    "endocrine_metabolic"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "下肢踝足矢状解剖：足背与胫后动脉红润充盈伴完整金黄保护性痛温觉神经健康足基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "cardiovascular",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "足背与胫后动脉充盈健康足",
+      "下肢动脉通畅与痛温觉完整足",
+      "正常摸足背动脉与内踝胫后脉",
+      "红润温暖健康脚部血管神经图",
+      "糖尿病足预防健康基线足",
+      "下肢末梢供血正常对照"
+    ],
+    "pair_group_id": "diabetic_ischemic_neuropathic_foot_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    142,
+    820,
+    717
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      142,
+      820,
+      717
+    ],
+    "transparent_ratio": 0.5839,
+    "opaque_ratio": 0.412,
+    "translucent_ratio": 0.0039,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 12,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N28-A 专科立体剪纸（替换原代用 artery_normal（通用血管圆环横截面无法展示足背动脉、内踝胫后动脉及足底神经分布）），用于 00_acute_limb_ischemia_6p_and_burn_gangrene, 01_vascular_vs_neurogenic_claudication, 03_diabetic_foot_amputation_prevention_rules, 05_pedal_pulse_check_imaging_and_mdt_visit。",
+  "asset": {
+    "asset_id": "lower_limb_pedal_artery_intact_sensory_foot_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      142,
+      820,
+      717
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ee24d74f02b72a7e98d2ff5540f42f14420154e1f178720eabdcaa534f362099",
+      "bytes": 453300
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "dd1181047dc527f19889267f58c6d4bd1fdb96e06ab2ae3344bfb8ae6451fedb",
+      "bytes": 77315
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7e8ac9003831d8c0a061430b52bb331dd24cc5dbca336ce4a5729151d08cd748",
+      "bytes": 1782
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "fb0e1f26511ce0ce40e390ccd1a3d4bb625a61fb0eddab69a952b5226ac70a38",
+      "bytes": 845
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lower_limb_pedal_artery_intact_sensory_foot_papercut_v1@3af54a92964a14e01a9d",
+    "source_record_sha256": "e59c59d8a8404918113a08adeaf750c36cf6de841232e8ad981bd71ffc1ada2e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1a5db9aafce552b0a4155dcefc07b409305c2fb77edcf6c3e10f59dfda542a8f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4e96fc72906db0c94e0e"
+}

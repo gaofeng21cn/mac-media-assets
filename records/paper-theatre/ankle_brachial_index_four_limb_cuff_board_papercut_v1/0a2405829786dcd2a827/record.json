@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ankle_brachial_index_four_limb_cuff_board_papercut_v1",
+  "title": "平卧上臂肱动脉与脚踝双袖带多普勒同步测压踝肱指数（ABI）无创血管筛查板立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "cardiovascular",
+    "endocrine_metabolic"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "平卧上臂肱动脉与脚踝双袖带多普勒同步测压踝肱指数（ABI）无创血管筛查板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "踝肱指数ABI四肢袖带测压板",
+      "脚踝比上臂收缩压ABI筛查图",
+      "下肢外周动脉无创ABI检查",
+      "多普勒踝臂指数检测板",
+      "间歇性跛行ABI低于0.9筛查",
+      "四肢血压比值筛查卡"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    422,
+    844
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      434,
+      856
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      422,
+      844
+    ],
+    "transparent_ratio": 0.1739,
+    "opaque_ratio": 0.8181,
+    "translucent_ratio": 0.0073,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 65,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N28-A 专科立体剪纸（替换原代用 bp_cuff（单只家用上臂袖带无法体现脚踝与上臂同步测压计算ABI踝肱比值）），用于 02_abi_screening_statin_and_walk_training, 05_pedal_pulse_check_imaging_and_mdt_visit。",
+  "asset": {
+    "asset_id": "ankle_brachial_index_four_limb_cuff_board_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      422,
+      844
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9fbec8c1c4afd1a435711ad01eeeb537b94639526dc9cf44105f402910ea4f24",
+      "bytes": 400874
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "02ceed4b23cfb68d2ecd8c9428840efad765c9a18b77f32c0aa291850d11bd93",
+      "bytes": 59403
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ed1c69c8e3df124a05b2e4d49148d5e0b3e7987004525d610c09402c4c163ff0",
+      "bytes": 1357
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3e7d97c6afce33537eb82d6e11d061ce3545a5c3121565d881ee32cea7a2c6b0",
+      "bytes": 730
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ankle_brachial_index_four_limb_cuff_board_papercut_v1@7a0a024721c18876177d",
+    "source_record_sha256": "c270fbc82bf6b3b861663bccc7cc738af03d2cd0b322c6bf8cdea783e91f5a69",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6edc1413306646d35a7f6cfa3444169f7b5e1b2ea7e0b4a64413f496f52eb052",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 434,
+        "height": 856,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0a2405829786dcd2a827"
+}
