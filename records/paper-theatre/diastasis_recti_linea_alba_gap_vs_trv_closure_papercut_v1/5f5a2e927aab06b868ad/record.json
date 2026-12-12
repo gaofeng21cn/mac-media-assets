@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "diastasis_recti_linea_alba_gap_vs_trv_closure_papercut_v1",
+  "title": "产后腹白线撑宽腹直肌分离对比深层腹横肌天然束腰向内收拢闭合双窗对照板立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "obgyn_breast",
+    "ortho_rheum"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "产后腹白线撑宽腹直肌分离对比深层腹横肌天然束腰向内收拢闭合双窗对照板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "腹直肌分离与腹横肌合拢",
+      "产后腹白线撑宽对照图",
+      "深层腹横肌天然束腹带",
+      "产后肚子松腹肌拉链开",
+      "腹直肌分离康复示意卡",
+      "核心腹横肌向内收拢板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    632
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      644
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      632
+    ],
+    "transparent_ratio": 0.0634,
+    "opaque_ratio": 0.9366,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N26-B 专科立体剪纸（替换原代用 rehab_three_step_staircase + blood_rbc（通用阶梯板与红细胞代用产后腹直肌分离与深层腹横肌收拢）），用于 02_diastasis_recti_and_pelvic_floor_sequence, 03_c_section_scar_care_and_lochia_timeline, 05_partner_sleep_shift_and_42day_postpartum_kit。",
+  "asset": {
+    "asset_id": "diastasis_recti_linea_alba_gap_vs_trv_closure_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      632
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "aa11f9110cab32314d30d1edccc059213c519118329a0129eaecb77a21459559",
+      "bytes": 574178
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "455cc5f927bc5886fa9109bb3815c60451175e2deb415908ad8aeb565e4207b0",
+      "bytes": 83194
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ee48573b87b630e5ff442b1562ad05be51cf7f2b3babdd403000dfb6b4e840b8",
+      "bytes": 1470
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "86d0fc26d5fa19809f6624d321ce9a6c2539845479ef2be1b9447ad0c6eae430",
+      "bytes": 807
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:diastasis_recti_linea_alba_gap_vs_trv_closure_papercut_v1@5c21d225fe5641de268d",
+    "source_record_sha256": "d78752bb8ec870e2f5b184ba0cb0f9fa46dfebbec4537d850ee9a69c9826b880",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "159d3275d6961a0075fd6d1fc84f1c95858270653d3c1b7783c7cd78c2a1a5b8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 644,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5f5a2e927aab06b868ad"
+}

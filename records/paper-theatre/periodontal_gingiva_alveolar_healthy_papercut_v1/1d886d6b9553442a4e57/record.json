@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "periodontal_gingiva_alveolar_healthy_papercut_v1",
+  "title": "磨牙牙周粉红点彩牙龈紧贴牙颈与饱满高耸牙槽骨嵴健康基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "ent_eye_dental"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "磨牙牙周粉红点彩牙龈紧贴牙颈与饱满高耸牙槽骨嵴健康基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "健康牙周与牙槽骨",
+      "紧贴粉红牙龈基线",
+      "饱满牙槽骨地基",
+      "正常浅龈沟剖面",
+      "无牙石健康牙周",
+      "牙周健康对照图"
+    ],
+    "pair_group_id": "periodontal_calculus_alveolar_bone_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    119,
+    40,
+    740,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      119,
+      40,
+      740,
+      820
+    ],
+    "transparent_ratio": 0.4164,
+    "opaque_ratio": 0.5796,
+    "translucent_ratio": 0.0039,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 576,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N25-A 专科立体剪纸（替换原代用 tooth_healthy（牙冠龋齿配对基线缺乏龈沟与牙槽骨嵴层次突出）），用于 00_ludwig_angina_deep_neck_dental_infection_flags, 01_subgingival_calculus_bone_loss_scaling_myth, 05_floss_water_flosser_and_peri_implantitis_care。",
+  "asset": {
+    "asset_id": "periodontal_gingiva_alveolar_healthy_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      119,
+      40,
+      740,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fb41ef2d13b25b7d8e43a53596cd94ab8cdadb0c68f3b6880e5d8b495c072755",
+      "bytes": 625998
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ffbef1d3af09812ca216ad968aa8d9648ce2cde3c6ba218572bb59e793bd47f7",
+      "bytes": 84322
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b9e96066d6e7e2afd46f5115447ceab3e30868744d73c25d8416b89321ae4c04",
+      "bytes": 1714
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "dc25f250ff70a39a3d02c92a82c89f269ab30f1e0a0847173e3560e16b266670",
+      "bytes": 756
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:periodontal_gingiva_alveolar_healthy_papercut_v1@d45f781a006a5fa73398",
+    "source_record_sha256": "2fc3f180dcd084939cf5c922d3073f16fce34619c39419b8a8b04eeae6f149dc",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f9a021929cbbf4a72331f09637a3d49599588505d090e71f42c0edb3afb3a686",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1d886d6b9553442a4e57"
+}

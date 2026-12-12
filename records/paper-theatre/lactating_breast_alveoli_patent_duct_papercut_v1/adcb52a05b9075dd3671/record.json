@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lactating_breast_alveoli_patent_duct_papercut_v1",
+  "title": "哺乳期乳腺矢状剖面：泌乳腺泡串珠饱满与输乳管宽畅无间质水肿健康基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "obgyn_breast"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "哺乳期乳腺矢状剖面：泌乳腺泡串珠饱满与输乳管宽畅无间质水肿健康基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "哺乳乳腺畅通乳管",
+      "正常泌乳腺泡与导管",
+      "无水肿顺畅排乳基线",
+      "健康哺乳期乳房剖面",
+      "母乳通畅流出示意",
+      "泌乳导管通畅对照"
+    ],
+    "pair_group_id": "lactating_duct_edema_mastitis_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    134,
+    40,
+    725,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      134,
+      40,
+      725,
+      820
+    ],
+    "transparent_ratio": 0.5748,
+    "opaque_ratio": 0.4211,
+    "translucent_ratio": 0.0038,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 405,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N26-B 专科立体剪纸（替换原代用 breast_normal（非哺乳期结节筛查乳腺基线无法体现泌乳腺泡与乳汁流动）），用于 01_engorgement_cold_compress_vs_violent_massage, 04_breastfeeding_cold_fever_xray_safe_med_tiers。",
+  "asset": {
+    "asset_id": "lactating_breast_alveoli_patent_duct_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      134,
+      40,
+      725,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "add9b91df0cba2d197b8caa6f6a7a68bea39916cf0399ff4e74b744d9ee40ae8",
+      "bytes": 460660
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "be0b96feb52075a8f4196c2acfa1d67af4db12a23236f062aa61e1bd92664d15",
+      "bytes": 77506
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c1036fda8a2d997edf3fc5bee5e2953bc6017339e4e350b6e2ec965db6680e0c",
+      "bytes": 1710
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "423d5d702e0f0c79a53237c649d9b7f0096698323caf682a8711c39b81d15fe0",
+      "bytes": 735
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lactating_breast_alveoli_patent_duct_papercut_v1@09680a115a7626020383",
+    "source_record_sha256": "a6ac9e65f2e4f794b59a48e004da2b96d5361a0fb8a9cdf18aa50692456a6044",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "3ce84a8ff71ee89993ec6150cefceeb005ecf75fff98c4d7acfee82285de4afe",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "adcb52a05b9075dd3671"
+}

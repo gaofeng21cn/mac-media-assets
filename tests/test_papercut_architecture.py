@@ -24,10 +24,10 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
     def test_pack_pair_and_chinese_system_queries(self):
         cov_doc = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))
         coverage = cov_doc['summary']
-        self.assertEqual(coverage['total_slots'], 228)
-        self.assertEqual(coverage['covered_slots'], 228)
+        self.assertEqual(coverage['total_slots'], 244)
+        self.assertEqual(coverage['covered_slots'], 244)
         self.assertEqual(coverage['pending_slots'], 0)
-        self.assertEqual(coverage['active_papercut_assets'], 290)
+        self.assertEqual(coverage['active_papercut_assets'], 310)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
 
@@ -60,6 +60,23 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         self.assertIn('eyelid_meibomian_gland_inspissated_mgd_papercut_v1', {r['source_id'] for r in query(ROOT, text='睑板腺堵塞', style='papercut_theatre')})
         self.assertIn('facial_danger_triangle_cavernous_vein_map_papercut_v1', {r['source_id'] for r in query(ROOT, text='危险三角区', style='papercut_theatre')})
         self.assertIn('facial_layer_superficial_overfill_migration_papercut_v1', {r['source_id'] for r in query(ROOT, text='馒化', style='papercut_theatre')})
+
+        self.assertIn('periodontal_subgingival_calculus_bone_loss_papercut_v1', {r['source_id'] for r in query(ROOT, text='龈下牙结石', style='papercut_theatre')})
+        self.assertIn('tight_cast_compartment_pressure_ischemia_papercut_v1', {r['source_id'] for r in query(ROOT, text='骨筋膜室综合征', style='papercut_theatre')})
+        self.assertIn('levonorgestrel_ius_t_frame_uterine_papercut_v1', {r['source_id'] for r in query(ROOT, text='曼月乐环', style='papercut_theatre')})
+        self.assertIn('lactating_breast_stromal_edema_compressed_duct_papercut_v1', {r['source_id'] for r in query(ROOT, text='炎性涨奶', style='papercut_theatre')})
+
+        for n25_n26_pg in (
+            'periodontal_calculus_alveolar_bone_pair',
+            'long_bone_fracture_callus_healing_pair',
+            'uterine_cavity_endometrial_polyp_pair',
+            'lactating_duct_edema_mastitis_pair',
+        ):
+            pg_rows = query(ROOT, pair_group=n25_n26_pg)
+            self.assertEqual([r['discovery']['state_role'] for r in pg_rows], ['normal', 'pathology'])
+            for member in pg_rows:
+                rec = json.loads((ROOT / member['portable_record']).read_text(encoding='utf-8'))
+                self.assertEqual(rec['alpha_measurement']['image_size'], [860, 860])
 
         for n23_n24_pg in (
             'pharyngeal_airway_osa_collapse_pair',

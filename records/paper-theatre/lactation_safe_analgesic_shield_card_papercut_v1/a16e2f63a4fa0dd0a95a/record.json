@@ -1,0 +1,142 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lactation_safe_analgesic_shield_card_papercut_v1",
+  "title": "哺乳期安全单方退烧止痛绿灯药片与微迹入乳母婴过滤护盾徽章立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "obgyn_breast",
+    "primary_nutrition"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "哺乳期安全单方退烧止痛绿灯药片与微迹入乳母婴过滤护盾徽章立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "哺乳期安全用药护盾",
+      "单方退烧止痛药不断奶徽章",
+      "母乳微迹转运安全屏障卡",
+      "哺乳发烧绿灯药对照盾",
+      "拒绝盲目断奶用药盾",
+      "母婴安全用药立体剪纸"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    768,
+    844
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      780,
+      856
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      768,
+      844
+    ],
+    "transparent_ratio": 0.3286,
+    "opaque_ratio": 0.6663,
+    "translucent_ratio": 0.0047,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1336,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N26-B 专科立体剪纸（替换原代用 medicine_box_coral（红色高危警示药盒错代哺乳期绿灯单方对乙酰氨基酚与布洛芬）），用于 01_engorgement_cold_compress_vs_violent_massage, 04_breastfeeding_cold_fever_xray_safe_med_tiers。",
+  "asset": {
+    "asset_id": "lactation_safe_analgesic_shield_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      768,
+      844
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f741c8a6f14134bac6c18436a756e9912e68feb2148a4e7e4d407b25fc4f8bf4",
+      "bytes": 626978
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5d39ecd8ba97d007024452c8b79a6caad3000a5ce890a1e844b4de2d0d2ea2ef",
+      "bytes": 73739
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "05b70909e0d22245aa07b2552c84196b00ef8668aba888b8f5784ca4702ed959",
+      "bytes": 1356
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lactation_safe_analgesic_shield_card_papercut_v1@12293f7d179f13bfcdd7",
+    "source_record_sha256": "638c190a85cd356379b38716103dc2b9c51147f2392e6f5aa12f3cc9f50a1218",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "bd3074b13d5d6222d5ccfa3af19f17fdcec0c4e2a5183eb7cd6083467be897e0",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 780,
+        "height": 856,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a16e2f63a4fa0dd0a95a"
+}

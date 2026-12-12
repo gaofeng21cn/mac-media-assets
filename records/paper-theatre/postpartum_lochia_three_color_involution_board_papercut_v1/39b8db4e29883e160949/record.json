@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "postpartum_lochia_three_color_involution_board_papercut_v1",
+  "title": "产后子宫逐步缩回复旧与血性鲜红、浆液淡粉、白色米黄三阶段恶露单向变淡对照板立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "obgyn_breast"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "产后子宫逐步缩回复旧与血性鲜红、浆液淡粉、白色米黄三阶段恶露单向变淡对照板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "产后三阶段恶露颜色对照",
+      "血性浆液白色恶露演变板",
+      "产后子宫复旧与恶露时间线",
+      "坐月子恶露单向变淡图",
+      "晚期产后出血恶露监测卡",
+      "子宫缩回盆腔复旧板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    573
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      585
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      573
+    ],
+    "transparent_ratio": 0.2325,
+    "opaque_ratio": 0.7613,
+    "translucent_ratio": 0.0058,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N26-B 专科立体剪纸（替换原代用 pregnancy_edema_pitting_ankle + calendar（孕期脚踝水肿与普通台历代用产后恶露三色演变与子宫复旧）），用于 00_late_pph_puerperal_sepsis_and_ppd_red_flags, 02_diastasis_recti_and_pelvic_floor_sequence, 03_c_section_scar_care_and_lochia_timeline, 05_partner_sleep_shift_and_42day_postpartum_kit。",
+  "asset": {
+    "asset_id": "postpartum_lochia_three_color_involution_board_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      573
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "34231071ab2a3021cefc81385f609d44a83c6c2ec39e0a9e2414969309606dd1",
+      "bytes": 543076
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "bb512946fbe9200e61b39a44a8c0714678dd22256a48c0f066e84badcf025bfd",
+      "bytes": 79339
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "75e7d646b0575da8a069413a020c13c69e003b19a7f1cc0194702b599c6f6ed8",
+      "bytes": 1468
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6487fad7136aa7d80de490f517f50f35721765000309697773b9eb4f5bb21b20",
+      "bytes": 866
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:postpartum_lochia_three_color_involution_board_papercut_v1@3834b606b1c324a0202e",
+    "source_record_sha256": "1e78b80a268b571a792735ec97b98569e5f4a64e53671752d4da6c8352968e96",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5e2807a0a97e2144f32a541831ca54493c2ae888b9512b2b113fca4328f3841e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 585,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "39b8db4e29883e160949"
+}

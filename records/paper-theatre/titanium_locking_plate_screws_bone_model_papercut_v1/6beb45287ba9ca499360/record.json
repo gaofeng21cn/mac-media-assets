@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "titanium_locking_plate_screws_bone_model_papercut_v1",
+  "title": "医用零铁磁性纯钛锁定接骨钢板与双皮质螺钉稳固内固定骨模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures",
+    "ortho_rheum"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "医用零铁磁性纯钛锁定接骨钢板与双皮质螺钉稳固内固定骨模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "纯钛锁定接骨钢板螺钉",
+      "骨折内固定钛板模型",
+      "无磁性核磁兼容钛合金板",
+      "骨科取钢板评估模型",
+      "接骨板与双皮质螺钉",
+      "骨折钢板内固定"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    330,
+    844
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      342,
+      856
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      330,
+      844
+    ],
+    "transparent_ratio": 0.4135,
+    "opaque_ratio": 0.5758,
+    "translucent_ratio": 0.0096,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 635,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N25-B 专科立体剪纸（替换原代用 emg_electrode（肌电图表面贴片电极错代骨科纯钛接骨钢板与螺钉）），用于 04_early_isometric_rehab_prevent_joint_stiffness, 05_orthopedic_plate_screw_removal_decision。",
+  "asset": {
+    "asset_id": "titanium_locking_plate_screws_bone_model_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      330,
+      844
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "af1f225a42e2ebad1d37833cd8ce24596a0b2442f206cc139a9b91744eb7405e",
+      "bytes": 248686
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "58e95fd92072b43a9ff8dd158c19b3843461da19a07166cbf1dd512a6ee6c5b7",
+      "bytes": 51421
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c4ce52b93a20e3feb9981d9751ee7148856235ff45de80e8d90b32ffd46e0ee0",
+      "bytes": 1324
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c0f58ed371a7abd19c7bc5b647c91a7c6daecde48b6d15638d3d29b838f6f611",
+      "bytes": 707
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:titanium_locking_plate_screws_bone_model_papercut_v1@03a1cad332a382c70e50",
+    "source_record_sha256": "3b4c22c7a3fec11f044ce125414db112fa254c7fe410f495342a38f688c739d8",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0cc97fb27417bf29dc43de4377ff76f2c8bc1a505358b371196ead3f31ef6592",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 342,
+        "height": 856,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6beb45287ba9ca499360"
+}

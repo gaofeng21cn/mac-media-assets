@@ -1,0 +1,140 @@
+{
+  "schema": "animation_element/v1",
+  "id": "subdermal_contraceptive_implant_upper_arm_papercut_v1",
+  "title": "上臂内侧浅表皮下组织平置火柴棒大小柔性单根避孕皮下埋植软管剖面卡立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "obgyn_breast"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "上臂内侧浅表皮下组织平置火柴棒大小柔性单根避孕皮下埋植软管剖面卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "皮下埋植避孕剂",
+      "上臂皮埋避孕软管",
+      "三年长效可逆皮埋棒",
+      "零雌激素哺乳期皮埋",
+      "火柴棒大小皮下避孕管",
+      "皮埋避孕示意卡"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    743,
+    831
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      755,
+      843
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      743,
+      831
+    ],
+    "transparent_ratio": 0.2111,
+    "opaque_ratio": 0.7812,
+    "translucent_ratio": 0.0077,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2000,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N26-A 专科立体剪纸（替换原代用 folder（普通文件夹代用上臂三年期皮下埋植避孕软管）），用于 03_short_acting_coc_vs_emergency_pill_hazard, 04_mirena_ius_implant_condom_tailored_choice。",
+  "asset": {
+    "asset_id": "subdermal_contraceptive_implant_upper_arm_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      743,
+      831
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "da99ad4f158cee89bd2a0d48dae71b711bd2f3752335ed4b9e430b675c213c66",
+      "bytes": 613066
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1a37498d085f62b8855d7297166553f4544ad51478a35bec09bf5f12c67d94f2",
+      "bytes": 67720
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3775d73aa5f6bfac3c8cd14c2db6ea4e493229fbdf3ac8fe8aa0a001f2b95393",
+      "bytes": 1371
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:subdermal_contraceptive_implant_upper_arm_papercut_v1@38789dd4e30a886f2e50",
+    "source_record_sha256": "0df8c5638d9a479ed0804cf20341636cae26ae4f5d9c2a18c97e17bba18b48a2",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "cc53f806a960a26e99c102dcf3e7fb23ab46b10776d236b136474598c365b622",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 755,
+        "height": 843,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0284aad66cfd4d799554"
+}

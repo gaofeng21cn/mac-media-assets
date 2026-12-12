@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "molar_root_canal_filling_crown_ferrule_papercut_v1",
+  "title": "磨牙双根管严密牙胶充填与顶部全瓷牙冠箍套防纵劈修复剖面立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures",
+    "ent_eye_dental"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "磨牙双根管严密牙胶充填与顶部全瓷牙冠箍套防纵劈修复剖面立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "根管治疗加全冠保护",
+      "牙胶充填与烤瓷全瓷冠",
+      "无髓后牙戴冠防劈裂",
+      "根管充填纵剖面",
+      "牙冠箍套保护空心牙",
+      "根管做牙套示意"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    631,
+    844
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      643,
+      856
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      631,
+      844
+    ],
+    "transparent_ratio": 0.191,
+    "opaque_ratio": 0.8022,
+    "translucent_ratio": 0.0061,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 562,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N25-A 专科立体剪纸（替换原代用 folder（普通病历夹代用根管严密充填与全冠箍套防纵劈）），用于 00_ludwig_angina_deep_neck_dental_infection_flags, 02_deep_caries_filling_vs_root_canal_and_crown。",
+  "asset": {
+    "asset_id": "molar_root_canal_filling_crown_ferrule_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      631,
+      844
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "20cb3cfed60a0174cdf23871ef6514707c9f612c1e5fe6608ecf5ee2d6b109aa",
+      "bytes": 593284
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "12b177458b71a88da320b137fcd86c44c36ef670e76cb1c02d8729beb1c64aec",
+      "bytes": 73995
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8fa78abd3ba2a88d7ea97ffc809177487879e557c2054f4d4f4d67f3bb3d0bc0",
+      "bytes": 1389
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d3ad80bee6fd0e8296facb94c14827278347e8584d15f5d840b8b6a5eb2fca2d",
+      "bytes": 699
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:molar_root_canal_filling_crown_ferrule_papercut_v1@756e88daff6b61dc4a99",
+    "source_record_sha256": "5008c7d7089776f2e1c3e42c1e1eeeb2a627abb18fff455dec86eadee4982f82",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c8cd64f69b95c78bacbfbbe320c30aa9e3c4a67c74ed57ef804712bc8c34b7c4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 643,
+        "height": 856,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b8402dd4838882d70660"
+}

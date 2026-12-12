@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "long_bone_fracture_gap_hematoma_soft_callus_papercut_v1",
+  "title": "长骨干中段锯齿骨折断端伴血肿凝块包裹与纤维软骨软骨痂早期搭桥立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "ortho_rheum"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "长骨干中段锯齿骨折断端伴血肿凝块包裹与纤维软骨软骨痂早期搭桥立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "骨折血肿与纤维软骨痂",
+      "长骨骨折断端搭桥",
+      "早期血肿炎症与软骨痂",
+      "骨折线略宽清创期剖面",
+      "骨痂早期生长示意",
+      "骨干横行骨折剖面"
+    ],
+    "pair_group_id": "long_bone_fracture_callus_healing_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    254,
+    40,
+    606,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      254,
+      40,
+      606,
+      820
+    ],
+    "transparent_ratio": 0.6709,
+    "opaque_ratio": 0.3259,
+    "translucent_ratio": 0.003,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N25-B 专科立体剪纸（替换原代用 bone_osteoporosis（骨质疏松稀疏小梁微窗代用骨折断端血肿与软骨痂）），用于 01_fracture_healing_hematoma_callus_remodeling, 02_hundred_days_bedrest_and_bone_broth_myths, 04_early_isometric_rehab_prevent_joint_stiffness。",
+  "asset": {
+    "asset_id": "long_bone_fracture_gap_hematoma_soft_callus_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      254,
+      40,
+      606,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a6c3e5a042079cbdc90fad9a929c8cb115fd32f38b5528dbb018f5c2ae33382d",
+      "bytes": 321152
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a737553183fd942d257b774e522ecfb0a57cf6c1b3d2968749698255ac1b3f37",
+      "bytes": 57456
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b2885f7ca92d55c8b790d0ac048dd9a28b5d3f9e9914467e7a9d219ab9386023",
+      "bytes": 1414
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "079e9743228892f00cd52d226c36f1f680a84a4d3b99b8fcb2bad4f4755bef12",
+      "bytes": 767
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:long_bone_fracture_gap_hematoma_soft_callus_papercut_v1@b396f41453c95d681da1",
+    "source_record_sha256": "db981475b57d72a065d648e98b7cd5804ee062bfe274dc90c952d89c72a974da",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e12587295ecedd6e584e7ceb884de63ae99b90bee5efb145803b0593f44db545",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "28ae3d95469f31f0fb8e"
+}

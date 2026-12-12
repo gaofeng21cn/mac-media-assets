@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "tight_cast_compartment_pressure_ischemia_papercut_v1",
+  "title": "过紧石膏环箍致无弹性深筋膜室内肌肉水肿高压挤扁深部动脉与神经横断面立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "ortho_rheum",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "过紧石膏环箍致无弹性深筋膜室内肌肉水肿高压挤扁深部动脉与神经横断面立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "骨筋膜室综合征横断面",
+      "过紧石膏压迫血管神经",
+      "筋膜室高压缺血急症",
+      "石膏过紧5P缺血剖面",
+      "无弹性筋膜袋挤扁动脉",
+      "骨折水肿室压飙升图"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    842,
+    844
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      854,
+      856
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      842,
+      844
+    ],
+    "transparent_ratio": 0.2599,
+    "opaque_ratio": 0.7352,
+    "translucent_ratio": 0.0045,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1339,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N25-B 专科立体剪纸（替换原代用 wrist_splint + adhesive_bandage（腕部护具与创可贴代用石膏过紧骨筋膜室综合征）），用于 00_compartment_syndrome_5p_tight_cast_red_flags, 03_cast_brace_elevation_icing_and_skin_check。",
+  "asset": {
+    "asset_id": "tight_cast_compartment_pressure_ischemia_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      842,
+      844
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "75931ab3e3f9036bd93e789953839bbff1d046e7ec4c45ba82070d81d02bf8ae",
+      "bytes": 725478
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b3dc34880863667c46f1b28f44295ed949bbda411366ffd1cb3cfba5b9f35fd9",
+      "bytes": 91431
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "448474ff24dc6d9b2a076e2ad1179aa753615f731f12a7ec97e48577f0c0b1c7",
+      "bytes": 1415
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "fd8a50b4527c44836318232686104c254a09dce70f52587de603f21766a14bec",
+      "bytes": 738
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:tight_cast_compartment_pressure_ischemia_papercut_v1@51b25b6e1af02d40188b",
+    "source_record_sha256": "b9d8068162ae9204a5b5a9434e85994a23e4bab577269d2cb5f6214cc2b9c8cb",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "256ee7cf05935201490e72c128aced4453ece51dd6c83d7b95cbb00c6251c7ed",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 854,
+        "height": 856,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9233020ffff99a7b2738"
+}

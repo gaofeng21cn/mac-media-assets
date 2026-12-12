@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lactating_breast_stromal_edema_compressed_duct_papercut_v1",
+  "title": "产后炎性涨奶与乳腺炎：周围血管淋巴间质充血水肿从外挤扁软乳管致乳汁淤积立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "obgyn_breast"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "产后炎性涨奶与乳腺炎：周围血管淋巴间质充血水肿从外挤扁软乳管致乳汁淤积立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "炎性涨奶间质水肿压乳管",
+      "哺乳期乳腺炎乳管受压",
+      "产后堵奶水肿挤扁软管",
+      "拒绝暴力通乳病理剖面",
+      "乳腺血管淋巴水肿堵奶",
+      "涨奶硬块外压机制图"
+    ],
+    "pair_group_id": "lactating_duct_edema_mastitis_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    134,
+    40,
+    725,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      134,
+      40,
+      725,
+      820
+    ],
+    "transparent_ratio": 0.5748,
+    "opaque_ratio": 0.4211,
+    "translucent_ratio": 0.0038,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 404,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N26-B 专科立体剪纸（替换原代用 breast_nodule（实体乳腺肿瘤结节错代哺乳期乳腺间质水肿外压乳管机制）），用于 00_late_pph_puerperal_sepsis_and_ppd_red_flags, 01_engorgement_cold_compress_vs_violent_massage。",
+  "asset": {
+    "asset_id": "lactating_breast_stromal_edema_compressed_duct_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      134,
+      40,
+      725,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4b5ecb5b82b1bc9e4da76d909e184df8aa15218ef23b21e34241d36d9f7e8abe",
+      "bytes": 475056
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8fe8c68ec2a14111fcb4d6f03f0b70dc84b3fe6286fda6b5eeba46b3b4be1aeb",
+      "bytes": 79220
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3834eb2dc04eba900e32e18e5caabc00fa6366cd1921455df6ca16ba65b01f68",
+      "bytes": 1346
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "af037a61b46b9513371af0a78bd8a5da4e4025696c154c6a9b3f48d8f0e41747",
+      "bytes": 740
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lactating_breast_stromal_edema_compressed_duct_papercut_v1@9d0c0c2ad26239c9401a",
+    "source_record_sha256": "d4f0511f6b205054ed4fea662d0faea1610d94127e478347e8c99c2e498fac9f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "23520eb20871a624e0b9b3a00dc0b845576302652b9132caf6783fda0c2c27a3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "06344a24181715d8b2d6"
+}

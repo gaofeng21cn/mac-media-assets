@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dental_implant_bridge_denture_trio_card_papercut_v1",
+  "title": "纯钛独立种植牙、磨小邻牙三连冠固定桥与金属卡环活动义齿三联颌骨修复对照卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures",
+    "ent_eye_dental"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "纯钛独立种植牙、磨小邻牙三连冠固定桥与金属卡环活动义齿三联颌骨修复对照卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "种植牙固定桥活动义齿对照",
+      "缺牙三种修复方式图",
+      "纯钛种植体螺钉剖面",
+      "烤瓷连桥磨小邻牙对照",
+      "种牙与镶牙三联卡",
+      "口腔缺牙修复方案板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    336
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      348
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      336
+    ],
+    "transparent_ratio": 0.1866,
+    "opaque_ratio": 0.8018,
+    "translucent_ratio": 0.0104,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 935,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N25-A 专科立体剪纸（替换原代用 bone_osteoporosis + lab_tubes（骨小梁窗与采血管代用种植牙/固定桥/活动假牙三方案对照）），用于 04_dental_implant_bone_graft_chronic_disease_prep, 05_floss_water_flosser_and_peri_implantitis_care。",
+  "asset": {
+    "asset_id": "dental_implant_bridge_denture_trio_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      336
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9ed3c83347cad8cf924ed96db1db0331a2ee420f95095df141aca29b224546ec",
+      "bytes": 344710
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7727fd0d4f2c0a37380a3f5390fab3d9415b68f7963552eac5f264e20827de17",
+      "bytes": 65368
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ba6090742bc55e65872dc1899bde2bd9a2fffeacfe0eb9a060d1947bbcc27f9b",
+      "bytes": 1496
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "be845b6296dafa3bb14591e55a500e4d4fc397fc2a296ecb2f38bad51f3ba074",
+      "bytes": 765
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dental_implant_bridge_denture_trio_card_papercut_v1@fd44ca0a040927f7d3c0",
+    "source_record_sha256": "4f4d8df64d5556d876fe2d81cb80ff1c006caa8582e05ef82c4351e7ec09b8ef",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ae441897c6ad6070aae108878fe1f56d5db2d9535078794e0d0b3b2f6e1b708c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 348,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d0c9e89e27cd1856402a"
+}

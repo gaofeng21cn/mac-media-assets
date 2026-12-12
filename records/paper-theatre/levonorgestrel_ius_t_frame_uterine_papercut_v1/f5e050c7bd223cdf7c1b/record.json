@@ -1,0 +1,140 @@
+{
+  "schema": "animation_element/v1",
+  "id": "levonorgestrel_ius_t_frame_uterine_papercut_v1",
+  "title": "宫腔内放置T型左炔诺孕酮缓释宫内节育系统（曼月乐药环）与局部薄化内膜立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "obgyn_breast"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "宫腔内放置T型左炔诺孕酮缓释宫内节育系统（曼月乐药环）与局部薄化内膜立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "曼月乐环",
+      "左炔诺孕酮宫内节育系统",
+      "T型孕激素缓释药环",
+      "长效可逆宫内避孕环",
+      "控月经过多与腺肌症药环",
+      "息肉术后防复发曼月乐"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    680
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      692
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      680
+    ],
+    "transparent_ratio": 0.5209,
+    "opaque_ratio": 0.471,
+    "translucent_ratio": 0.0073,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N26-A 专科立体剪纸（替换原代用 micro_virus_particle（冠状刺突病毒球错代曼月乐宫内节育系统）），用于 01_normal_cycle_bounds_and_palm_coein_causes, 04_mirena_ius_implant_condom_tailored_choice。",
+  "asset": {
+    "asset_id": "levonorgestrel_ius_t_frame_uterine_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      680
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "89fb22801768c5b57702168e4f8a61b52b23a343ca9d3432893d7e138853875c",
+      "bytes": 384710
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d8148dc0ca7b485b0431833edb12cca49b9682231a1a5b9c314450486a5ecfb4",
+      "bytes": 66535
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8f61e820064b0553b3ba64bedee796b4bd591d43d075509622283d94be583212",
+      "bytes": 1399
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:levonorgestrel_ius_t_frame_uterine_papercut_v1@37bca501c91c7075b8ca",
+    "source_record_sha256": "2e6b3d746ca2d6b2ec7dc2fa80dd085f0f9e805e6154808398b39822fcb4010f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "64826e4b6796b95538db6e7c18d3514b0a723730076fcd919b38f6ce9dc1bda5",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 692,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f5e050c7bd223cdf7c1b"
+}

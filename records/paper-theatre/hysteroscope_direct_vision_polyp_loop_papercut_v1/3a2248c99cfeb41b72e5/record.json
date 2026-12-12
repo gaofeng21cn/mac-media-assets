@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hysteroscope_direct_vision_polyp_loop_papercut_v1",
+  "title": "宫腔镜细光学镜经宫颈直视照明精准套切息肉根蒂免盲刮护内膜操作立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures",
+    "obgyn_breast",
+    "oncology_screening"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "宫腔镜细光学镜经宫颈直视照明精准套切息肉根蒂免盲刮护内膜操作立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "宫腔镜直视切息肉",
+      "宫腔镜微创摘除息肉",
+      "告别盲刮保护子宫内膜",
+      "宫腔镜检查与息肉电切",
+      "直视瞄准息肉根蒂",
+      "妇科宫腔镜微创图"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    797
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      809
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      797
+    ],
+    "transparent_ratio": 0.5556,
+    "opaque_ratio": 0.4369,
+    "translucent_ratio": 0.0068,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1983,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N26-A 专科立体剪纸（替换原代用 magnifier + folder（放大镜与文件夹代用宫腔镜直视精准切息肉根蒂）），用于 00_postmenopausal_bleeding_and_hemorrhage_flags, 02_endometrial_thickness_and_polyp_hysteroscopy。",
+  "asset": {
+    "asset_id": "hysteroscope_direct_vision_polyp_loop_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      797
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "412da17336818e9143111bf382a61aaf9b21ebc77c1e11d4fe7c977c96ca17d5",
+      "bytes": 485190
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "21a4059a812114591577c8748fedb4f26099bf273885313fe05cdec762d68446",
+      "bytes": 73758
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "edcc64944adc7b4f463f3e9b274e180d1c5228d1e44ceff9f657db662df93288",
+      "bytes": 1385
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2f74a9f9a07e362097acc8576921746184ffedebff3785b1383542385e2f2f86",
+      "bytes": 719
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hysteroscope_direct_vision_polyp_loop_papercut_v1@c6300763db7a4630bd7a",
+    "source_record_sha256": "7a20deb0d5616e5f9073778e6ac7f0c780bc99fce014f0f801241a36f26b19c1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e5a07840faeaf70385ab826f9ca1ef1f2f3b22de4329e9fca29fe71d1a662f18",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 809,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3a2248c99cfeb41b72e5"
+}

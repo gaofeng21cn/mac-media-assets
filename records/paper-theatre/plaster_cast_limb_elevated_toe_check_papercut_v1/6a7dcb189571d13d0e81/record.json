@@ -1,0 +1,140 @@
+{
+  "schema": "animation_element/v1",
+  "id": "plaster_cast_limb_elevated_toe_check_papercut_v1",
+  "title": "斜坡软枕垫高高于心脏的小腿石膏支具与外露红润五趾末梢血运观察窗立体剪纸",
+  "kind": "transparent_subject",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "ortho_rheum"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "斜坡软枕垫高高于心脏的小腿石膏支具与外露红润五趾末梢血运观察窗立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "石膏垫高与露趾查血运",
+      "骨折石膏抬高消肿护理",
+      "按压脚趾甲盖测回血",
+      "下肢石膏支具软枕承托",
+      "石膏固定家庭护理道具",
+      "伤肢抬高高于心脏图"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    834
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      846
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      834
+    ],
+    "transparent_ratio": 0.4896,
+    "opaque_ratio": 0.5055,
+    "translucent_ratio": 0.0045,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 293,
+    "is_cutout": true
+  },
+  "medical_review": "not_applicable",
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N25-B 专科立体剪纸（替换原代用 wrist_splint（拇指腕部短护具代用骨折整肢石膏垫高与露趾末梢血运检查）），用于 00_compartment_syndrome_5p_tight_cast_red_flags, 03_cast_brace_elevation_icing_and_skin_check, 04_early_isometric_rehab_prevent_joint_stiffness。",
+  "asset": {
+    "asset_id": "plaster_cast_limb_elevated_toe_check_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "prop",
+    "medical": false,
+    "requires_alpha": true,
+    "must_not_imply": "通用无品牌立体剪纸道具，不代表特定药品品牌或处方建议。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      834
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2662fa82ee018afad744719750a0a9be221feddf31900d2f6d80e98860211024",
+      "bytes": 460956
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3c06c3beaaa20df3e0048848f0fb474333568e512e4a0afa04a9f61adcf19aa5",
+      "bytes": 59203
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4318482587702f3a846c1b9acd08b3951a5e0bc4f217a9223b7783a13b006d71",
+      "bytes": 1333
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:plaster_cast_limb_elevated_toe_check_papercut_v1@26dd2a6eb6f37d3fb1a2",
+    "source_record_sha256": "36b9f2b8b2d17cc704a9f7c87608be35d223fde2808aba1ee0c28036a667021f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a51e3d0051194693d3d94a59a2caf20fb5856d6fcb8531565f7dc8f0138066fc",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 846,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6a7dcb189571d13d0e81"
+}

@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "uterine_cavity_thin_postmenstrual_endometrium_papercut_v1",
+  "title": "月经刚干净宫腔冠状面薄而平整子宫内膜与清亮倒三角宫腔健康基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "obgyn_breast"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "月经刚干净宫腔冠状面薄而平整子宫内膜与清亮倒三角宫腔健康基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "薄而平整健康子宫内膜",
+      "经后干净清晰宫腔基线",
+      "正常子宫冠状切面",
+      "无息肉光滑子宫内膜",
+      "经后复查阴超内膜基线",
+      "健康宫腔剖面"
+    ],
+    "pair_group_id": "uterine_cavity_endometrial_polyp_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    121,
+    820,
+    738
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      121,
+      820,
+      738
+    ],
+    "transparent_ratio": 0.7195,
+    "opaque_ratio": 0.2736,
+    "translucent_ratio": 0.0062,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 20,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N26-A 专科立体剪纸（替换原代用 uterus_normal（与多囊卵巢配对的整盆腔图无法聚焦宫腔内膜薄厚与息肉对比）），用于 00_postmenopausal_bleeding_and_hemorrhage_flags, 01_normal_cycle_bounds_and_palm_coein_causes, 02_endometrial_thickness_and_polyp_hysteroscopy, 03_short_acting_coc_vs_emergency_pill_hazard, 05_heavy_menstrual_bleeding_iron_and_cycle_log。",
+  "asset": {
+    "asset_id": "uterine_cavity_thin_postmenstrual_endometrium_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      121,
+      820,
+      738
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3a3c11cac0914a3c2905d92e6526d572fef69cad42a570a7ac674935f51001b9",
+      "bytes": 293068
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a8a2316f71a1b352d2558e6b0bed78865f63a41ca8020b03261e6fef05f1aebd",
+      "bytes": 65044
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9b7d63f8f6ef262a25efb92c035d51cd5c8dc788af7d89ba4c8b0914b33250e2",
+      "bytes": 1734
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3cb90ba63919d0fa217a83a6c3de492a1fdd9381a445f311efb1e4c5ab1ce5e7",
+      "bytes": 872
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:uterine_cavity_thin_postmenstrual_endometrium_papercut_v1@3ad873744a93a0e26d38",
+    "source_record_sha256": "683a4333ed16b3969de59c250a1034f8210506d56abac44f5f4872c14ebd4a58",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "eb8f5d97b321fd61f8148a030325b72a44cee7943eb560574862e985ceb19c6f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e3dd43d8b9bed2f7b8f7"
+}
