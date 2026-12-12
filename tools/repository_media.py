@@ -70,11 +70,11 @@ def put(root, source, item):
     return target
 
 
-def legacy_blob_paths(root, ref):
+def legacy_blob_paths(root, ref, *, timeout=30):
     # The baseline only supplies path membership. Blob sizes would hydrate
     # historical media in the release controller's blobless clone.
     result = subprocess.run(['git', '-C', str(root), 'ls-tree', '-rz', ref],
-                            capture_output=True, check=True)
+                            capture_output=True, check=True, timeout=timeout)
     paths = set()
     for part in result.stdout.split(b'\0'):
         if not part:
@@ -93,12 +93,17 @@ def media_file(path):
             or (head.startswith(b'RIFF') and head[8:12] in {b'WEBP',b'WAVE'}) or head[4:8]==b'ftyp')
 
 
-def staged_media(root, name, oid):
+def staged_media(root, name, oid, *, wait_timeout=10):
     if Path(name).suffix.lower() in MEDIA:return True
     command=subprocess.Popen(['git','-C',str(root),'cat-file','blob',oid],stdout=subprocess.PIPE,stderr=subprocess.DEVNULL)
     try:head=command.stdout.read(16)
     finally:
-        command.stdout.close();command.terminate();command.wait()
+        if command.stdout is not None:command.stdout.close()
+        command.terminate()
+        try:command.wait(timeout=wait_timeout)
+        except subprocess.TimeoutExpired:
+            command.kill()
+            command.wait(timeout=5)
     return (head.startswith((b'\x89PNG',b'\xff\xd8\xff',b'GIF8',b'fLaC',b'OggS',b'PK\x03\x04'))
             or (head.startswith(b'RIFF') and head[8:12] in {b'WEBP',b'WAVE'}) or head[4:8]==b'ftyp')
 
